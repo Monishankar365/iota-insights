@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% from 'components.html' import publication, page_banner with context %}
+{% block content %}
+{% call page_banner('publications', 'Research library', 'Publications', catalog.publications_intro) %}
+<form class="publication-search" role="search" aria-label="Search publications on this page" hidden>
+<label for="publication-search">Search this page</label>
+<input id="publication-search" type="search" placeholder="Search publications" aria-controls="publication-sections" autocomplete="off">
+<p class="small" role="status" aria-live="polite" data-search-status></p>
+</form>
+{% endcall %}
+<div class="container publication-sections" id="publication-sections">
+{% for area in publication_sections %}
+<section class="publication-area" aria-labelledby="area-{{ area.id }}">
+<h2 id="area-{{ area.id }}">{{ area.title }}</h2>
+{% for record in area.records %}{{ publication(record, true, record.id if area.id == record.categories[0] else record.id ~ '-' ~ area.id) }}{% else %}<p class="muted">{{ catalog.publications_empty_title }}</p>{% endfor %}
+</section>
+{% endfor %}
+</div>
+{% endblock %}

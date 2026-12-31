@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% from 'components.html' import category_card, page_banner with context %}
+{% block content %}
+{{ page_banner('about', about.eyebrow, about.title, about.introduction, about.context) }}
+<section class="section surface"><div class="container about-pair">
+<div><h2>Mission</h2><p class="editorial">{{ about.mission }}</p></div>
+<div><h2>Vision</h2><p class="editorial">{{ about.vision }}</p></div>
+</div></section>
+<section class="container section about-pair"><div><p class="eyebrow">Our direction</p><h2>Objectives</h2></div><ol class="about-objectives">{% for objective in about.objectives %}<li>{{ objective }}</li>{% endfor %}</ol></section>
+<section class="section surface"><div class="container about-pair"><div><h2>Research philosophy</h2><p>{{ about.philosophy }}</p></div><div><h2>Interdisciplinary approach</h2><p>{{ about.interdisciplinary }}</p></div></div></section>
+<section class="container section"><h2>{{ about.areas_title }}</h2><div class="category-grid">{% for category in categories %}{{ category_card(category, false, destination='/publications/#area-' ~ category.id) }}{% endfor %}</div></section>
+<section class="section surface"><div class="container catalog-callout"><div><h2>{{ about.collaboration_title }}</h2><p class="measure">{{ about.collaboration_text }}</p></div><a class="button" href="#contact">{{ about.collaboration_link }} <span aria-hidden="true">↓</span></a></div></section>
+{% endblock %}

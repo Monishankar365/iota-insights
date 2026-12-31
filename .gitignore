@@ -1,0 +1,48 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+_site/
+_preview/
+test-results/
+# Local counter backend state and credentials
+backend/**/node_modules/
+backend/**/.wrangler/
+backend/**/.dev.vars*
+backend/**/.env*
+
+# Private local archives, tool state, secrets and database exports
+.local-backups/
+.local-archive/
+design-references/
+.wrangler/
+**/.wrangler/
+.env
+.env.*
+.dev.vars*
+*.pem
+*.key
+*.p12
+*.sqlite*
+*.db
+*.sql.gz
+*.log
+credentials*.json
+*service-account*.json
+backend/visitor-counter/exports/
+
+# Original supplied artwork stays local; optimized web versions are in src/assets.
+/IOTA Insights Torch Logo.png
+# Additional credential/config and export formats
+.codex/
+.aws/
+.npmrc
+.pypirc
+*.sql
+!backend/visitor-counter/migrations/*.sql
+*.bundle
+*.tar.gz
+*.zip
+
+# High-resolution illustration masters remain local only
+data/illustration-originals/

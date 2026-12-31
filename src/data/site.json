@@ -1,0 +1,74 @@
+{
+  "name": "iota insights",
+  "domain": "iotainsights.org",
+  "description": "An independent academic and research initiative exploring livelihoods, opportunity and environmental change through transparent evidence.",
+  "logo": "/assets/images/logo-header-web.jpg",
+  "footer_logo": "/assets/images/logo-white-web.jpg",
+  "copyright_year": 2026,
+  "contact_email": "info@iotainsights.org",
+  "location": "123, Agricultural Science Building\nDepartment of Agricultural and Applied Economics\nTexas Tech University\n2500 Broadway St,\nLubbock, TX 79409, USA",
+  "location_confirmed": true,
+  "social_links": [
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/company/iota-insights/"
+    },
+    {
+      "label": "Bluesky",
+      "icon": "bluesky",
+      "url": "https://bsky.app/profile/iotainsights.bsky.social"
+    },
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/iotainsights?cnvx=YTY4dmZyczJkd2Jr"
+    },
+    {
+      "label": "Facebook",
+      "icon": "facebook",
+      "url": "https://www.facebook.com/share/1FRQNNRGpp/"
+    },
+    {
+      "label": "X",
+      "icon": "x",
+      "url": "https://x.com/Monish365K"
+    },
+    {
+      "label": "YouTube",
+      "icon": "youtube",
+      "url": null
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "Research",
+      "url": "/research/",
+      "fallback": "/#research"
+    },
+    {
+      "label": "Publications",
+      "url": "/publications/"
+    },
+    {
+      "label": "People",
+      "url": "/people/"
+    },
+    {
+      "label": "About",
+      "url": "/about/",
+      "fallback": "/#what-we-do"
+    }
+  ],
+  "contact_description": "For general inquiries about iota insights and its research agenda.",
+  "collaboration_description": "For research ideas, methods, data and academic collaboration.",
+  "collaboration_emails": [
+    "collaboration@iotainsights.org",
+    "research@iotainsights.org"
+  ],
+  "location_emphasis": null
+}

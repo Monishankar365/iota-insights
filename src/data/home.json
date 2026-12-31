@@ -1,0 +1,37 @@
+{
+  "eyebrow": "Independent research. Shared understanding.",
+  "title": "Small insights.\nLasting change.",
+  "hero_image": "/assets/images/hero-1920.jpg",
+  "hero_alt": "Illustrated landscape connecting agricultural livelihoods, a river, a town and renewable energy.",
+  "hero_boxes": [
+    {
+      "label": "01 / Understanding",
+      "title": "Lives & livelihoods",
+      "text": "Explore the conditions that shape poverty, food security and opportunity.",
+      "url": "/#research"
+    },
+    {
+      "label": "02 / Evidence",
+      "title": "Patterns over time",
+      "text": "Put today's challenges in context through historical data.",
+      "url": "/#evidence"
+    },
+    {
+      "label": "03 / Purpose",
+      "title": "A more resilient future",
+      "text": "Connect economic well-being with a changing environment.",
+      "url": "/#what-we-do"
+    }
+  ],
+  "mission_heading": "Understanding a changing world.",
+  "mission": "Iota Insights is an independent academic and research initiative focused on poverty, hunger and food security, inequality, and climate and sustainability.",
+  "mission_detail": "Our aim is to study how economic, social and environmental forces shape people's lives. We bring these questions together through careful analysis, transparent evidence and a commitment to making research accessible.",
+  "evidence_intro": "Historical reconstructions reveal how widespread deprivation once was. Modern survey-based estimates show that extreme poverty remains a challenge: 10.1% of the world lived below $3 a day in 2024.",
+  "research_intro": "Four connected areas guide our questions about livelihoods, access to resources and a sustainable future.",
+  "hero_image_small": "/assets/images/hero-1280.jpg",
+  "evidence_heading": "Two centuries of poverty. Two distinct lenses.",
+  "evidence_story_heading": "Long-run change. A continuing challenge.",
+  "evidence_story": "The basic-needs reconstruction estimates that 75.6% of people could not afford essential needs in 1820, compared with 10.0% in 2018. Separately, the modern $3-a-day series falls from 43.4% in 1990 to 10.1% in 2024. These are changes within each measure—not one continuous comparison. The modern series ends in 2024, the latest year with sufficient survey coverage; later nowcasts are excluded.",
+  "evidence_definition_note": "These series are shown separately because their definitions differ. Historical estimates use locally priced basic-needs baskets; modern estimates use a fixed $3-a-day line at 2021 purchasing power parity (PPP). They are not directly comparable and are not joined.",
+  "institutional_description": "Iota Insights is an independent, non-partisan, not-for-profit research initiative dedicated to advancing equitable and sustainable human development. We study poverty, food security, inequality, and environmental sustainability, working with researchers, policymakers, and communities to turn evidence into practical solutions and inspire future social scientists."
+}

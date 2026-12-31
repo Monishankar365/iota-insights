@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% from 'components.html' import category_card with context %}
+{% block content %}
+<section class="section container">
+  <p class="eyebrow">Iota Insights · Design foundation</p>
+  <h1>Ideas grounded<br>in evidence.</h1>
+  <p class="editorial measure">A calm, clear visual language for independent academic research.</p>
+  <p class="muted measure">Local component preview only. Public pages and unconfirmed content are not included. Navigation destinations activate when their pages are published in the local build.</p>
+  <a class="button" href="#categories">Explore the components</a>
+</section>
+<section class="section surface"><div class="container">
+  <h2>Color and typography</h2>
+  <div class="swatches"><div class="swatch navy">Navy<br>#062B4F</div><div class="swatch teal">Teal<br>#087F79</div><div class="swatch mist">Mist<br>#F3F6F7</div><div class="swatch ink">Ink<br>#172B3A</div></div>
+  <p class="editorial measure">Serif passages bring an editorial rhythm to mission statements and research descriptions.</p>
+  <p class="measure">System sans-serif typography keeps navigation, metadata and headings clear, with no third-party font requests.</p>
+</div></section>
+<section class="section container" id="categories"><h2>Research category layout</h2>
+  <div class="category-grid">{% for category in categories %}{{ category_card(category) }}{% endfor %}</div>
+</section>
+<section class="section leadership"><div class="container"><h2>Leadership layout</h2><p>Dark section treatment. Researcher cards will appear only when real profiles are ready.</p></div></section>
+<section class="section container"><h2>Research team layout</h2><p>White section treatment with an automatically reflowing portrait grid.</p></section>
+{% endblock %}

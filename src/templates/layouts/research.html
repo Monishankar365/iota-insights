@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% from 'components.html' import page_banner with context %}
+{% block content %}
+{{ page_banner('research', 'Questions that connect us', 'Research', catalog.research_intro) }}
+<section class="container research-index" aria-label="Research categories"><div class="category-grid">{% for category in categories %}<article class="research-photo-card">
+<a class="research-photo-link" href="{{ ('/publications/#area-' ~ category.id) | url }}">
+<img src="{{ category.research_image | url }}" alt="" width="1200" height="800" loading="lazy">
+<h2>{{ category.title }} <span aria-hidden="true">↗</span></h2>
+</a>
+<p class="editorial">{{ category.description }}</p>
+</article>{% endfor %}</div></section>
+<section class="section surface"><div class="container catalog-callout"><div><h2>Explore the evidence.</h2><p>Browse publications across our four areas of research.</p></div><a class="button" href="{{ '/publications/' | url }}">View publications <span aria-hidden="true">↗</span></a></div></section>
+{% endblock %}

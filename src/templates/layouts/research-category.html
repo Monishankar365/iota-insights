@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% from 'components.html' import research_entry with context %}
+{% set category = page.category %}
+{% set entries = catalog_research | selectattr('categories', 'contains', category.id) | list %}
+{% block content %}
+<section class="section container category-intro">
+<div><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ '/research/' | url }}">Research</a><span aria-hidden="true"> / </span><span aria-current="page">{{ category.title }}</span></nav>
+<h1>{{ category.title }}</h1><p class="editorial">{{ category.description }}</p><p>{{ category.questions }}</p>
+<a class="text-link" href="{{ ('/publications/#area-' ~ category.id) | url }}">Publications in this area <span aria-hidden="true">↗</span></a></div>
+<img src="{{ category.image | url }}" alt="{{ category.image_alt }}" width="720" height="540"></section>
+<div class="container research-content">
+<aside><h2 class="small-heading">Research areas</h2><nav aria-label="Research areas"><ul class="area-nav">{% for area in categories %}<li><a href="{{ area.url | url }}"{% if area.id == category.id %} aria-current="page"{% endif %}>{{ area.title }}</a></li>{% endfor %}</ul></nav></aside>
+<div>
+{% if entries %}
+  {% for status, label in research_statuses %}
+  {% set records = entries | selectattr('status', 'equalto', status) | list %}
+  {% if records %}<section class="research-status" aria-labelledby="status-{{ status }}"><h2 id="status-{{ status }}">{{ label }}</h2>{% for record in records %}{{ research_entry(record) }}{% endfor %}</section>{% endif %}
+  {% endfor %}
+{% else %}<div class="empty-state"><p class="eyebrow">Research collection</p><h2>{{ catalog.research_empty_title }}</h2><p>{{ catalog.research_empty_text }}</p></div>{% endif %}
+</div></div>
+{% endblock %}

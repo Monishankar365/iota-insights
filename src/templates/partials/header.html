@@ -1,0 +1,13 @@
+{% from 'components.html' import navigation with context %}
+<header class="site-header">
+  <div class="container header-inner">
+    {% if '/' in available %}<a class="brand" href="{{ '/' | url }}" aria-label="iota insights home">{% else %}<span class="brand">{% endif %}
+      <img src="{{ site.logo | url }}" width="1944" height="809" alt="iota insights">
+    {% if '/' in available %}</a>{% else %}</span>{% endif %}
+    <nav class="desktop-nav" aria-label="Main navigation">{{ navigation() }}</nav>
+    <details class="mobile-nav">
+      <summary>Menu</summary>
+      <nav aria-label="Mobile navigation">{{ navigation() }}</nav>
+    </details>
+  </div>
+</header>

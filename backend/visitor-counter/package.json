@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  },
+  "name": "iota-visitor-counter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "check": "wrangler deploy --dry-run",
+    "deploy": "wrangler deploy"
+  }
+}

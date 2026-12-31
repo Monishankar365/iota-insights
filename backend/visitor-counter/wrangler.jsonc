@@ -1,0 +1,40 @@
+{
+  "name": "iota-visitor-counter",
+  "main": "entry.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {
+    "enabled": false
+  },
+  "vars": {
+    "ENABLED": "true",
+    "ALLOWED_ORIGINS": "https://iotainsights.org,https://www.iotainsights.org",
+    "COUNTER_TIMEZONE": "America/Chicago",
+    "PREVIEW_ORIGINS": "http://127.0.0.1:8000,http://localhost:8000"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "iota-visitor-counter",
+      "database_id": "0248c055-e1fb-45f2-96ac-02b85ff6a60a",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "RATE_LIMITER",
+      "namespace_id": "101501",
+      "simple": {
+        "limit": 60,
+        "period": 60
+      }
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "17 6 * * *"
+    ]
+  },
+  "account_id": "7e589268934834537281ca2a0b10e5b4"
+}

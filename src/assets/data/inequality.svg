@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-labelledby="title desc"><title id="title">Global inequality</title><desc id="desc">Distribution of pre-tax income: 0.591 in 1820, 0.677 in 2024.</desc>
+<rect width="400" height="260" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="13" fill="#526472">
+<text x="49" y="17">Gini coefficient (0–1)</text>
+<path d="M49 215.00H371" stroke="#d4dfe3" stroke-width="1"/>
+<text x="40" y="219.00" text-anchor="end">0</text>
+<path d="M49 170.00H371" stroke="#d4dfe3" stroke-width="1"/>
+<text x="40" y="174.00" text-anchor="end">0.25</text>
+<path d="M49 125.00H371" stroke="#d4dfe3" stroke-width="1"/>
+<text x="40" y="129.00" text-anchor="end">0.5</text>
+<path d="M49 80.00H371" stroke="#d4dfe3" stroke-width="1"/>
+<text x="40" y="84.00" text-anchor="end">0.75</text>
+<path d="M49 35.00H371" stroke="#d4dfe3" stroke-width="1"/>
+<text x="40" y="39.00" text-anchor="end">1</text>
+<text x="49.00" y="244" text-anchor="start">1820</text>
+<text x="175.27" y="244" text-anchor="middle">1900</text>
+<text x="269.98" y="244" text-anchor="middle">1960</text>
+<text x="371.00" y="244" text-anchor="end">2024</text>
+</g>
+<path d="M49.000 108.638L96.353 102.392" fill="none" stroke="#062b4f" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M96.353 102.392L143.706 94.166" fill="none" stroke="#062b4f" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M143.706 94.166L175.275 90.494" fill="none" stroke="#062b4f" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M175.275 90.494L191.059 90.458" fill="none" stroke="#062b4f" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M191.059 90.458L206.843 92.114" fill="none" stroke="#062b4f" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M206.843 92.114L222.627 96.218" fill="none" stroke="#062b4f" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M222.627 96.218L238.412 96.326" fill="none" stroke="#062b4f" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M238.412 96.326L254.196 97.280" fill="none" stroke="#062b4f" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M254.196 97.280L269.980 96.902" fill="none" stroke="#062b4f" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M269.980 96.902L285.765 95.426" fill="none" stroke="#062b4f" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M285.765 95.426L301.549 90.890" fill="none" stroke="#062b4f" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M301.549 90.890L303.127 91.214" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M303.127 91.214L304.706 91.916" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M304.706 91.916L306.284 91.700" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M306.284 91.700L307.863 91.538" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M307.863 91.538L309.441 91.250" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M309.441 91.250L311.020 90.908" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M311.020 90.908L312.598 90.782" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M312.598 90.782L314.176 90.152" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M314.176 90.152L315.755 89.576" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M315.755 89.576L317.333 89.306" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M317.333 89.306L318.912 88.946" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M318.912 88.946L320.490 88.298" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M320.490 88.298L322.069 88.352" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M322.069 88.352L323.647 87.866" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M323.647 87.866L325.225 88.046" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M325.225 88.046L326.804 87.506" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M326.804 87.506L328.382 87.668" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M328.382 87.668L329.961 87.110" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M329.961 87.110L331.539 86.984" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M331.539 86.984L333.118 86.408" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M333.118 86.408L334.696 86.642" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M334.696 86.642L336.275 86.966" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M336.275 86.966L337.853 87.146" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M337.853 87.146L339.431 87.380" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M339.431 87.380L341.010 87.362" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M341.010 87.362L342.588 87.866" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M342.588 87.866L344.167 88.244" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M344.167 88.244L345.745 89.000" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M345.745 89.000L347.324 90.584" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M347.324 90.584L348.902 90.854" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M348.902 90.854L350.480 91.052" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M350.480 91.052L352.059 91.628" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M352.059 91.628L353.637 91.916" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M353.637 91.916L355.216 92.618" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M355.216 92.618L356.794 92.798" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M356.794 92.798L358.373 92.996" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M358.373 92.996L359.951 92.870" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M359.951 92.870L361.529 93.068" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M361.529 93.068L363.108 93.464" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M363.108 93.464L364.686 93.410" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M364.686 93.410L366.265 92.798" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M366.265 92.798L367.843 92.798" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M367.843 92.798L369.422 93.014" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<path d="M369.422 93.014L371.000 93.158" fill="none" stroke="#062b4f" stroke-width="2.5"/>
+<circle cx="49.000" cy="108.638" r="2" fill="#062b4f"><title>1820: 0.5909</title></circle>
+<circle cx="96.353" cy="102.392" r="2" fill="#062b4f"><title>1850: 0.6256</title></circle>
+<circle cx="143.706" cy="94.166" r="2" fill="#062b4f"><title>1880: 0.6713</title></circle>
+<circle cx="175.275" cy="90.494" r="2" fill="#062b4f"><title>1900: 0.6917</title></circle>
+<circle cx="191.059" cy="90.458" r="2" fill="#062b4f"><title>1910: 0.6919</title></circle>
+<circle cx="206.843" cy="92.114" r="2" fill="#062b4f"><title>1920: 0.6827</title></circle>
+<circle cx="222.627" cy="96.218" r="2" fill="#062b4f"><title>1930: 0.6599</title></circle>
+<circle cx="238.412" cy="96.326" r="2" fill="#062b4f"><title>1940: 0.6593</title></circle>
+<circle cx="254.196" cy="97.280" r="2" fill="#062b4f"><title>1950: 0.654</title></circle>
+<circle cx="269.980" cy="96.902" r="2" fill="#062b4f"><title>1960: 0.6561</title></circle>
+<circle cx="285.765" cy="95.426" r="2" fill="#062b4f"><title>1970: 0.6643</title></circle>
+<circle cx="301.549" cy="90.890" r="2" fill="#062b4f"><title>1980: 0.6895</title></circle>
+<circle cx="303.127" cy="91.214" r="2" fill="#062b4f"><title>1981: 0.6877</title></circle>
+<circle cx="304.706" cy="91.916" r="2" fill="#062b4f"><title>1982: 0.6838</title></circle>
+<circle cx="306.284" cy="91.700" r="2" fill="#062b4f"><title>1983: 0.685</title></circle>
+<circle cx="307.863" cy="91.538" r="2" fill="#062b4f"><title>1984: 0.6859</title></circle>
+<circle cx="309.441" cy="91.250" r="2" fill="#062b4f"><title>1985: 0.6875</title></circle>
+<circle cx="311.020" cy="90.908" r="2" fill="#062b4f"><title>1986: 0.6894</title></circle>
+<circle cx="312.598" cy="90.782" r="2" fill="#062b4f"><title>1987: 0.6901</title></circle>
+<circle cx="314.176" cy="90.152" r="2" fill="#062b4f"><title>1988: 0.6936</title></circle>
+<circle cx="315.755" cy="89.576" r="2" fill="#062b4f"><title>1989: 0.6968</title></circle>
+<circle cx="317.333" cy="89.306" r="2" fill="#062b4f"><title>1990: 0.6983</title></circle>
+<circle cx="318.912" cy="88.946" r="2" fill="#062b4f"><title>1991: 0.7003</title></circle>
+<circle cx="320.490" cy="88.298" r="2" fill="#062b4f"><title>1992: 0.7039</title></circle>
+<circle cx="322.069" cy="88.352" r="2" fill="#062b4f"><title>1993: 0.7036</title></circle>
+<circle cx="323.647" cy="87.866" r="2" fill="#062b4f"><title>1994: 0.7063</title></circle>
+<circle cx="325.225" cy="88.046" r="2" fill="#062b4f"><title>1995: 0.7053</title></circle>
+<circle cx="326.804" cy="87.506" r="2" fill="#062b4f"><title>1996: 0.7083</title></circle>
+<circle cx="328.382" cy="87.668" r="2" fill="#062b4f"><title>1997: 0.7074</title></circle>
+<circle cx="329.961" cy="87.110" r="2" fill="#062b4f"><title>1998: 0.7105</title></circle>
+<circle cx="331.539" cy="86.984" r="2" fill="#062b4f"><title>1999: 0.7112</title></circle>
+<circle cx="333.118" cy="86.408" r="2" fill="#062b4f"><title>2000: 0.7144</title></circle>
+<circle cx="334.696" cy="86.642" r="2" fill="#062b4f"><title>2001: 0.7131</title></circle>
+<circle cx="336.275" cy="86.966" r="2" fill="#062b4f"><title>2002: 0.7113</title></circle>
+<circle cx="337.853" cy="87.146" r="2" fill="#062b4f"><title>2003: 0.7103</title></circle>
+<circle cx="339.431" cy="87.380" r="2" fill="#062b4f"><title>2004: 0.709</title></circle>
+<circle cx="341.010" cy="87.362" r="2" fill="#062b4f"><title>2005: 0.7091</title></circle>
+<circle cx="342.588" cy="87.866" r="2" fill="#062b4f"><title>2006: 0.7063</title></circle>
+<circle cx="344.167" cy="88.244" r="2" fill="#062b4f"><title>2007: 0.7042</title></circle>
+<circle cx="345.745" cy="89.000" r="2" fill="#062b4f"><title>2008: 0.7</title></circle>
+<circle cx="347.324" cy="90.584" r="2" fill="#062b4f"><title>2009: 0.6912</title></circle>
+<circle cx="348.902" cy="90.854" r="2" fill="#062b4f"><title>2010: 0.6897</title></circle>
+<circle cx="350.480" cy="91.052" r="2" fill="#062b4f"><title>2011: 0.6886</title></circle>
+<circle cx="352.059" cy="91.628" r="2" fill="#062b4f"><title>2012: 0.6854</title></circle>
+<circle cx="353.637" cy="91.916" r="2" fill="#062b4f"><title>2013: 0.6838</title></circle>
+<circle cx="355.216" cy="92.618" r="2" fill="#062b4f"><title>2014: 0.6799</title></circle>
+<circle cx="356.794" cy="92.798" r="2" fill="#062b4f"><title>2015: 0.6789</title></circle>
+<circle cx="358.373" cy="92.996" r="2" fill="#062b4f"><title>2016: 0.6778</title></circle>
+<circle cx="359.951" cy="92.870" r="2" fill="#062b4f"><title>2017: 0.6785</title></circle>
+<circle cx="361.529" cy="93.068" r="2" fill="#062b4f"><title>2018: 0.6774</title></circle>
+<circle cx="363.108" cy="93.464" r="2" fill="#062b4f"><title>2019: 0.6752</title></circle>
+<circle cx="364.686" cy="93.410" r="2" fill="#062b4f"><title>2020: 0.6755</title></circle>
+<circle cx="366.265" cy="92.798" r="2" fill="#062b4f"><title>2021: 0.6789</title></circle>
+<circle cx="367.843" cy="92.798" r="2" fill="#062b4f"><title>2022: 0.6789</title></circle>
+<circle cx="369.422" cy="93.014" r="2" fill="#062b4f"><title>2023: 0.6777</title></circle>
+<circle cx="371.000" cy="93.158" r="2" fill="#062b4f"><title>2024: 0.6769</title></circle>
+</svg>

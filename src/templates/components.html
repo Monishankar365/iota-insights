@@ -1,0 +1,76 @@
+{% macro navigation() -%}
+<ul class="nav-list">{% for item in site.navigation %}<li>
+{% if item.url in available %}<a href="{{ item.url | url }}"{% if page.url == item.url %} aria-current="page"{% elif item.url != '/' and page.url.startswith(item.url) %} aria-current="location"{% endif %}>{{ item.label }}</a>{% elif item.get('fallback') and '/' in available %}<a href="{{ item.fallback | url }}">{{ item.label }}</a>{% else %}<span class="nav-pending" aria-disabled="true" title="{{ item.label }} page coming soon">{{ item.label }}</span>{% endif %}
+</li>{% endfor %}</ul>
+{%- endmacro %}
+
+{% macro category_card(category, show_image=true, heading="h3", destination=none) -%}
+{% set target = destination or category.url %}
+<article class="category-card">
+{% if show_image and category.image %}<img src="{{ category.image | url }}" alt="" loading="lazy">{% endif %}
+<{{ heading }}>{% if target.split('#')[0] in available %}<a href="{{ target | url }}">{{ category.title }} <span aria-hidden="true">↗</span></a>{% else %}{{ category.title }}{% endif %}</{{ heading }}>
+{% if category.description %}<p class="editorial">{{ category.description }}</p>{% endif %}
+</article>
+{%- endmacro %}
+
+{% macro publication(record, catalog=false, anchor=none) -%}
+<article class="publication"{% if catalog %} id="publication-{{ anchor or record.id }}" data-publication data-year="{{ record.year | default('', true) }}" data-title="{{ record.title }}"{% endif %} data-categories="{{ record.categories | default([]) | join(' ') }}">
+{% if catalog %}
+<p class="bibliography-entry">{% if record.citation | default(none) %}{% if record.journal | default(none) and record.journal in record.citation %}{% set parts = record.citation.split(record.journal, 1) %}{{ parts[0] }}<cite>{{ record.journal }}</cite>{{ parts[1] }}{% else %}{{ record.citation }}{% endif %}{% else %}{% for author in record.authors %}{% if not loop.first %}{% if loop.last %}, &amp; {% else %}, {% endif %}{% endif %}{{ author }}{% endfor %}{% if record.year %} ({{ record.year }}).{% endif %} {{ record.title.rstrip('.') }}.{% if record.journal | default(none) %} <cite>{{ record.journal }}</cite>{% if record.volume | default(none) %}, {{ record.volume }}{% endif %}{% if record.issue | default(none) %}({{ record.issue }}){% endif %}{% if record.pages | default(none) %}, {{ record.pages }}{% endif %}.{% endif %}{% endif %}
+{% if record.doi | default(none) %} <a href="{{ record.doi | doi_url | url }}">{{ record.doi | doi_url }}</a>{% endif %}
+{% if record.external_url | default(none) %} <a href="{{ record.external_url | url }}">Publication</a>{% endif %}
+{% if record.pdf | default(none) %} <a href="{{ record.pdf | url }}" download>Download PDF</a>{% endif %}</p>
+{% if record.abstract | default(none) %}<details><summary>Abstract</summary><p>{{ record.abstract }}</p></details>{% endif %}
+{% else %}
+<h3>{{ record.title }}</h3>
+{% if record.authors | default([]) %}<p>{{ record.authors | join(', ') }}</p>{% endif %}
+{% if record.year | default(none) or record.journal | default(none) %}<p class="muted">{{ record.year | default('', true) }}{% if record.journal | default(none) %} · <cite>{{ record.journal }}</cite>{% endif %}</p>{% endif %}
+{% if record.abstract | default(none) %}<details><summary>Abstract</summary><p>{{ record.abstract }}</p></details>{% endif %}
+{% if record.categories | default([]) %}<ul class="area-tags" aria-label="Research areas">{% for category in categories if category.id in record.categories %}<li>{{ category.title }}</li>{% endfor %}</ul>{% endif %}
+<details class="citation-details"><summary>Citation</summary><p class="citation-text">{{ record | citation }}</p></details>
+<ul class="link-list">
+{% if record.doi | default(none) %}<li><a href="{{ record.doi | doi_url | url }}">DOI: {{ record.doi }}</a></li>{% endif %}
+{% if record.external_url | default(none) %}<li><a href="{{ record.external_url | url }}">Publication</a></li>{% endif %}
+{% if record.pdf | default(none) %}<li><a href="{{ record.pdf | url }}" download>Download PDF</a></li>{% endif %}
+</ul>
+{% endif %}</article>
+{%- endmacro %}
+
+{% macro research_entry(record) -%}
+<article class="research-entry" id="research-{{ record.id }}">
+<h3>{{ record.title }}</h3><p>{{ record.description }}</p>
+{% set related = catalog_publications | selectattr('id', 'in', record.publication_ids | default([])) | list %}
+{% if related %}<ul class="related-publications">{% for paper in related %}<li><a href="{{ ('/publications/#publication-' ~ paper.id) | url }}">{{ paper.title }}</a></li>{% endfor %}</ul>{% endif %}
+{% if record.external_url | default(none) or record.pdf | default(none) or record.doi | default(none) %}<ul class="link-list">
+{% if record.external_url | default(none) %}<li><a href="{{ record.external_url | url }}">Research link</a></li>{% endif %}
+{% if record.doi | default(none) %}<li><a href="{{ record.doi | doi_url | url }}">DOI: {{ record.doi }}</a></li>{% endif %}
+{% if record.pdf | default(none) %}<li><a href="{{ record.pdf | url }}" download>Download PDF</a></li>{% endif %}
+</ul>{% endif %}
+</article>
+{%- endmacro %}
+
+{% macro person_card(person) -%}
+{% if person.published %}
+<article class="person-card">
+{% set destination = '/people/' ~ person.id ~ '/' %}
+{% if person.get('photo') %}
+{% if destination in available %}<a href="{{ destination | url }}" aria-label="View {{ person.name }} profile">{% endif %}
+<img src="{{ person.photo | url }}" alt="{{ person.name }}" loading="lazy" width="600" height="750">
+{% if destination in available %}</a>{% endif %}
+{% endif %}
+<div class="person-card-body"><h3>{% if destination in available %}<a href="{{ destination | url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</h3>
+<p>{{ person.designation }}</p>{% if person.interests %}<p class="small">{{ person.interests | join(' · ') }}</p>{% endif %}</div>
+</article>
+{% endif %}
+{%- endmacro %}
+
+
+{% macro page_banner(key, eyebrow, title, introduction, context=none) -%}
+<header class="page-banner">
+<img class="page-banner-image" src="{{ banners[key].image | url }}" alt="" width="1800" height="600" fetchpriority="high">
+<div class="container page-banner-inner{% if caller is defined %} page-banner-with-search{% endif %}">
+<div class="page-banner-copy"><p class="eyebrow">{{ eyebrow }}</p><h1>{{ title }}</h1><p class="editorial">{{ introduction }}</p>{% if context %}<p class="page-banner-context">{{ context }}</p>{% endif %}</div>
+{% if caller is defined %}{{ caller() }}{% endif %}
+</div>
+</header>
+{%- endmacro %}

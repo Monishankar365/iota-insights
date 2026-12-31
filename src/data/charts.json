@@ -1,0 +1,1905 @@
+[
+  {
+    "id": "poverty",
+    "title": "Global poverty",
+    "subtitle": "Below $3 a day (2021 PPP)",
+    "unit": "%",
+    "axis_label": "Share of world population (%)",
+    "limits": [
+      0,
+      50
+    ],
+    "ticks": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "year_ticks": [
+      1990,
+      2000,
+      2010,
+      2022
+    ],
+    "color": "#087f79",
+    "points": [
+      {
+        "year": 1990,
+        "value": 43.4143990278244
+      },
+      {
+        "year": 1991,
+        "value": 43.11846196651459
+      },
+      {
+        "year": 1992,
+        "value": 42.50909388065338
+      },
+      {
+        "year": 1993,
+        "value": 42.05637872219086
+      },
+      {
+        "year": 1994,
+        "value": 40.73289930820465
+      },
+      {
+        "year": 1995,
+        "value": 39.40418362617493
+      },
+      {
+        "year": 1996,
+        "value": 38.07438015937805
+      },
+      {
+        "year": 1997,
+        "value": 37.688758969306946
+      },
+      {
+        "year": 1998,
+        "value": 37.91733682155609
+      },
+      {
+        "year": 1999,
+        "value": 37.32561469078064
+      },
+      {
+        "year": 2000,
+        "value": 36.20489239692688
+      },
+      {
+        "year": 2001,
+        "value": 35.2544367313385
+      },
+      {
+        "year": 2002,
+        "value": 33.739686012268066
+      },
+      {
+        "year": 2003,
+        "value": 32.15485215187073
+      },
+      {
+        "year": 2004,
+        "value": 30.262309312820435
+      },
+      {
+        "year": 2005,
+        "value": 28.329738974571228
+      },
+      {
+        "year": 2006,
+        "value": 26.992404460906982
+      },
+      {
+        "year": 2007,
+        "value": 25.285276770591736
+      },
+      {
+        "year": 2008,
+        "value": 24.138276278972626
+      },
+      {
+        "year": 2009,
+        "value": 23.06017130613327
+      },
+      {
+        "year": 2010,
+        "value": 20.98396122455597
+      },
+      {
+        "year": 2011,
+        "value": 19.10192221403122
+      },
+      {
+        "year": 2012,
+        "value": 17.825224995613098
+      },
+      {
+        "year": 2013,
+        "value": 15.503941476345062
+      },
+      {
+        "year": 2014,
+        "value": 14.507512748241425
+      },
+      {
+        "year": 2015,
+        "value": 13.421565294265747
+      },
+      {
+        "year": 2016,
+        "value": 12.573675811290741
+      },
+      {
+        "year": 2017,
+        "value": 11.79322600364685
+      },
+      {
+        "year": 2018,
+        "value": 11.11886128783226
+      },
+      {
+        "year": 2019,
+        "value": 10.763254761695862
+      },
+      {
+        "year": 2020,
+        "value": 11.410334706306458
+      },
+      {
+        "year": 2021,
+        "value": 11.317925900220871
+      },
+      {
+        "year": 2022,
+        "value": 10.874415189027786
+      },
+      {
+        "year": 2023,
+        "value": 10.474643111228943
+      },
+      {
+        "year": 2024,
+        "value": 10.124265402555466
+      }
+    ],
+    "source_label": "World Bank PIP · via Our World in Data",
+    "source_url": "https://ourworldindata.org/grapher/share-of-population-in-extreme-poverty",
+    "original_url": "https://pip.worldbank.org/",
+    "version": "PIP 20260922_2021; OWID update 2026-09-22",
+    "note": "Modern survey-based global estimates, 1990–2024. The $3 threshold uses 2021 purchasing power parity. National surveys measure income or consumption; harmonization and estimation introduce uncertainty. 2024 is the latest year with sufficient survey coverage in this release. Excludes the 2025–2026 nowcasts. Global aggregates align surveys to common years using statistical estimation; they are not a census or same-year survey of every country.",
+    "citation": "World Bank Poverty and Inequality Platform (2026), with major processing by Our World in Data. Share of population in poverty ($3 a day).",
+    "license": "CC BY 4.0; World Bank dataset terms apply.",
+    "license_url": "https://datacatalog.worldbank.org/public-licenses",
+    "range": "1990–2024",
+    "first_value": "43.4%",
+    "last_value": "10.1%",
+    "summary": "Below $3 a day (2021 PPP): 43.4% in 1990, 10.1% in 2024.",
+    "accessed": "2026-12-12",
+    "csv": "/assets/data/poverty.csv",
+    "image": "/assets/data/poverty.svg"
+  },
+  {
+    "id": "poverty-historical",
+    "title": "Historical reconstruction",
+    "subtitle": "Unable to afford basic needs; locally priced baskets",
+    "unit": "%",
+    "axis_label": "Share of world population (%)",
+    "limits": [
+      0,
+      100
+    ],
+    "ticks": [],
+    "year_ticks": [],
+    "color": "#168ac2",
+    "points": [
+      {
+        "year": 1820,
+        "value": 75.64665
+      },
+      {
+        "year": 1821,
+        "value": 75.4302
+      },
+      {
+        "year": 1822,
+        "value": 75.425644
+      },
+      {
+        "year": 1823,
+        "value": 75.30461
+      },
+      {
+        "year": 1824,
+        "value": 75.14515
+      },
+      {
+        "year": 1825,
+        "value": 75.157135
+      },
+      {
+        "year": 1826,
+        "value": 75.11425
+      },
+      {
+        "year": 1827,
+        "value": 75.04524
+      },
+      {
+        "year": 1828,
+        "value": 74.97645
+      },
+      {
+        "year": 1829,
+        "value": 74.90955
+      },
+      {
+        "year": 1830,
+        "value": 74.94957
+      },
+      {
+        "year": 1831,
+        "value": 74.94343
+      },
+      {
+        "year": 1832,
+        "value": 74.90506
+      },
+      {
+        "year": 1833,
+        "value": 74.888374
+      },
+      {
+        "year": 1834,
+        "value": 74.78341
+      },
+      {
+        "year": 1835,
+        "value": 74.57257
+      },
+      {
+        "year": 1836,
+        "value": 74.65589
+      },
+      {
+        "year": 1837,
+        "value": 74.72075
+      },
+      {
+        "year": 1838,
+        "value": 74.59867
+      },
+      {
+        "year": 1839,
+        "value": 74.67003
+      },
+      {
+        "year": 1840,
+        "value": 74.73155
+      },
+      {
+        "year": 1841,
+        "value": 74.598465
+      },
+      {
+        "year": 1842,
+        "value": 74.71372
+      },
+      {
+        "year": 1843,
+        "value": 74.6849
+      },
+      {
+        "year": 1844,
+        "value": 74.483635
+      },
+      {
+        "year": 1845,
+        "value": 74.29022
+      },
+      {
+        "year": 1846,
+        "value": 74.3845
+      },
+      {
+        "year": 1847,
+        "value": 74.31656
+      },
+      {
+        "year": 1848,
+        "value": 74.194176
+      },
+      {
+        "year": 1849,
+        "value": 73.93325
+      },
+      {
+        "year": 1850,
+        "value": 73.80684
+      },
+      {
+        "year": 1851,
+        "value": 73.37928
+      },
+      {
+        "year": 1852,
+        "value": 73.1896
+      },
+      {
+        "year": 1853,
+        "value": 73.14064
+      },
+      {
+        "year": 1854,
+        "value": 73.1455
+      },
+      {
+        "year": 1855,
+        "value": 73.073875
+      },
+      {
+        "year": 1856,
+        "value": 73.04457
+      },
+      {
+        "year": 1857,
+        "value": 72.696495
+      },
+      {
+        "year": 1858,
+        "value": 72.616035
+      },
+      {
+        "year": 1859,
+        "value": 72.39063
+      },
+      {
+        "year": 1860,
+        "value": 72.05271
+      },
+      {
+        "year": 1861,
+        "value": 72.121864
+      },
+      {
+        "year": 1862,
+        "value": 72.198166
+      },
+      {
+        "year": 1863,
+        "value": 71.67325
+      },
+      {
+        "year": 1864,
+        "value": 71.40468
+      },
+      {
+        "year": 1865,
+        "value": 71.94652
+      },
+      {
+        "year": 1866,
+        "value": 71.902596
+      },
+      {
+        "year": 1867,
+        "value": 71.90646
+      },
+      {
+        "year": 1868,
+        "value": 71.58098
+      },
+      {
+        "year": 1869,
+        "value": 71.49569
+      },
+      {
+        "year": 1870,
+        "value": 71.4972
+      },
+      {
+        "year": 1871,
+        "value": 71.16474
+      },
+      {
+        "year": 1872,
+        "value": 70.2785
+      },
+      {
+        "year": 1873,
+        "value": 69.85828
+      },
+      {
+        "year": 1874,
+        "value": 69.492836
+      },
+      {
+        "year": 1875,
+        "value": 68.943794
+      },
+      {
+        "year": 1876,
+        "value": 68.768135
+      },
+      {
+        "year": 1877,
+        "value": 68.44768
+      },
+      {
+        "year": 1878,
+        "value": 68.1047
+      },
+      {
+        "year": 1879,
+        "value": 67.73137
+      },
+      {
+        "year": 1880,
+        "value": 66.63567
+      },
+      {
+        "year": 1881,
+        "value": 66.527725
+      },
+      {
+        "year": 1882,
+        "value": 65.80884
+      },
+      {
+        "year": 1883,
+        "value": 65.87432
+      },
+      {
+        "year": 1884,
+        "value": 65.85485
+      },
+      {
+        "year": 1885,
+        "value": 65.17538
+      },
+      {
+        "year": 1886,
+        "value": 65.321465
+      },
+      {
+        "year": 1887,
+        "value": 63.903175
+      },
+      {
+        "year": 1888,
+        "value": 63.249325
+      },
+      {
+        "year": 1889,
+        "value": 63.248566
+      },
+      {
+        "year": 1890,
+        "value": 61.98895
+      },
+      {
+        "year": 1891,
+        "value": 63.54091
+      },
+      {
+        "year": 1892,
+        "value": 62.274933
+      },
+      {
+        "year": 1893,
+        "value": 61.729095
+      },
+      {
+        "year": 1894,
+        "value": 61.058117
+      },
+      {
+        "year": 1895,
+        "value": 61.096046
+      },
+      {
+        "year": 1896,
+        "value": 61.705532
+      },
+      {
+        "year": 1897,
+        "value": 59.6291
+      },
+      {
+        "year": 1898,
+        "value": 58.857594
+      },
+      {
+        "year": 1899,
+        "value": 59.909203
+      },
+      {
+        "year": 1900,
+        "value": 59.743637
+      },
+      {
+        "year": 1901,
+        "value": 59.639885
+      },
+      {
+        "year": 1902,
+        "value": 58.319164
+      },
+      {
+        "year": 1903,
+        "value": 57.874184
+      },
+      {
+        "year": 1904,
+        "value": 57.911972
+      },
+      {
+        "year": 1905,
+        "value": 58.207954
+      },
+      {
+        "year": 1906,
+        "value": 57.607376
+      },
+      {
+        "year": 1907,
+        "value": 58.599976
+      },
+      {
+        "year": 1908,
+        "value": 58.714733
+      },
+      {
+        "year": 1909,
+        "value": 56.630535
+      },
+      {
+        "year": 1910,
+        "value": 56.48594
+      },
+      {
+        "year": 1911,
+        "value": 56.70673
+      },
+      {
+        "year": 1912,
+        "value": 55.91134
+      },
+      {
+        "year": 1913,
+        "value": 55.680283
+      },
+      {
+        "year": 1914,
+        "value": 55.60597
+      },
+      {
+        "year": 1915,
+        "value": 55.917397
+      },
+      {
+        "year": 1916,
+        "value": 55.566788
+      },
+      {
+        "year": 1917,
+        "value": 56.427826
+      },
+      {
+        "year": 1918,
+        "value": 59.932407
+      },
+      {
+        "year": 1919,
+        "value": 58.391174
+      },
+      {
+        "year": 1920,
+        "value": 59.210365
+      },
+      {
+        "year": 1921,
+        "value": 58.826477
+      },
+      {
+        "year": 1922,
+        "value": 57.41924
+      },
+      {
+        "year": 1923,
+        "value": 57.32501
+      },
+      {
+        "year": 1924,
+        "value": 55.96952
+      },
+      {
+        "year": 1925,
+        "value": 55.006325
+      },
+      {
+        "year": 1926,
+        "value": 54.24211
+      },
+      {
+        "year": 1927,
+        "value": 53.992653
+      },
+      {
+        "year": 1928,
+        "value": 53.129166
+      },
+      {
+        "year": 1929,
+        "value": 52.49113
+      },
+      {
+        "year": 1930,
+        "value": 52.66788
+      },
+      {
+        "year": 1931,
+        "value": 53.157646
+      },
+      {
+        "year": 1932,
+        "value": 53.196545
+      },
+      {
+        "year": 1933,
+        "value": 54.08329
+      },
+      {
+        "year": 1934,
+        "value": 53.516644
+      },
+      {
+        "year": 1935,
+        "value": 52.597103
+      },
+      {
+        "year": 1936,
+        "value": 51.65908
+      },
+      {
+        "year": 1937,
+        "value": 51.7976
+      },
+      {
+        "year": 1938,
+        "value": 51.857796
+      },
+      {
+        "year": 1939,
+        "value": 51.227306
+      },
+      {
+        "year": 1940,
+        "value": 51.083633
+      },
+      {
+        "year": 1941,
+        "value": 50.860176
+      },
+      {
+        "year": 1942,
+        "value": 51.43239
+      },
+      {
+        "year": 1943,
+        "value": 51.138573
+      },
+      {
+        "year": 1944,
+        "value": 53.231056
+      },
+      {
+        "year": 1945,
+        "value": 55.087822
+      },
+      {
+        "year": 1946,
+        "value": 56.036194
+      },
+      {
+        "year": 1947,
+        "value": 54.95786
+      },
+      {
+        "year": 1948,
+        "value": 53.57997
+      },
+      {
+        "year": 1949,
+        "value": 52.566753
+      },
+      {
+        "year": 1950,
+        "value": 53.131832
+      },
+      {
+        "year": 1951,
+        "value": 52.343662
+      },
+      {
+        "year": 1952,
+        "value": 52.11898
+      },
+      {
+        "year": 1953,
+        "value": 51.1927
+      },
+      {
+        "year": 1954,
+        "value": 50.997063
+      },
+      {
+        "year": 1955,
+        "value": 49.14685
+      },
+      {
+        "year": 1956,
+        "value": 47.67253
+      },
+      {
+        "year": 1957,
+        "value": 47.645596
+      },
+      {
+        "year": 1958,
+        "value": 47.44426
+      },
+      {
+        "year": 1959,
+        "value": 47.065205
+      },
+      {
+        "year": 1960,
+        "value": 47.51424
+      },
+      {
+        "year": 1961,
+        "value": 46.840305
+      },
+      {
+        "year": 1962,
+        "value": 46.114
+      },
+      {
+        "year": 1963,
+        "value": 44.61336
+      },
+      {
+        "year": 1964,
+        "value": 46.204697
+      },
+      {
+        "year": 1965,
+        "value": 46.977463
+      },
+      {
+        "year": 1966,
+        "value": 46.37263
+      },
+      {
+        "year": 1967,
+        "value": 45.474426
+      },
+      {
+        "year": 1968,
+        "value": 46.270744
+      },
+      {
+        "year": 1969,
+        "value": 45.35183
+      },
+      {
+        "year": 1970,
+        "value": 44.620316
+      },
+      {
+        "year": 1971,
+        "value": 44.09827
+      },
+      {
+        "year": 1972,
+        "value": 43.66395
+      },
+      {
+        "year": 1973,
+        "value": 42.89644
+      },
+      {
+        "year": 1974,
+        "value": 42.320038
+      },
+      {
+        "year": 1975,
+        "value": 41.506992
+      },
+      {
+        "year": 1976,
+        "value": 40.306316
+      },
+      {
+        "year": 1977,
+        "value": 39.466114
+      },
+      {
+        "year": 1978,
+        "value": 38.313164
+      },
+      {
+        "year": 1979,
+        "value": 36.39864
+      },
+      {
+        "year": 1980,
+        "value": 33.856823
+      },
+      {
+        "year": 1981,
+        "value": 34.917545
+      },
+      {
+        "year": 1982,
+        "value": 35.692173
+      },
+      {
+        "year": 1983,
+        "value": 35.534546
+      },
+      {
+        "year": 1984,
+        "value": 34.41214
+      },
+      {
+        "year": 1985,
+        "value": 33.00078
+      },
+      {
+        "year": 1986,
+        "value": 33.463593
+      },
+      {
+        "year": 1987,
+        "value": 34.111526
+      },
+      {
+        "year": 1988,
+        "value": 35.01445
+      },
+      {
+        "year": 1989,
+        "value": 33.705303
+      },
+      {
+        "year": 1990,
+        "value": 30.859446
+      },
+      {
+        "year": 1991,
+        "value": 32.82375
+      },
+      {
+        "year": 1992,
+        "value": 34.298603
+      },
+      {
+        "year": 1993,
+        "value": 35.235382
+      },
+      {
+        "year": 1994,
+        "value": 35.973114
+      },
+      {
+        "year": 1995,
+        "value": 35.81416
+      },
+      {
+        "year": 1996,
+        "value": 32.358135
+      },
+      {
+        "year": 1997,
+        "value": 28.96538
+      },
+      {
+        "year": 1998,
+        "value": 31.590996
+      },
+      {
+        "year": 1999,
+        "value": 28.388044
+      },
+      {
+        "year": 2000,
+        "value": 25.332125
+      },
+      {
+        "year": 2001,
+        "value": 23.196589
+      },
+      {
+        "year": 2002,
+        "value": 21.799368
+      },
+      {
+        "year": 2003,
+        "value": 21.592606
+      },
+      {
+        "year": 2004,
+        "value": 22.312216
+      },
+      {
+        "year": 2005,
+        "value": 19.503193
+      },
+      {
+        "year": 2006,
+        "value": 18.60682
+      },
+      {
+        "year": 2007,
+        "value": 17.602936
+      },
+      {
+        "year": 2008,
+        "value": 18.305101
+      },
+      {
+        "year": 2009,
+        "value": 17.255905
+      },
+      {
+        "year": 2010,
+        "value": 16.967754
+      },
+      {
+        "year": 2011,
+        "value": 15.987232
+      },
+      {
+        "year": 2012,
+        "value": 15.933268
+      },
+      {
+        "year": 2013,
+        "value": 13.704109
+      },
+      {
+        "year": 2014,
+        "value": 12.4456005
+      },
+      {
+        "year": 2015,
+        "value": 12.178861
+      },
+      {
+        "year": 2016,
+        "value": 11.304464
+      },
+      {
+        "year": 2017,
+        "value": 10.887149
+      },
+      {
+        "year": 2018,
+        "value": 10.014513
+      }
+    ],
+    "source_label": "Michalis Moatsos (2021) · via Our World in Data",
+    "source_url": "https://ourworldindata.org/grapher/share-of-population-living-in-extreme-poverty-lines-cbn",
+    "original_url": "https://doi.org/10.1787/3d96efc5-en",
+    "version": "Moatsos 2021; OWID snapshot downloaded 2026-12-13",
+    "note": "Historical reconstruction, 1820–2018, using the cost-of-basic-needs approach. Country- and year-specific baskets cover basic nutrition, shelter and other needs at local prices. This is not a fixed international-dollar line and has no common PPP-dollar threshold with the modern series. The source uses historical reconstruction and imputation; these are not direct household-survey observations. All annual estimates are supplied by the source; no values are extrapolated or filled by this site.",
+    "citation": "Moatsos, M. (2021), Global extreme poverty: Present and past since 1820, in How Was Life? Volume II, OECD; processed by Our World in Data.",
+    "license": "Our World in Data attribution; original source terms apply.",
+    "license_url": "https://ourworldindata.org/grapher/share-of-population-living-in-extreme-poverty-lines-cbn",
+    "range": "1820–2018",
+    "first_value": "75.6%",
+    "last_value": "10.0%",
+    "summary": "Unable to afford basic needs; locally priced baskets: 75.6% in 1820, 10.0% in 2018.",
+    "accessed": "2026-12-13",
+    "csv": "/assets/data/poverty-historical.csv",
+    "image": "/assets/data/poverty-historical.svg"
+  },
+  {
+    "id": "inequality",
+    "title": "Global inequality",
+    "subtitle": "Distribution of pre-tax income",
+    "unit": "Gini",
+    "axis_label": "Gini coefficient (0–1)",
+    "limits": [
+      0,
+      1
+    ],
+    "ticks": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "year_ticks": [
+      1820,
+      1900,
+      1960,
+      2024
+    ],
+    "color": "#062b4f",
+    "points": [
+      {
+        "year": 1820,
+        "value": 0.5909
+      },
+      {
+        "year": 1850,
+        "value": 0.6256
+      },
+      {
+        "year": 1880,
+        "value": 0.6713
+      },
+      {
+        "year": 1900,
+        "value": 0.6917
+      },
+      {
+        "year": 1910,
+        "value": 0.6919
+      },
+      {
+        "year": 1920,
+        "value": 0.6827
+      },
+      {
+        "year": 1930,
+        "value": 0.6599
+      },
+      {
+        "year": 1940,
+        "value": 0.6593
+      },
+      {
+        "year": 1950,
+        "value": 0.654
+      },
+      {
+        "year": 1960,
+        "value": 0.6561
+      },
+      {
+        "year": 1970,
+        "value": 0.6643
+      },
+      {
+        "year": 1980,
+        "value": 0.6895
+      },
+      {
+        "year": 1981,
+        "value": 0.6877
+      },
+      {
+        "year": 1982,
+        "value": 0.6838
+      },
+      {
+        "year": 1983,
+        "value": 0.685
+      },
+      {
+        "year": 1984,
+        "value": 0.6859
+      },
+      {
+        "year": 1985,
+        "value": 0.6875
+      },
+      {
+        "year": 1986,
+        "value": 0.6894
+      },
+      {
+        "year": 1987,
+        "value": 0.6901
+      },
+      {
+        "year": 1988,
+        "value": 0.6936
+      },
+      {
+        "year": 1989,
+        "value": 0.6968
+      },
+      {
+        "year": 1990,
+        "value": 0.6983
+      },
+      {
+        "year": 1991,
+        "value": 0.7003
+      },
+      {
+        "year": 1992,
+        "value": 0.7039
+      },
+      {
+        "year": 1993,
+        "value": 0.7036
+      },
+      {
+        "year": 1994,
+        "value": 0.7063
+      },
+      {
+        "year": 1995,
+        "value": 0.7053
+      },
+      {
+        "year": 1996,
+        "value": 0.7083
+      },
+      {
+        "year": 1997,
+        "value": 0.7074
+      },
+      {
+        "year": 1998,
+        "value": 0.7105
+      },
+      {
+        "year": 1999,
+        "value": 0.7112
+      },
+      {
+        "year": 2000,
+        "value": 0.7144
+      },
+      {
+        "year": 2001,
+        "value": 0.7131
+      },
+      {
+        "year": 2002,
+        "value": 0.7113
+      },
+      {
+        "year": 2003,
+        "value": 0.7103
+      },
+      {
+        "year": 2004,
+        "value": 0.709
+      },
+      {
+        "year": 2005,
+        "value": 0.7091
+      },
+      {
+        "year": 2006,
+        "value": 0.7063
+      },
+      {
+        "year": 2007,
+        "value": 0.7042
+      },
+      {
+        "year": 2008,
+        "value": 0.7
+      },
+      {
+        "year": 2009,
+        "value": 0.6912
+      },
+      {
+        "year": 2010,
+        "value": 0.6897
+      },
+      {
+        "year": 2011,
+        "value": 0.6886
+      },
+      {
+        "year": 2012,
+        "value": 0.6854
+      },
+      {
+        "year": 2013,
+        "value": 0.6838
+      },
+      {
+        "year": 2014,
+        "value": 0.6799
+      },
+      {
+        "year": 2015,
+        "value": 0.6789
+      },
+      {
+        "year": 2016,
+        "value": 0.6778
+      },
+      {
+        "year": 2017,
+        "value": 0.6785
+      },
+      {
+        "year": 2018,
+        "value": 0.6774
+      },
+      {
+        "year": 2019,
+        "value": 0.6752
+      },
+      {
+        "year": 2020,
+        "value": 0.6755
+      },
+      {
+        "year": 2021,
+        "value": 0.6789
+      },
+      {
+        "year": 2022,
+        "value": 0.6789
+      },
+      {
+        "year": 2023,
+        "value": 0.6777
+      },
+      {
+        "year": 2024,
+        "value": 0.6769
+      }
+    ],
+    "source_label": "World Inequality Database · via Our World in Data",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid",
+    "original_url": "https://wid.world/",
+    "version": "OWID/WID dataset version 2026-06-18",
+    "note": "Global pre-tax income Gini, not an average of country Ginis. Higher values mean greater inequality. Pensions are included in income. Historical estimates have uneven coverage; dashed lines connect nonconsecutive source years and are not additional observations. Uncertainty intervals are not shown.",
+    "citation": "World Inequality Database (WID.world) (2026), with major processing by Our World in Data. Gini coefficient (before tax).",
+    "license": "CC BY 4.0, as recorded in OWID source metadata.",
+    "license_url": "https://api.ourworldindata.org/v1/indicators/1290172.metadata.json",
+    "range": "1820–2024",
+    "first_value": "0.591",
+    "last_value": "0.677",
+    "summary": "Distribution of pre-tax income: 0.591 in 1820, 0.677 in 2024.",
+    "accessed": "2026-12-12",
+    "csv": "/assets/data/inequality.csv",
+    "image": "/assets/data/inequality.svg"
+  },
+  {
+    "id": "temperature",
+    "title": "Global temperature rise",
+    "subtitle": "Relative to the 1951–1980 mean",
+    "unit": "°C",
+    "axis_label": "Temperature anomaly (°C)",
+    "limits": [
+      -0.5,
+      1.5
+    ],
+    "ticks": [
+      -0.5,
+      0,
+      0.5,
+      1,
+      1.5
+    ],
+    "year_ticks": [
+      1880,
+      1930,
+      1980,
+      2025
+    ],
+    "color": "#a34b2f",
+    "points": [
+      {
+        "year": 1880,
+        "value": -0.17
+      },
+      {
+        "year": 1881,
+        "value": -0.09
+      },
+      {
+        "year": 1882,
+        "value": -0.11
+      },
+      {
+        "year": 1883,
+        "value": -0.17
+      },
+      {
+        "year": 1884,
+        "value": -0.29
+      },
+      {
+        "year": 1885,
+        "value": -0.34
+      },
+      {
+        "year": 1886,
+        "value": -0.32
+      },
+      {
+        "year": 1887,
+        "value": -0.36
+      },
+      {
+        "year": 1888,
+        "value": -0.18
+      },
+      {
+        "year": 1889,
+        "value": -0.11
+      },
+      {
+        "year": 1890,
+        "value": -0.36
+      },
+      {
+        "year": 1891,
+        "value": -0.23
+      },
+      {
+        "year": 1892,
+        "value": -0.28
+      },
+      {
+        "year": 1893,
+        "value": -0.31
+      },
+      {
+        "year": 1894,
+        "value": -0.31
+      },
+      {
+        "year": 1895,
+        "value": -0.23
+      },
+      {
+        "year": 1896,
+        "value": -0.11
+      },
+      {
+        "year": 1897,
+        "value": -0.11
+      },
+      {
+        "year": 1898,
+        "value": -0.28
+      },
+      {
+        "year": 1899,
+        "value": -0.18
+      },
+      {
+        "year": 1900,
+        "value": -0.09
+      },
+      {
+        "year": 1901,
+        "value": -0.16
+      },
+      {
+        "year": 1902,
+        "value": -0.29
+      },
+      {
+        "year": 1903,
+        "value": -0.37
+      },
+      {
+        "year": 1904,
+        "value": -0.47
+      },
+      {
+        "year": 1905,
+        "value": -0.26
+      },
+      {
+        "year": 1906,
+        "value": -0.22
+      },
+      {
+        "year": 1907,
+        "value": -0.38
+      },
+      {
+        "year": 1908,
+        "value": -0.42
+      },
+      {
+        "year": 1909,
+        "value": -0.48
+      },
+      {
+        "year": 1910,
+        "value": -0.43
+      },
+      {
+        "year": 1911,
+        "value": -0.44
+      },
+      {
+        "year": 1912,
+        "value": -0.37
+      },
+      {
+        "year": 1913,
+        "value": -0.35
+      },
+      {
+        "year": 1914,
+        "value": -0.16
+      },
+      {
+        "year": 1915,
+        "value": -0.14
+      },
+      {
+        "year": 1916,
+        "value": -0.36
+      },
+      {
+        "year": 1917,
+        "value": -0.46
+      },
+      {
+        "year": 1918,
+        "value": -0.3
+      },
+      {
+        "year": 1919,
+        "value": -0.28
+      },
+      {
+        "year": 1920,
+        "value": -0.27
+      },
+      {
+        "year": 1921,
+        "value": -0.19
+      },
+      {
+        "year": 1922,
+        "value": -0.29
+      },
+      {
+        "year": 1923,
+        "value": -0.27
+      },
+      {
+        "year": 1924,
+        "value": -0.27
+      },
+      {
+        "year": 1925,
+        "value": -0.22
+      },
+      {
+        "year": 1926,
+        "value": -0.11
+      },
+      {
+        "year": 1927,
+        "value": -0.22
+      },
+      {
+        "year": 1928,
+        "value": -0.2
+      },
+      {
+        "year": 1929,
+        "value": -0.36
+      },
+      {
+        "year": 1930,
+        "value": -0.16
+      },
+      {
+        "year": 1931,
+        "value": -0.09
+      },
+      {
+        "year": 1932,
+        "value": -0.16
+      },
+      {
+        "year": 1933,
+        "value": -0.29
+      },
+      {
+        "year": 1934,
+        "value": -0.13
+      },
+      {
+        "year": 1935,
+        "value": -0.2
+      },
+      {
+        "year": 1936,
+        "value": -0.15
+      },
+      {
+        "year": 1937,
+        "value": -0.03
+      },
+      {
+        "year": 1938,
+        "value": 0.0
+      },
+      {
+        "year": 1939,
+        "value": -0.02
+      },
+      {
+        "year": 1940,
+        "value": 0.12
+      },
+      {
+        "year": 1941,
+        "value": 0.18
+      },
+      {
+        "year": 1942,
+        "value": 0.06
+      },
+      {
+        "year": 1943,
+        "value": 0.09
+      },
+      {
+        "year": 1944,
+        "value": 0.2
+      },
+      {
+        "year": 1945,
+        "value": 0.09
+      },
+      {
+        "year": 1946,
+        "value": -0.07
+      },
+      {
+        "year": 1947,
+        "value": -0.03
+      },
+      {
+        "year": 1948,
+        "value": -0.11
+      },
+      {
+        "year": 1949,
+        "value": -0.11
+      },
+      {
+        "year": 1950,
+        "value": -0.17
+      },
+      {
+        "year": 1951,
+        "value": -0.07
+      },
+      {
+        "year": 1952,
+        "value": 0.01
+      },
+      {
+        "year": 1953,
+        "value": 0.08
+      },
+      {
+        "year": 1954,
+        "value": -0.13
+      },
+      {
+        "year": 1955,
+        "value": -0.14
+      },
+      {
+        "year": 1956,
+        "value": -0.19
+      },
+      {
+        "year": 1957,
+        "value": 0.05
+      },
+      {
+        "year": 1958,
+        "value": 0.06
+      },
+      {
+        "year": 1959,
+        "value": 0.03
+      },
+      {
+        "year": 1960,
+        "value": -0.02
+      },
+      {
+        "year": 1961,
+        "value": 0.06
+      },
+      {
+        "year": 1962,
+        "value": 0.03
+      },
+      {
+        "year": 1963,
+        "value": 0.05
+      },
+      {
+        "year": 1964,
+        "value": -0.2
+      },
+      {
+        "year": 1965,
+        "value": -0.11
+      },
+      {
+        "year": 1966,
+        "value": -0.06
+      },
+      {
+        "year": 1967,
+        "value": -0.02
+      },
+      {
+        "year": 1968,
+        "value": -0.08
+      },
+      {
+        "year": 1969,
+        "value": 0.05
+      },
+      {
+        "year": 1970,
+        "value": 0.03
+      },
+      {
+        "year": 1971,
+        "value": -0.08
+      },
+      {
+        "year": 1972,
+        "value": 0.01
+      },
+      {
+        "year": 1973,
+        "value": 0.16
+      },
+      {
+        "year": 1974,
+        "value": -0.07
+      },
+      {
+        "year": 1975,
+        "value": -0.01
+      },
+      {
+        "year": 1976,
+        "value": -0.1
+      },
+      {
+        "year": 1977,
+        "value": 0.18
+      },
+      {
+        "year": 1978,
+        "value": 0.07
+      },
+      {
+        "year": 1979,
+        "value": 0.16
+      },
+      {
+        "year": 1980,
+        "value": 0.26
+      },
+      {
+        "year": 1981,
+        "value": 0.32
+      },
+      {
+        "year": 1982,
+        "value": 0.14
+      },
+      {
+        "year": 1983,
+        "value": 0.31
+      },
+      {
+        "year": 1984,
+        "value": 0.16
+      },
+      {
+        "year": 1985,
+        "value": 0.12
+      },
+      {
+        "year": 1986,
+        "value": 0.18
+      },
+      {
+        "year": 1987,
+        "value": 0.32
+      },
+      {
+        "year": 1988,
+        "value": 0.39
+      },
+      {
+        "year": 1989,
+        "value": 0.27
+      },
+      {
+        "year": 1990,
+        "value": 0.45
+      },
+      {
+        "year": 1991,
+        "value": 0.41
+      },
+      {
+        "year": 1992,
+        "value": 0.22
+      },
+      {
+        "year": 1993,
+        "value": 0.23
+      },
+      {
+        "year": 1994,
+        "value": 0.31
+      },
+      {
+        "year": 1995,
+        "value": 0.45
+      },
+      {
+        "year": 1996,
+        "value": 0.33
+      },
+      {
+        "year": 1997,
+        "value": 0.47
+      },
+      {
+        "year": 1998,
+        "value": 0.61
+      },
+      {
+        "year": 1999,
+        "value": 0.38
+      },
+      {
+        "year": 2000,
+        "value": 0.39
+      },
+      {
+        "year": 2001,
+        "value": 0.54
+      },
+      {
+        "year": 2002,
+        "value": 0.63
+      },
+      {
+        "year": 2003,
+        "value": 0.62
+      },
+      {
+        "year": 2004,
+        "value": 0.54
+      },
+      {
+        "year": 2005,
+        "value": 0.68
+      },
+      {
+        "year": 2006,
+        "value": 0.64
+      },
+      {
+        "year": 2007,
+        "value": 0.67
+      },
+      {
+        "year": 2008,
+        "value": 0.55
+      },
+      {
+        "year": 2009,
+        "value": 0.66
+      },
+      {
+        "year": 2010,
+        "value": 0.73
+      },
+      {
+        "year": 2011,
+        "value": 0.61
+      },
+      {
+        "year": 2012,
+        "value": 0.65
+      },
+      {
+        "year": 2013,
+        "value": 0.68
+      },
+      {
+        "year": 2014,
+        "value": 0.75
+      },
+      {
+        "year": 2015,
+        "value": 0.9
+      },
+      {
+        "year": 2016,
+        "value": 1.01
+      },
+      {
+        "year": 2017,
+        "value": 0.92
+      },
+      {
+        "year": 2018,
+        "value": 0.85
+      },
+      {
+        "year": 2019,
+        "value": 0.98
+      },
+      {
+        "year": 2020,
+        "value": 1.01
+      },
+      {
+        "year": 2021,
+        "value": 0.85
+      },
+      {
+        "year": 2022,
+        "value": 0.89
+      },
+      {
+        "year": 2023,
+        "value": 1.17
+      },
+      {
+        "year": 2024,
+        "value": 1.28
+      },
+      {
+        "year": 2025,
+        "value": 1.19
+      }
+    ],
+    "source_label": "NASA GISS · GISTEMP v4",
+    "source_url": "https://data.giss.nasa.gov/gistemp/",
+    "original_url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+    "version": "GISTEMP v4 snapshot accessed 2026-12-12",
+    "note": "Annual land–ocean temperature anomaly relative to the 1951–1980 mean, not a pre-industrial baseline. Complete calendar years only; incomplete 2026 is excluded. Estimates may be revised. Uncertainty intervals are not shown.",
+    "citation": "GISTEMP Team (2026), GISS Surface Temperature Analysis, version 4, NASA GISS. Lenssen et al. (2024), A GISTEMPv4 observational uncertainty ensemble, doi:10.1029/2023JD040179.",
+    "paper_url": "https://doi.org/10.1029/2023JD040179",
+    "license": "NASA scientific data; credit NASA GISS/GISTEMP. No endorsement implied.",
+    "license_url": "https://data.giss.nasa.gov/gistemp/",
+    "range": "1880–2025",
+    "first_value": "-0.17°C",
+    "last_value": "1.19°C",
+    "summary": "Relative to the 1951–1980 mean: -0.17°C in 1880, 1.19°C in 2025.",
+    "accessed": "2026-12-12",
+    "csv": "/assets/data/temperature.csv",
+    "image": "/assets/data/temperature.svg"
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "id": "monishankar-sarkar",
+    "published": true,
+    "group": "leadership",
+    "name": "Monishankar Sarkar",
+    "designation": "Director, Iota Insights",
+    "photo": "/assets/images/monishankar-sarkar.png",
+    "photo_pending": false,
+    "affiliation": null,
+    "about": [
+      "Monishankar Sarkar is the Director of iota insights and an interdisciplinary researcher specializing in applied economics, international development, and socioeconomic policy. He holds an MS in Agricultural and Applied Economics from Texas Tech University, an MA in International Development with a concentration in Economics from the University of Denver, and undergraduate and graduate degrees in Sociology from the University of Dhaka, where he formerly served as an Assistant Professor. His research interests encompass agricultural and applied economics, economic development, poverty, inequality, food security, climate change, and environmental sustainability. Drawing on his expertise in applied econometrics, quantitative research, and interdisciplinary analysis, his work seeks to generate rigorous empirical evidence to address complex socioeconomic and environmental challenges."
+    ],
+    "interests": [],
+    "google_scholar": "https://scholar.google.com/citations?user=TNqODCAAAAAJ&hl=en",
+    "orcid": "https://orcid.org/0000-0003-2651-431X",
+    "linkedin": null,
+    "website": null,
+    "cv": null,
+    "selected_publications": [],
+    "additional_sections": [],
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=58304929500",
+    "web_of_science": "https://www.webofscience.com/wos/author/record/3237391",
+    "academic_links_as_capsules": true
+  },
+  {
+    "id": "subrata-paul",
+    "published": true,
+    "group": "leadership",
+    "name": "Subrata Paul",
+    "designation": "Data Science Advisor, Iota Insights",
+    "photo": "/assets/images/subrata-paul.png",
+    "affiliation": null,
+    "about": [
+      "Dr. Subrata Paul is the Data Science Advisor at Iota Insights and a Bioinformatics Scientist at the National Institutes of Health (NIH), USA. He holds a PhD in Applied Mathematics with a concentration in statistical genetics from the University of Colorado Denver, a master's degree in Mathematics from Ball State University, Indiana, and a degree in Mathematics from the University of Dhaka. His research interests encompass data science, applied mathematics, statistical genetics, genomics, bioinformatics, and statistical modeling. He possesses extensive expertise in R, Python, data visualization, high-performance computing, and complex data analysis. His research focuses on the genetic architecture of complex traits, polygenic risk scores, and statistical modeling of genomic data. Drawing on his interdisciplinary expertise, he contributes to advancing data-driven research, developing robust analytical methodologies, and applying statistical and computational approaches to address complex scientific and socioeconomic challenges."
+    ],
+    "interests": [],
+    "google_scholar": "https://scholar.google.com/citations?hl=en&user=8uw0pTkAAAAJ",
+    "orcid": "https://orcid.org/0000-0002-4482-3338",
+    "linkedin": null,
+    "website": null,
+    "cv": null,
+    "selected_publications": [],
+    "additional_sections": [],
+    "academic_links_as_capsules": true
+  },
+  {
+    "id": "joydeb-garai",
+    "published": true,
+    "group": "leadership",
+    "name": "Joydeb Garai",
+    "designation": "Co-Director, Iota Insights",
+    "photo": "/assets/images/joydeb-garai.jpg",
+    "photo_pending": false,
+    "affiliation": null,
+    "about": [
+      "Dr. Joydeb Garai is the Co-Director of iota insights and a Professor of Sociology at the University of Chittagong, Bangladesh. With 14 years of teaching and research experience, he holds bachelor's and master's degrees in Sociology from the University of Dhaka. His research interests include climate change adaptation, environmental policy, Indigenous communities, community development, disaster management, psychosocial well-being, gender and development, and migration. His doctoral research examined climate change adaptation among Indigenous communities during the COVID-19 pandemic. He serves as a reviewer for international academic journals and actively engages in national and international research collaborations. His work seeks to advance evidence-based policymaking, strengthen community resilience, and promote inclusive and sustainable development."
+    ],
+    "interests": [],
+    "orcid": "https://orcid.org/0000-0001-8328-7833",
+    "google_scholar": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Joydeb+Garai&oq=",
+    "linkedin": null,
+    "website": null,
+    "cv": null,
+    "selected_publications": [],
+    "additional_sections": [],
+    "academic_links_as_capsules": true
+  },
+  {
+    "id": "fahmida-akter-oni",
+    "published": true,
+    "group": "leadership",
+    "name": "Fahmida Akter Oni",
+    "designation": "Co-Director, Iota Insights",
+    "photo": "/assets/images/fahmida-akter-oni.png",
+    "affiliation": null,
+    "about": [
+      "Fahmida Akter Oni is the Co-Director of Iota Insights and an Assistant Professor of Economics at Khulna University, Bangladesh. She holds master's and bachelor's degrees in Economics. Her research interests include health economics, environmental economics, disaster management, gender inequality, and socioeconomic development. Her publications examine maternal healthcare disparities, coastal vulnerability, environmental protection, sustainable consumption, and migration. She has served as Principal Investigator of a project on saline-free drinking water and multidimensional poverty and as Co-Principal Investigator of a project on climate-induced socioeconomic vulnerability in coastal Bangladesh. Her research seeks to advance evidence-based policymaking, reduce inequalities, strengthen community resilience, and promote sustainable development."
+    ],
+    "interests": [],
+    "orcid": "https://orcid.org/0000-0001-8580-4080",
+    "google_scholar": "https://scholar.google.com/citations?user=9A13ZAsAAAAJ&hl=en",
+    "linkedin": null,
+    "website": null,
+    "cv": null,
+    "selected_publications": [],
+    "additional_sections": [],
+    "academic_links_as_capsules": true
+  },
+  {
+    "id": "sanjana-labiba",
+    "published": true,
+    "group": "team",
+    "name": "Sanjana Labiba",
+    "photo": "/assets/images/sanjana-labiba.jpg",
+    "designation": "Graduate Research Fellow",
+    "affiliation": null,
+    "about": [
+      "Sanjana is a dedicated Graduate Research Fellow at Iota Insights with a credible track record in disaster management and climate change, currently pursuing her Master's degree at the Institute of Disaster Management and Vulnerability Studies, University of Dhaka. She has also served as a Research Assistant at Inspira Advisory and Consulting Limited and as Impact Assessment In-Charge and Grant/Report Writer at Give Bangladesh Foundation. Her work spans research, project assistance, business development, monitoring and evaluation, proposal development, and impact reporting, with experience across climate adaptation, climate-induced loss and damage, disaster risk reduction, public health, and climate finance in Bangladesh. Her extracurricular flair includes creative writing, traveling, documenting stories of grassroots communities, and having little cultural sidequests every once in a while."
+    ],
+    "interests": [],
+    "google_scholar": null,
+    "orcid": "https://orcid.org/0009-0000-5369-7057",
+    "linkedin": null,
+    "website": null,
+    "cv": null,
+    "selected_publications": [],
+    "additional_sections": []
+  },
+  {
+    "id": "israt-jahan-shammu",
+    "published": true,
+    "group": "team",
+    "name": "Israt Jahan Shammu",
+    "photo": "/assets/images/israt-jahan-shammu.jpg",
+    "designation": "Graduate Research Fellow",
+    "affiliation": null,
+    "about": [
+      "Israt Jahan Shammu is a Graduate Research Fellow at Iota Insights and a postgraduate student in Disaster Management and Vulnerability Studies at the University of Dhaka. Her research interests encompass geospatial analysis, riverbank erosion, climate change, and disaster risk reduction. Her recent published research examines displacement risk, structural barriers, and collective resilience in the Jamuna Basin, reflecting her broader interest in understanding the interactions between environmental hazards and socioeconomic vulnerability. Outside of work, she enjoys travelling, content creation, reading stories and listening to music."
+    ],
+    "interests": [],
+    "google_scholar": null,
+    "orcid": "https://orcid.org/0009-0008-2122-3488",
+    "linkedin": null,
+    "website": null,
+    "cv": null,
+    "selected_publications": [],
+    "additional_sections": []
+  },
+  {
+    "id": "zannatul-ferdous-zerin",
+    "published": true,
+    "group": "team",
+    "name": "Zannatul Ferdous Zerin",
+    "photo": "/assets/images/zannatul-ferdous-zerin.jpg",
+    "designation": "Graduate Research Fellow",
+    "affiliation": null,
+    "about": [
+      "Zerin is a Graduate Research Fellow at Iota Insights and a Disaster Management graduate from the Institute of Disaster Management and Vulnerability Studies, University of Dhaka. Her previous work focused on disaster risk reduction, climate change adaptation, and flood early warning systems. She has hands-on experience in climate policy analysis and in field research on community resilience, gender and disability inclusion, and the links between extreme heat and women's safety. She is skilled in mixed-methods data collection, including household surveys, FGDs, KIIs, and KoboToolbox. She has developed a keen interest in inclusive, evidence-based approaches to climate adaptation and community resilience. Outside of work, she enjoys travelling, reading books and listening to music."
+    ],
+    "interests": [],
+    "google_scholar": null,
+    "orcid": "https://orcid.org/0009-0003-1114-0420",
+    "linkedin": null,
+    "website": null,
+    "cv": null,
+    "selected_publications": [],
+    "additional_sections": []
+  },
+  {
+    "id": "sohanur-rahman",
+    "published": true,
+    "group": "team",
+    "name": "Sohanur Rahman",
+    "photo": "/assets/images/sohanur-rahman-v3.png",
+    "designation": "Graduate Research Fellow",
+    "affiliation": null,
+    "about": [
+      "Sohanur is a Graduate Research Fellow at Iota Insights and a postgraduate student in Disaster Management. His research interests include geographic information systems (GIS), machine learning, and disaster risk reduction. He is particularly interested in exploring the applications of geospatial technologies and computational tools in disaster management research. Outside of work, he enjoys travelling, reading novels and listening to music."
+    ],
+    "interests": [],
+    "google_scholar": null,
+    "orcid": "https://orcid.org/0009-0006-0357-7528",
+    "linkedin": null,
+    "website": null,
+    "cv": null,
+    "selected_publications": [],
+    "additional_sections": []
+  },
+  {
+    "id": "fariha-tashnim-oishy",
+    "published": true,
+    "group": "team",
+    "name": "Fariha Tashnim Oishy",
+    "photo": "/assets/images/fariha-tashnim-oishy.jpg",
+    "designation": "Junior Research Fellow",
+    "affiliation": null,
+    "about": [
+      "Fariha Tashnim Oishy is Junior Research Fellow at Iota Insights, pursuing her bachelors in the Disaster Management and Vulnerability Studies at the University of Dhaka. Her academic and research interests focus on disaster risk reduction, climate change adaptation, community vulnerability, and sustainable development. Through academic research and fieldwork, she has gained experience in exploring disaster-related risks, community preparedness, and the challenges faced by vulnerable populations. She is particularly interested in the intersection of disaster management, climate resilience, and socioeconomic development. Alongside her academic pursuits, she actively volunteers with the Red Crescent Youth, University of Dhaka and Give Bangladesh Foundation, contributing to humanitarian initiatives, awareness campaigns, fundraising, and community support activities. Outside academics, she enjoys art, crocheting, and exploring new ideas."
+    ],
+    "interests": [],
+    "google_scholar": null,
+    "orcid": "https://orcid.org/0009-0000-5076-2984?lang=en",
+    "linkedin": null,
+    "website": null,
+    "cv": null,
+    "selected_publications": [],
+    "additional_sections": []
+  },
+  {
+    "id": "afsana-rahman",
+    "published": true,
+    "group": "team",
+    "name": "Afsana Rahman",
+    "photo": "/assets/images/afsana-rahman-v2.jpg",
+    "designation": "Graduate Research Fellow",
+    "affiliation": null,
+    "about": [
+      "Afsana Rahman is a Graduate Research Fellow at Iota Insights and graduated from the University of Dhaka with an academic background in Disaster Management. Her academic and research interests focus on climate change, disaster risk reduction, nature conservation & environmental sustainability. She has gained practical experience in data collection, conference documentation, and report writing through her involvement in research and academic activities. She has developed a keen interest in climate adaptation, disaster resilience, and the role of sustainable development in addressing emerging environmental challenges. Besides academics, she enjoys reading & collecting books, and exploring new places."
+    ],
+    "interests": [],
+    "google_scholar": null,
+    "orcid": "https://orcid.org/0009-0006-8595-9158",
+    "linkedin": null,
+    "website": null,
+    "cv": null,
+    "selected_publications": [],
+    "additional_sections": []
+  },
+  {
+    "id": "rodmila-zaman",
+    "published": true,
+    "group": "team",
+    "name": "Rodmila Zaman",
+    "photo": "/assets/images/rodmila-zaman.jpg",
+    "designation": "Junior Research Fellow",
+    "affiliation": null,
+    "about": [
+      "Rodmila Zaman is a Junior Research Fellow at Iota Insights, pursuing her bachelors at the University of Dhaka with interests in climate change, disaster risk reduction, and sustainable development. She has experience in field research, data collection, and community engagement. She volunteers with the Bangladesh Red Crescent Society Youth Unit, co-founded the Projjolon Project, Through research, advocacy, and youth initiatives, she aims to promote inclusive, resilient, and sustainable communities. She enjoys crocheting, exploring new places and tasting new food"
+    ],
+    "interests": [],
+    "google_scholar": null,
+    "orcid": "https://orcid.org/0009-0003-2670-8963",
+    "linkedin": null,
+    "website": null,
+    "cv": null,
+    "selected_publications": [],
+    "additional_sections": []
+  }
+]

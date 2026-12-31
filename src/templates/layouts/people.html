@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% from 'components.html' import person_card, page_banner with context %}
+{% block content %}
+{{ page_banner('people', people_page.intro, 'People', people_page.description) }}
+{% for group, heading, empty in [('leadership', 'Leadership', people_page.leadership_empty), ('team', 'Research Team', people_page.team_empty)] %}
+{% set members = people | selectattr('published', 'equalto', true) | selectattr('group', 'equalto', group) | list %}
+<section class="section {{ 'leadership' if group == 'leadership' else 'research-team' }}" aria-labelledby="{{ group }}-heading">
+<div class="container"><h2 id="{{ group }}-heading" class="people-heading">{{ heading }}</h2>
+{% if members %}<div class="people-grid">{% for person in members %}{{ person_card(person) }}{% endfor %}</div>
+{% else %}<p class="people-empty">{{ empty }}</p>{% endif %}
+</div></section>
+{% endfor %}
+{% endblock %}

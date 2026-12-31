@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | {{ site.name }}</title>
+  <meta name="description" content="{{ page.description | default(site.description) }}">
+  <link rel="icon" href="{{ site.logo | url }}">
+  {% if page.title == 'Foundation preview' %}<meta name="robots" content="noindex, nofollow">{% endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | url }}?v=20261231-predeployment">
+  <script src="{{ '/assets/js/site.js' | url }}" defer></script>
+  {% if visitor_counter.enabled and visitor_counter.endpoint %}<script src="{{ '/assets/js/visitor-counter.js' | url }}?v=20261229-four-zero-counts-r2" data-counter-endpoint="{{ visitor_counter.endpoint }}" data-counter-preview-readonly="{{ visitor_counter.get('preview_readonly', true) | lower }}" defer></script>{% endif %}
+  {% if page.url == '/publications/' %}<script src="{{ '/assets/js/publications.js' | url }}" defer></script>{% endif %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% include 'partials/header.html' %}
+  <main id="main" tabindex="-1">{% block content %}{% endblock %}</main>
+  {% include 'partials/footer.html' %}
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "research": {
+    "image": "/assets/images/banner-research.jpg"
+  },
+  "publications": {
+    "image": "/assets/images/banner-publications.jpg"
+  },
+  "people": {
+    "image": "/assets/images/banner-people-supplied.jpg"
+  },
+  "about": {
+    "image": "/assets/images/banner-about.jpg"
+  }
+}

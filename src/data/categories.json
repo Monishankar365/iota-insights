@@ -1,0 +1,46 @@
+[
+  {
+    "id": "poverty",
+    "title": "Poverty",
+    "description": "Understanding the conditions that shape material well-being, livelihood security and the ability to build a better future.",
+    "questions": "Our questions connect household resources, employment, access to essential services and vulnerability to shocks.",
+    "image": "/assets/images/poverty.jpg",
+    "image_alt": "Illustration of a local market, homes and a community water point.",
+    "url": "/research/poverty/",
+    "home_url": "/#focus-poverty",
+    "research_image": "/assets/images/research-poverty-sketch.jpg"
+  },
+  {
+    "id": "hunger-food-security",
+    "title": "Hunger and Food Security",
+    "description": "Exploring how people access sufficient, nutritious food and how food systems support resilient livelihoods.",
+    "questions": "We are interested in the connections between agricultural production, food access, nutrition and economic security.",
+    "image": "/assets/images/food.jpg",
+    "image_alt": "Illustration of harvested grain and agricultural fields.",
+    "url": "/research/hunger-food-security/",
+    "home_url": "/#focus-hunger-food-security",
+    "research_image": "/assets/images/research-hunger-sketch.jpg"
+  },
+  {
+    "id": "inequality",
+    "title": "Inequality",
+    "description": "Examining how resources and opportunities are distributed, and how differences persist or change across people and places.",
+    "questions": "We connect questions about income and opportunity with institutions, access to services and social mobility.",
+    "image": "/assets/images/inequality.jpg",
+    "image_alt": "Illustration of residential neighborhoods and commercial buildings sharing a city.",
+    "url": "/research/inequality/",
+    "home_url": "/#focus-inequality",
+    "research_image": "/assets/images/research-inequality-sketch.jpg"
+  },
+  {
+    "id": "climate-sustainability",
+    "title": "Climate and Sustainability",
+    "description": "Studying the relationships between environmental change, economic well-being and the sustainable use of natural resources.",
+    "questions": "Our questions include climate adaptation, resource stewardship and the resilience of communities facing environmental risks.",
+    "image": "/assets/images/climate.jpg",
+    "image_alt": "Illustration of a river watershed, forest and wind energy.",
+    "url": "/research/climate-sustainability/",
+    "home_url": "/#focus-climate-sustainability",
+    "research_image": "/assets/images/research-climate-sketch.jpg"
+  }
+]

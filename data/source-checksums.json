@@ -1,0 +1,12 @@
+{
+  "gistemp.csv": "013cf13e48b738c7a15e702c780d85bcc35bb16903e3ad98e88c74850d739b6a",
+  "inequality.csv": "17842b024bdd748af2a4cd662c390462a62be1bd3fb0d53192430ba02f8cd4c6",
+  "inequality.full-metadata.json": "f99c9ab5a4ed8f9a1de3a62adbff9ee1ee1c7b43f2f9e2303091be2227b1a17a",
+  "inequality.metadata.json": "48b9d29a58d58a0b4434286abd25c389078fdd315bd2910ce7a528ee03c72c93",
+  "poverty-historical-share.csv": "1141d598ead188570f7f8a5426d99b13595a4377d4f513b9a498ac755fad4b83",
+  "poverty-historical-share.metadata.json": "c4cc12b41802546c2916fb11d6c14f025db4961ffb1548240bc22f27382b95b2",
+  "poverty-historical.csv": "6b577dd3a6843236c85b326cad4d0323b07c14a035dde0eaa6b9eb4198afb15e",
+  "poverty-historical.metadata.json": "fd7d9777f4354f255457688e5db1a71a8e9b525e7afe5e6487271036a26447b7",
+  "poverty.csv": "a737e26efb6d0933cccc756427664439e7c071718d3e2467c5a502046d36ecdb",
+  "poverty.metadata.json": "76ed370fb902e47408b58ad8739b37d8daf44bdf36d7f84ccbf33608b3151557"
+}

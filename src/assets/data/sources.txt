@@ -1,0 +1,41 @@
+Iota Insights — homepage data sources
+Accessed: 2026-12-12 (America/Chicago). OWID response metadata may report 2026-12-13 in UTC.
+Charts are generated from frozen source snapshots; no browser-time requests or live updates.
+Transformation: select the World entity for poverty/inequality; select J-D for NASA temperature. Filter to the stated time windows, keep original numeric values, and draw unsmoothed lines. Display labels are rounded. No missing-year values are inserted.
+SVG charts and source subsets can be reproduced with: .venv/bin/python scripts/prepare_charts.py
+
+Global poverty (1990–2024)
+World Bank Poverty and Inequality Platform (2026), with major processing by Our World in Data. Share of population in poverty ($3 a day).
+https://ourworldindata.org/grapher/share-of-population-in-extreme-poverty
+Original provider: https://pip.worldbank.org/
+Version: PIP 20260922_2021; OWID update 2026-09-22
+Modern survey-based global estimates, 1990–2024. The $3 threshold uses 2021 purchasing power parity. National surveys measure income or consumption; harmonization and estimation introduce uncertainty. 2024 is the latest year with sufficient survey coverage in this release. Excludes the 2025–2026 nowcasts. Global aggregates align surveys to common years using statistical estimation; they are not a census or same-year survey of every country.
+Reuse: CC BY 4.0; World Bank dataset terms apply.
+https://datacatalog.worldbank.org/public-licenses
+
+Historical reconstruction (1820–2018)
+Moatsos, M. (2021), Global extreme poverty: Present and past since 1820, in How Was Life? Volume II, OECD; processed by Our World in Data.
+https://ourworldindata.org/grapher/share-of-population-living-in-extreme-poverty-lines-cbn
+Original provider: https://doi.org/10.1787/3d96efc5-en
+Version: Moatsos 2021; OWID snapshot downloaded 2026-12-13
+Historical reconstruction, 1820–2018, using the cost-of-basic-needs approach. Country- and year-specific baskets cover basic nutrition, shelter and other needs at local prices. This is not a fixed international-dollar line and has no common PPP-dollar threshold with the modern series. The source uses historical reconstruction and imputation; these are not direct household-survey observations. All annual estimates are supplied by the source; no values are extrapolated or filled by this site.
+Reuse: Our World in Data attribution; original source terms apply.
+https://ourworldindata.org/grapher/share-of-population-living-in-extreme-poverty-lines-cbn
+
+Global inequality (1820–2024)
+World Inequality Database (WID.world) (2026), with major processing by Our World in Data. Gini coefficient (before tax).
+https://ourworldindata.org/grapher/gini-coefficient-wid
+Original provider: https://wid.world/
+Version: OWID/WID dataset version 2026-06-18
+Global pre-tax income Gini, not an average of country Ginis. Higher values mean greater inequality. Pensions are included in income. Historical estimates have uneven coverage; dashed lines connect nonconsecutive source years and are not additional observations. Uncertainty intervals are not shown.
+Reuse: CC BY 4.0, as recorded in OWID source metadata.
+https://api.ourworldindata.org/v1/indicators/1290172.metadata.json
+
+Global temperature rise (1880–2025)
+GISTEMP Team (2026), GISS Surface Temperature Analysis, version 4, NASA GISS. Lenssen et al. (2024), A GISTEMPv4 observational uncertainty ensemble, doi:10.1029/2023JD040179.
+https://data.giss.nasa.gov/gistemp/
+Original provider: https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv
+Version: GISTEMP v4 snapshot accessed 2026-12-12
+Annual land–ocean temperature anomaly relative to the 1951–1980 mean, not a pre-industrial baseline. Complete calendar years only; incomplete 2026 is excluded. Estimates may be revised. Uncertainty intervals are not shown.
+Reuse: NASA scientific data; credit NASA GISS/GISTEMP. No endorsement implied.
+https://data.giss.nasa.gov/gistemp/

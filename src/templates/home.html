@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="home-hero" aria-labelledby="hero-title">
+  <img class="hero-image" src="{{ home.hero_image | url }}"{% if home.get('hero_image_small') %} srcset="{{ home.hero_image_small | url }} 1280w, {{ home.hero_image | url }} 1920w" sizes="100vw"{% endif %} alt="{{ home.hero_alt }}" width="2172" height="724" fetchpriority="high">
+  <div class="hero-shade"></div>
+  <div class="container hero-content">
+    <p class="eyebrow">{{ home.eyebrow }}</p>
+    <h1 id="hero-title">{% for line in home.title.split('\n') %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</h1>
+    <div class="hero-boxes">
+      {% for box in home.hero_boxes %}
+      {% if box.url %}<a class="hero-box" href="{{ box.url | url }}">{% else %}<div class="hero-box">{% endif %}
+        <span class="box-label">{{ box.label }}</span><h2>{{ box.title }}{% if box.url %}<span aria-hidden="true"> ↗</span>{% endif %}</h2><p>{{ box.text }}</p>
+      {% if box.url %}</a>{% else %}</div>{% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="section container mission-section" id="what-we-do" aria-labelledby="mission-title">
+  <div><p class="eyebrow">What We Do</p><h2 id="mission-title">{{ home.mission_heading }}</h2></div>
+  <div><p class="editorial">{{ home.mission }}</p><p>{{ home.mission_detail }}</p></div>
+</section>
+<section class="section evidence-section poverty-evidence" id="evidence" aria-labelledby="evidence-title">
+<div class="container">
+<header class="poverty-heading"><p class="eyebrow">Evidence in perspective</p><h2 id="evidence-title">{{ home.evidence_heading }}</h2><p class="editorial poverty-message">{{ home.evidence_intro }}</p></header>
+<article class="poverty-feature" aria-label="Two distinct measures of global poverty">
+<p class="poverty-definition-break">{{ home.evidence_definition_note }}</p>
+{% for key, label in [('poverty-historical', 'Historical reconstruction'), ('poverty', 'Modern survey-based estimates')] %}
+{% set chart = charts | selectattr('id', 'equalto', key) | first %}
+<section class="poverty-series {{ 'historical-series' if key == 'poverty-historical' else 'modern-series' }}" aria-labelledby="title-{{ key }}">
+<h3 id="title-{{ key }}">{{ label }} · {{ chart.range }}</h3>
+<p class="poverty-measure">{{ chart.subtitle }}</p>
+{% if key == 'poverty-historical' %}<p class="chart-scroll-hint small">Scroll across the historical chart to read each decade.</p>{% endif %}
+<figure>
+<div class="poverty-chart-viewport"{% if key == 'poverty-historical' %} tabindex="0" role="region" aria-label="Historical poverty chart, scroll horizontally to see all decades"{% endif %}>
+{% if key == 'poverty' %}<picture><source media="(max-width: 40rem)" srcset="{{ '/assets/data/poverty-mobile.svg' | url }}">{% endif %}
+<img src="{{ chart.image | url }}" alt="{{ chart.summary }}" width="{{ 1600 if key == 'poverty-historical' else 1200 }}" height="440" loading="lazy">
+{% if key == 'poverty' %}</picture>{% endif %}
+</div></figure>
+<details class="chart-details"><summary>Measure, notes &amp; data</summary><p>{{ chart.note }}</p><p class="small">{{ chart.citation }} <a href="{{ chart.source_url | url }}">Dataset and attribution</a>. Version: {{ chart.version }}. Accessed {{ chart.accessed }}.</p><a href="{{ chart.csv | url }}" download>Download plotted data (CSV)</a>
+<div class="data-table" tabindex="0" role="region" aria-label="{{ chart.title }} data"><table><caption>{{ chart.title }} — {{ chart.unit }}</caption><thead><tr><th scope="col">Year</th><th scope="col">Value</th></tr></thead><tbody>{% for point in chart.points %}<tr><th scope="row">{{ point.year }}</th><td>{{ '%.4f' | format(point.value) }}</td></tr>{% endfor %}</tbody></table></div></details>
+</section>
+{% endfor %}
+<div class="poverty-context"><h3>{{ home.evidence_story_heading }}</h3><p>{{ home.evidence_story }}</p></div>
+</article></div></section>
+<section class="section home-research" id="research" aria-labelledby="research-title">
+<div class="container"><h2 id="research-title">Research Areas</h2>
+<div class="research-grid">
+{% for category in categories %}
+<a class="research-tile" href="{{ ('/publications/#area-' ~ category.id) | url }}" aria-label="Explore {{ category.title }} publications">
+<img src="{{ category.image | url }}" alt="{{ category.image_alt }}" width="1200" height="900" loading="lazy">
+<span class="research-tile-title">{{ category.title }}</span>
+</a>
+{% endfor %}
+</div></div>
+</section>
+<section class="section institutional-description" aria-label="About Iota Insights"><div class="container"><p>{{ home.institutional_description }}</p></div></section>
+{% endblock %}

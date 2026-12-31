@@ -1,0 +1,28 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      {% if site.footer_logo %}<img class="footer-logo" src="{{ site.footer_logo | url }}" alt="iota insights">{% else %}<p class="footer-wordmark">iota <strong>insights</strong></p>{% endif %}
+      <p>{{ site.description }}</p>
+      <ul class="social-icons" aria-label="Social media">
+      {% for link in site.social_links if link.url %}
+        <li>{% if link.url %}<a href="{{ link.url | url }}" aria-label="{{ link.label }}">{% else %}<span role="img" aria-label="{{ link.label }} — link to be confirmed" title="{{ link.label }} — link to be confirmed">{% endif %}
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">{% if link.icon == 'linkedin' %}<rect x="2" y="2" width="20" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="5" y="18" fill="currentColor" font-size="16" font-family="Arial,sans-serif" font-weight="bold">in</text>{% elif link.icon == 'bluesky' %}<path d="M12 10C10 6 5 2 3 3 1 4 2 10 3 12c1 1 3 1 5 1-4 1-5 3-3 6 2 3 5 0 7-4 2 4 5 7 7 4 2-3 1-5-3-6 2 0 4 0 5-1 1-2 2-8 0-9-2-1-7 3-9 7Z" fill="currentColor"/>{% elif link.icon == 'instagram' %}<rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="6" r="1.2" fill="currentColor"/>{% elif link.icon == 'facebook' %}<path d="M14 22v-9h3l.5-4H14V7c0-1 .3-2 2-2h2V1.5c-.7-.1-1.7-.2-3-.2-3 0-5 1.8-5 5.2V9H7v4h3v9Z" fill="currentColor"/>{% elif link.icon == 'x' %}<path d="M5 4h4l10 16h-4L5 4zm14 0L5 20" fill="none" stroke="currentColor" stroke-width="1.5"/>{% else %}<rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9 5 3-5 3z" fill="currentColor"/>{% endif %}</svg>
+        {% if link.url %}</a>{% else %}</span>{% endif %}</li>
+      {% endfor %}
+      </ul>{% if page.url == '/about/' %}<p class="small" data-visitor-counter hidden><span data-counter-code></span></p>{% endif %}
+    </div>
+    <div id="contact" class="footer-contact"><h2>Contact</h2>
+      <p class="small">{{ site.contact_description }}</p>
+      {% if site.contact_email %}<a href="{{ ('mailto:' ~ site.contact_email) | url }}">{{ site.contact_email }}</a>{% else %}<p>Contact email to be confirmed.</p>{% endif %}
+      <h2>Research Collaboration</h2>
+      <p class="small">{{ site.collaboration_description }}</p>
+      {% if site.collaboration_emails %}<ul class="footer-emails">{% for email in site.collaboration_emails %}<li><a href="{{ ('mailto:' ~ email) | url }}">{{ email }}</a></li>{% endfor %}</ul>{% else %}<p>Collaboration email to be confirmed.</p>{% endif %}
+    </div>
+    <div><h2>Mailing Address</h2><address>{% for line in site.location.splitlines() %}{% if line == site.get('location_emphasis') %}<strong>{{ line }}</strong>{% else %}{{ line }}{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</address>
+      {% if not site.location_confirmed %}<p class="small">Address subject to confirmation.</p>{% endif %}
+    </div>
+  </div>
+  <div class="container footer-bottom"><span>© <span data-copyright-year>{{ site.copyright_year }}</span> {{ site.name }}.</span>
+    <span>{% if '/privacy/' in available %}<a href="{{ '/privacy/' | url }}">Privacy policy</a>{% else %}<span>Privacy policy pending</span>{% endif %}</span>
+  </div>
+</footer>

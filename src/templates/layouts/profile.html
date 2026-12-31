@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% from 'components.html' import publication with context %}
+{% block content %}
+{% set person = page.person %}
+{% if person.published %}
+<nav class="container profile-back" aria-label="Breadcrumb"><a href="{{ '/people/' | url }}">People</a> <span aria-hidden="true">/</span> <span>{{ person.name }}</span></nav>
+{% set has_sidebar = person.get('photo') or (person.get('google_scholar') and not person.get('academic_links_as_capsules')) or person.get('linkedin') or person.get('website') or person.get('cv') %}
+<article class="container section profile-layout{% if not has_sidebar %} profile-layout-text{% endif %}">
+{% if has_sidebar %}
+<div class="profile-sidebar">{% if person.get('photo') %}<img class="profile-photo" src="{{ person.photo | url }}" alt="{{ person.name }}" width="600" height="750">{% endif %}
+<ul class="link-list">
+{% for key, label in [('google_scholar', 'Google Scholar'), ('linkedin', 'LinkedIn'), ('website', 'Personal website')] %}
+{% if person.get(key) and not (key == 'google_scholar' and person.get('academic_links_as_capsules')) %}<li><a href="{{ person[key] | url }}">{{ label }}</a></li>{% endif %}
+{% endfor %}
+{% if person.get('cv') %}<li><a href="{{ person.cv | url }}" download>Download CV</a></li>{% endif %}
+</ul></div>
+{% endif %}
+<div class="prose"><h1>{{ person.name }}</h1><p class="editorial">{{ person.designation }}</p>
+{% if person.get('affiliation') %}<p>{{ person.affiliation }}</p>{% endif %}
+{% if person.get('about') %}{% for paragraph in person.about %}<p>{{ paragraph }}</p>{% endfor %}{% endif %}
+{% if person.get('academic_links_as_capsules') %}<div class="profile-academic-links" role="group" aria-label="Academic profiles">{% endif %}
+{% if person.get('orcid') %}<a class="profile-orcid profile-orcid-capsule" href="{{ person.orcid | url }}" aria-label="{{ person.name }} on ORCID"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="16" fill="#a6ce39"/><circle cx="9.1" cy="8.8" r="1.6" fill="white"/><path fill="white" d="M7.8 12h2.6v13H7.8zm6-5h6.1c6.2 0 9.1 3.7 9.1 9s-2.9 9-9.1 9h-6.1V7zm2.6 2.4v13.2h3.4c4.5 0 6.5-2.6 6.5-6.6s-2-6.6-6.5-6.6h-3.4z"/></svg><img class="orcid-wordmark" src="{{ '/assets/images/orcid-wordmark.png' | url }}" alt="" width="430" height="148"></a>{% endif %}
+{% if person.get('academic_links_as_capsules') %}
+{% for key, label in [('google_scholar', 'Google Scholar'), ('scopus', 'Scopus'), ('web_of_science', 'Web of Science')] %}
+{% if person.get(key) %}<a class="profile-orcid profile-orcid-capsule" href="{{ person[key] | url }}" aria-label="{{ person.name }} on {{ label }}">{% if key == 'google_scholar' %}<img class="scholar-icon" src="{{ '/assets/images/google-scholar-icon.png' | url }}" alt=""><span class="scholar-label">Google Scholar</span>{% elif key == 'scopus' %}<img class="scopus-wordmark" src="{{ '/assets/images/scopus-wordmark-v2.png' | url }}" alt="Scopus">{% elif key == 'web_of_science' %}<img class="web-of-science-icon" src="{{ '/assets/images/web-of-science-icon.png' | url }}" alt=""><img class="web-of-science-wordmark" src="{{ '/assets/images/web-of-science-wordmark-clean.png' | url }}" alt="Web of Science">{% else %}{{ label }}{% endif %}</a>{% endif %}
+{% endfor %}
+</div>
+{% endif %}
+{% if person.interests %}<h2>Research interests</h2><ul>{% for interest in person.interests %}<li>{{ interest }}</li>{% endfor %}</ul>{% endif %}
+{% set selected = publications | selectattr('published', 'equalto', true) | selectattr('id', 'in', person.get('selected_publications', [])) | list %}
+{% if selected %}<h2>Selected publications</h2>{% for record in selected %}{{ publication(record) }}{% endfor %}{% endif %}
+{% for section in person.get('additional_sections', []) %}<h2>{{ section.title }}</h2><p>{{ section.text }}</p>{% endfor %}
+</div></article>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,68 @@
+# Iota Insights
+
+Static academic website for `iotainsights.org`: **21 pages**, including five main pages, four research-category subpages, a privacy page and 11 researcher profiles. The publication library contains 18 unique publications organized into five sections. The website is not published. **Step 16 requires the owner's approval.**
+
+## Local preview and build
+
+Python 3.9+ and Jinja2 build plain HTML, CSS and JavaScript. Prefer a maintained Python version for a new environment. A database is not needed for the static site; the separately hosted visitor counter uses Cloudflare Workers/D1.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python scripts/build.py
+.venv/bin/python -m http.server 8000 --bind 127.0.0.1 --directory _site
+```
+
+Preview: **http://127.0.0.1:8000/**. Edit source files, not `_site/`. Each build replaces `_site/`. The foundation-only preview is available with `--preview`; do not deploy `_preview/`.
+
+For GitHub Pages project-path compatibility:
+
+```sh
+.venv/bin/python scripts/build.py --base-path /iota-insights-website
+# Restore the custom-domain/root preview afterward:
+.venv/bin/python scripts/build.py
+```
+
+Deploy only the generated `_site/` artifact after approval, never the repository root. `.nojekyll` is generated. Domain DNS, GitHub repository/Pages settings, HTTPS and any deployment workflow remain Step 16 tasks; none is activated by these build commands. A GitHub project hostname must also be added to the counter's production origin allowlist if used for launch.
+
+## Content maintenance
+
+- `src/data/site.json`: branding, navigation, confirmed contact details and social URLs. Missing social URLs are hidden.
+- `src/data/home.json`, `about.json`, `banners.json`: page copy and imagery.
+- `src/data/categories.json`: Poverty → Hunger and Food Security → Inequality → Climate and Sustainability. Home, Research and About area links open the relevant Publications section.
+- `src/data/publications.json`: APA-style entries, categories, DOI and available publication/PDF URLs. Search is limited to this page. Repeated placement across categories is intentional.
+- `src/data/people.json`: four Leadership members and seven Research Team members; photographs, biographies and academic links. Shared profile templates generate routes automatically. Add real records; do not create empty cards or invented information.
+- `src/data/research.json`: currently empty. Category pages honestly show that no project entries have been supplied; published papers are available in Publications.
+- `src/templates/` and `src/assets/css/site.css`: reusable layouts and responsive styles.
+- `data/`: frozen, documented source snapshots. `.venv/bin/python scripts/prepare_charts.py` reproduces the charts offline. Historical basic-needs estimates and modern $3/day (2021 PPP) estimates remain separate. Archived inequality/temperature plots are not shipped in the website output.
+
+See [CONTENT_GUIDE.md](CONTENT_GUIDE.md), [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md), and [ASSET_CREDITS.md](ASSET_CREDITS.md). Current owner instructions and this audit supersede older placeholder instructions in historical documentation.
+
+## Current verification commands
+
+```sh
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python -m pip install -r requirements-dev.txt
+# Requires local Google Chrome and a running root preview:
+.venv/bin/python -m tests.predeployment_browser
+# Requires axe-core 4.10.3 saved outside the repository:
+.venv/bin/python -m tests.site_audit /tmp/iota-axe-4.10.3.min.js
+```
+
+The site audit covers all 21 routes, five viewport widths, root and project paths, 200% text reflow, image decoding, internal files/fragments, accessibility and sampled local loading performance. It restores the root build. Browser testing uses Chrome; it does not certify every browser or replace manual assistive-technology review. Test fixtures are isolated and never included in `_site/`. Older stage-specific browser scripts document historical UI expectations; the commands above are the current acceptance suite.
+
+The temporary axe checker is available from `https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.10.3/axe.min.js`; it is not a website dependency. Reports/screenshots are saved to ignored `test-results/`. See [TESTING_REPORT.md](TESTING_REPORT.md) for findings and limitations.
+
+## Visitor counter
+
+The previously authorized backend is active; the website remains unpublished. About alone displays the compact two-year counter beneath the social icons. Counts use at least four digits. Local previews are read-only and do not create production visits. Live production tracking is restricted to `https://iotainsights.org` and `https://www.iotainsights.org`.
+
+See [backend/visitor-counter/README.md](backend/visitor-counter/README.md) for setup, session behavior, America/Chicago annual rollover, privacy and backup procedures. Tests cover isolated SQLite/Worker logic, native local persistence, browser behavior and live read-only integration. Never send synthetic visits to the production endpoint. The privacy policy discloses aggregate session tracking.
+
+## Repository and backup boundaries
+
+`.gitignore` excludes virtual environments, generated sites, browser artifacts, dependencies, Cloudflare state, environment secrets, database files, local archives and original design uploads. Public researcher biographies/photos and contact addresses are owner-supplied website content. Backend account/database identifiers and the public endpoint are configuration identifiers, not API credentials; credentials remain outside the repository.
+
+`design-references/`, `.local-archive/` and `.local-backups/` remain local only. Unused image versions and unpublished editorial records were archived, rather than destroyed. Original logo artwork remains local; web copies are tracked. Web image copies have nonvisual EXIF/IPTC metadata removed without changing encoded image pixels. Do not place confidential documents or credentials under `src/assets/`, because that directory is copied into public output.
+
+Local backups and the Git checkpoint are recorded in the December 31 pre-deployment audit. No GitHub remote upload, DNS change or website deployment has been performed.

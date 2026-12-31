@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" role="img" aria-labelledby="title desc">
+<title id="title">Global poverty: 1990–2024</title>
+<desc id="desc">Below $3 a day (2021 PPP): 43.4% in 1990, 10.1% in 2024. Modern survey-based global estimates, 1990–2024. The $3 threshold uses 2021 purchasing power parity. National surveys measure income or consumption; harmonization and estimation introduce uncertainty. 2024 is the latest year with sufficient survey coverage in this release. Excludes the 2025–2026 nowcasts. Global aggregates align surveys to common years using statistical estimation; they are not a census or same-year survey of every country. Axes omitted; positions are linear from zero to 50 percent.</desc>
+<defs><linearGradient id="poverty-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#71c7ec" stop-opacity=".5"/><stop offset="100%" stop-color="#71c7ec" stop-opacity="0"/></linearGradient></defs>
+<rect width="600" height="460" fill="white"/>
+<polygon points="12,460 12.00,77.95 28.94,80.56 45.88,85.92 62.82,89.90 79.76,101.55 96.71,113.24 113.65,124.95 130.59,128.34 147.53,126.33 164.47,131.53 181.41,141.40 198.35,149.76 215.29,163.09 232.24,177.04 249.18,193.69 266.12,210.70 283.06,222.47 300.00,237.49 316.94,247.58 333.88,257.07 350.82,275.34 367.76,291.90 384.71,303.14 401.65,323.57 418.59,332.33 435.53,341.89 452.47,349.35 469.41,356.22 486.35,362.15 503.29,365.28 520.24,359.59 537.18,360.40 554.12,364.31 571.06,367.82 588.00,370.91 588,460" fill="url(#poverty-fill)"/>
+<polyline points="12.00,77.95 28.94,80.56 45.88,85.92 62.82,89.90 79.76,101.55 96.71,113.24 113.65,124.95 130.59,128.34 147.53,126.33 164.47,131.53 181.41,141.40 198.35,149.76 215.29,163.09 232.24,177.04 249.18,193.69 266.12,210.70 283.06,222.47 300.00,237.49 316.94,247.58 333.88,257.07 350.82,275.34 367.76,291.90 384.71,303.14 401.65,323.57 418.59,332.33 435.53,341.89 452.47,349.35 469.41,356.22 486.35,362.15 503.29,365.28 520.24,359.59 537.18,360.40 554.12,364.31 571.06,367.82 588.00,370.91" fill="none" stroke="#168ac2" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="12.00" cy="77.95" r="6" fill="white" stroke="#168ac2" stroke-width="2"/>
+<text x="24.00" y="43.95" text-anchor="start" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#062b4f" stroke="white" stroke-width="3" paint-order="stroke">43.4%</text>
+<text x="24.00" y="65.95" text-anchor="start" font-family="Arial,sans-serif" font-size="18" fill="#526472">1990</text>
+<circle cx="181.41" cy="141.40" r="6" fill="white" stroke="#168ac2" stroke-width="2"/>
+<text x="193.41" y="107.40" text-anchor="start" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#062b4f" stroke="white" stroke-width="3" paint-order="stroke">36.2%</text>
+<text x="193.41" y="129.40" text-anchor="start" font-family="Arial,sans-serif" font-size="18" fill="#526472">2000</text>
+<circle cx="350.82" cy="275.34" r="6" fill="white" stroke="#168ac2" stroke-width="2"/>
+<text x="362.82" y="241.34" text-anchor="start" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#062b4f" stroke="white" stroke-width="3" paint-order="stroke">21.0%</text>
+<text x="362.82" y="263.34" text-anchor="start" font-family="Arial,sans-serif" font-size="18" fill="#526472">2010</text>
+<circle cx="520.24" cy="359.59" r="6" fill="white" stroke="#168ac2" stroke-width="2"/>
+<text x="532.24" y="389.59" text-anchor="start" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#062b4f" stroke="white" stroke-width="3" paint-order="stroke">11.4%</text>
+<text x="532.24" y="410.59" text-anchor="start" font-family="Arial,sans-serif" font-size="18" fill="#526472">2020</text>
+<circle cx="588.00" cy="370.91" r="6" fill="white" stroke="#168ac2" stroke-width="2"/>
+<text x="576.00" y="336.91" text-anchor="end" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#062b4f" stroke="white" stroke-width="3" paint-order="stroke">10.1%</text>
+<text x="576.00" y="358.91" text-anchor="end" font-family="Arial,sans-serif" font-size="18" fill="#526472">2024</text>
+</svg>

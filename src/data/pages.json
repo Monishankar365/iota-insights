@@ -1,0 +1,84 @@
+[
+  {
+    "url": "/",
+    "template": "home.html",
+    "title": "Home",
+    "description": "Independent academic research on poverty, food security, inequality, climate and sustainability.",
+    "published": true
+  },
+  {
+    "url": "/privacy/",
+    "template": "layouts/page.html",
+    "title": "Privacy policy",
+    "description": "Privacy information and aggregate session tracking at Iota Insights.",
+    "published": true,
+    "paragraphs": [
+      "Iota Insights uses an aggregate session counter, activated on December 29, 2026. The counter is hosted by Cloudflare Workers with a private D1 database. The local website preview reads live totals but does not record preview or test browsing as visits.",
+      "On the published website, the counter records browsing sessions across this website, not unique people. A random identifier is kept in browser local storage and replaced after 30 minutes of inactivity. Refreshes and navigation reuse the identifier. You can clear it in browser settings. Browsers signaling Do Not Track or Global Privacy Control are not counted; counting is also skipped if storage is unavailable.",
+      "The counter sends only the random identifier to our Cloudflare Worker, with no page path or referrer. The database retains a hash of that identifier, its session-start year and expiry time for deduplication; expired session records are cleaned up daily. Annual aggregate counts and the date tracking began are retained indefinitely. We do not store IP addresses, names, user agents or individual browsing histories in this database.",
+      "Cloudflare necessarily processes network information, including IP addresses, to deliver and secure requests. The counter uses the address transiently for rate limiting and the user agent for known-bot filtering. Application request logging is disabled in the supplied configuration. Hosting providers may process separate operational information under their own policies. This site does not use advertising trackers or tracking cookies.",
+      "Annual counts represent only sessions recorded since activation; earlier visits are unknown and are not reconstructed. A zero for a year before activation means no recorded sessions, not evidence that nobody visited. The compact code on About contains the previous and current calendar years and their recorded totals, using America/Chicago calendar boundaries.",
+      "External publication, ORCID and social links take you to other websites with their own privacy practices. Contact privacy questions to info@iotainsights.org. Website hosting remains separate from the activated counter backend. Last reviewed: December 31, 2026."
+    ]
+  },
+  {
+    "url": "/research/",
+    "template": "layouts/research.html",
+    "title": "Research",
+    "description": "Explore the four areas of research at Iota Insights.",
+    "published": true
+  },
+  {
+    "url": "/publications/",
+    "template": "layouts/publications.html",
+    "title": "Publications",
+    "description": "Academic publications by research area, with citations and available papers.",
+    "published": true
+  },
+  {
+    "url": "/research/poverty/",
+    "template": "layouts/research-category.html",
+    "title": "Poverty",
+    "description": "Understanding the conditions that shape material well-being, livelihood security and the ability to build a better future.",
+    "category_id": "poverty",
+    "published": true
+  },
+  {
+    "url": "/research/hunger-food-security/",
+    "template": "layouts/research-category.html",
+    "title": "Hunger and Food Security",
+    "description": "Exploring how people access sufficient, nutritious food and how food systems support resilient livelihoods.",
+    "category_id": "hunger-food-security",
+    "published": true
+  },
+  {
+    "url": "/research/inequality/",
+    "template": "layouts/research-category.html",
+    "title": "Inequality",
+    "description": "Examining how resources and opportunities are distributed, and how differences persist or change across people and places.",
+    "category_id": "inequality",
+    "published": true
+  },
+  {
+    "url": "/research/climate-sustainability/",
+    "template": "layouts/research-category.html",
+    "title": "Climate and Sustainability",
+    "description": "Studying the relationships between environmental change, economic well-being and the sustainable use of natural resources.",
+    "category_id": "climate-sustainability",
+    "published": true
+  },
+  {
+    "url": "/people/",
+    "template": "layouts/people.html",
+    "title": "People",
+    "description": "Leadership and research team at iota insights.",
+    "published": true
+  },
+  {
+    "url": "/about/",
+    "template": "layouts/about.html",
+    "title": "About",
+    "description": "The mission, vision and research approach of iota insights, an independent academic and research initiative.",
+    "published": true
+  }
+]
