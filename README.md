@@ -1,6 +1,6 @@
 # Iota Insights
 
-Static academic website for `iotainsights.org`: **21 pages**, including five main pages, four research-category subpages, a privacy page and 11 researcher profiles. The publication library contains 18 unique publications organized into five sections. The website is not published. **Step 16 requires the owner's approval.**
+Static academic website for `iotainsights.org`: **21 pages**, including five main pages, four research-category subpages, a privacy page and 11 researcher profiles. The publication library contains 18 unique publications organized into five sections. The website is not published. **Step 16 preparation is authorized; public upload/publication still requires the owner's approval.**
 
 ## Local preview and build
 
@@ -66,3 +66,7 @@ See [backend/visitor-counter/README.md](backend/visitor-counter/README.md) for s
 `design-references/`, `.local-archive/` and `.local-backups/` remain local only. Unused image versions and unpublished editorial records were archived, rather than destroyed. Original logo artwork remains local; web copies are tracked. Web image copies have nonvisual EXIF/IPTC metadata removed without changing encoded image pixels. Do not place confidential documents or credentials under `src/assets/`, because that directory is copied into public output.
 
 Local backups and the Git checkpoint are recorded in the December 31 pre-deployment audit. No GitHub remote upload, DNS change or website deployment has been performed.
+
+
+## Step 16 — prepared, not published
+Target repository: `Monishankar365/iota-insights`. Target Pages URL: `https://monishankar365.github.io/iota-insights/` (not yet live/verified). See [DEPLOYMENT.md](DEPLOYMENT.md) for the concrete approval scope and launch checks. The local workflow validates pushes but deploys only on a manually requested `publish: true` run. Authentication and public-upload approval remain required. Custom domain and Step 17 are unchanged.

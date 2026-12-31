@@ -268,3 +268,7 @@ Connected the shared footer LinkedIn logo to https://www.linkedin.com/company/io
 
 ## December 31, 2026 — Complete local audit follow-up
 Optimized eleven supplied portraits into profile JPEGs and smaller People-card thumbnails, retaining originals in an excluded archive. Combined profile transfer size reduced by about 84%; previously slow profile mobile LCP improved from 40.8 s to 1.9 s. Added optional validated `photo_card` assets with fallback, preserved layouts/content, updated maintenance documentation and local verification evidence. Restricted external destinations still challenge automated access; deployment and mail setup need destination/provider details. No external settings changed.
+
+
+## December 31, 2026 — Step 16 preparation
+Prepared the `Monishankar365/iota-insights` remote, pinned GitHub Actions workflow with a manual publication gate, `/iota-insights` build, and public-artifact validator. All 27 unit tests and the 21-page artifact check pass. Official GitHub CLI installed locally with release checksum verification; authentication state excluded from Git. Staged (not deployed) the GitHub Pages origin addition for the existing counter backend. Added DEPLOYMENT.md and updated project authorization status. Public upload, repository visibility change, Pages activation and live verification await the owner's approval and authenticated access. No custom-domain or Step 17 changes.

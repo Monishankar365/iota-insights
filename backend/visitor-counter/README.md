@@ -76,3 +76,7 @@ The native runtime test creates only temporary local D1 data and checks persiste
 Passed: annual rollover and retained history; atomic duplicate/parallel requests; inactivity; input/origin/rate/bot protections; native migration and persistence; real deployed HTTPS/CORS and rejected writes from preview; About-only visible code, no preview storage, matching typography, mobile reflow, refresh and no page errors. Production count rows remained empty after verification.
 
 Official references: [D1 transactions](https://developers.cloudflare.com/d1/worker-api/d1-database/), [Wrangler D1 commands](https://developers.cloudflare.com/workers/wrangler/commands/d1/), [Rate limits](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/), [Bot-score definitions](https://developers.cloudflare.com/bots/concepts/bot-score/). Rate limiting is approximate per edge location, not a strict global quota.
+
+## Step 16 origin preparation — December 31, 2026
+
+The local `wrangler.jsonc` now includes `https://monishankar365.github.io` as a staged production origin for the planned `iota-insights` Pages site. This file change has **not** been deployed. The existing live Worker allowlist remains unchanged until the owner approves publication and the accompanying origin update. Do not reset or migrate the D1 database for this change. Custom-domain configuration is outside Step 16.

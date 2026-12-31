@@ -53,3 +53,7 @@
 
 ## December 31 pre-deployment audit superseding notes
 The current People collection contains 11 genuine profiles; blank drafts and incomplete editorial records were moved to an excluded local archive. Add new real records using the reusable template; do not restore empty cards. Footer social icons are rendered only when a URL is confirmed. Use the current acceptance commands in README.md; historical browser scripts may encode earlier UI requirements. Keep local archives, original uploads, credentials and tool/database state excluded from Git. Only `_site/` may be used as a future deployment artifact. Step 16 remains unapproved.
+
+
+## Step 16 authorization — December 31, 2026
+Owner authorized GitHub repository setup for `Monishankar365/iota-insights`, GitHub Actions and free GitHub Pages. Request explicit approval before public upload or publication. Create the repository privately and empty during preparation where access permits. Custom-domain connection and Step 17 remain unauthorized. Mark Step 16 COMPLETE only after deployment and live verification succeed.

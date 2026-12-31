@@ -19,7 +19,7 @@ Steps 8.1 and 8.2 requirements are documented. Steps 10–14 are implemented and
 
 **Step 15: COMPLETE** — integrated testing and corrections verified December 13, 2026. See TESTING_REPORT.md for evidence, missing content and testing limits.
 
-**Step 16: NOT STARTED** — explicit user approval required.
+**Step 16: IN PROGRESS** — preparation authorized; public upload/publication requires explicit approval; live verification pending.
 
 - Project: `iota-insights-website`.
 - Intended domain: `iotainsights.org`.
@@ -409,3 +409,13 @@ A before-cleanup local backup is saved under `.local-backups/`; final source bac
 Completed portrait delivery optimization for all eleven profiles and People cards. The slowest tested profile improved from about 40.8 seconds to 1.9 seconds on the same throttled mobile network; original photos and existing layout preserved. The 26 unit tests, current UI integration checks and 48 focused portrait/path/accessibility checks pass with zero axe violations. Updated content instructions describe separate profile/card assets.
 
 Local readiness fixes are complete. Step 16 scope/destination remains awaiting clarification: GitHub repository, email provider/inboxes, domain/HTTPS configuration and any changed counter origin. Restricted external links still require manual confirmation; unavailable research content remains omitted. No upload, publication or external service changes.
+
+
+## Step 16 authorization — December 31, 2026
+Owner authorized GitHub repository setup for `Monishankar365/iota-insights`, GitHub Actions and free GitHub Pages. Request explicit approval before public upload or publication. Create the repository privately and empty during preparation where access permits. Custom-domain connection and Step 17 remain unauthorized. Mark Step 16 COMPLETE only after deployment and live verification succeed.
+
+
+### Step 16 preparation results
+Target: `Monishankar365/iota-insights`; intended URL `https://monishankar365.github.io/iota-insights/`. Local remote and manually gated Actions workflow prepared. Verified 27 unit tests and 21 pages / 75 public files at the exact project prefix. Prepared the counter origin update locally only. See DEPLOYMENT.md for the source/publication approval scope. Remote repository creation, upload, Pages activation and live verification remain pending; Step 16 is not COMPLETE.
+
+All 42 final desktop/mobile route checks passed at the exact `/iota-insights/` prefix; the root local preview was restored.

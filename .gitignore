@@ -46,3 +46,6 @@ backend/visitor-counter/exports/
 
 # High-resolution illustration masters remain local only
 data/illustration-originals/
+
+# Local deployment tools and authentication state
+.local-tools/

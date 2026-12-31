@@ -57,3 +57,9 @@ No GitHub upload, website publication, DNS change or Step 16 work was performed.
 
 ### Follow-up verification
 26 unit tests and current interactive browser checks pass after portrait optimization. All 48 focused portrait/page checks (People plus 11 profiles, desktop/mobile, root/project paths) pass with zero axe violations. Updated sources are captured in the follow-up local backup and Git checkpoint. A fresh real-browser attempt still received Cloudflare access challenges from representative ORCID, Scopus and Wiley destinations; no challenge bypass or fabricated verification was attempted. Domain/email setup still requires the deployment destination and provider details. Local corrections do not activate Step 16.
+
+## Step 16 local preparation — December 31, 2026
+
+The exact target project prefix is `/iota-insights`. All 27 unit tests pass, including a new public-artifact boundary/hosting-path test. The generated artifact contains 21 pages and 75 files (9,242,068 bytes). Static checks validate files, internal targets/fragments, allowed extensions, absence of symlinks and common secret/fixture patterns. Workflow YAML parses; manual `publish` defaults false and deployment is gated. Official Actions are pinned to verified release commit IDs. Reachable Git history scan covered 160 blobs with no excluded private paths or common credential patterns found. Local Git remote is configured; authenticated remote creation and public upload/publication remain pending. No live Pages test has yet been performed.
+
+All 42 final desktop/mobile route checks passed at the exact `/iota-insights/` prefix; the root local preview was restored.

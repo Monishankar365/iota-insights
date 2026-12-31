@@ -9,7 +9,7 @@
   },
   "vars": {
     "ENABLED": "true",
-    "ALLOWED_ORIGINS": "https://iotainsights.org,https://www.iotainsights.org",
+    "ALLOWED_ORIGINS": "https://iotainsights.org,https://www.iotainsights.org,https://monishankar365.github.io",
     "COUNTER_TIMEZONE": "America/Chicago",
     "PREVIEW_ORIGINS": "http://127.0.0.1:8000,http://localhost:8000"
   },
