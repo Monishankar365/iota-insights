@@ -272,3 +272,5 @@ Optimized eleven supplied portraits into profile JPEGs and smaller People-card t
 
 ## December 31, 2026 — Step 16 preparation
 Prepared the `Monishankar365/iota-insights` remote, pinned GitHub Actions workflow with a manual publication gate, `/iota-insights` build, and public-artifact validator. All 27 unit tests and the 21-page artifact check pass. Official GitHub CLI installed locally with release checksum verification; authentication state excluded from Git. Staged (not deployed) the GitHub Pages origin addition for the existing counter backend. Added DEPLOYMENT.md and updated project authorization status. Public upload, repository visibility change, Pages activation and live verification await the owner's approval and authenticated access. No custom-domain or Step 17 changes.
+
+GitHub authentication completed as `Monishankar365`; `Monishankar365/iota-insights` was created and verified as an empty private repository. Local origin is connected. No source uploaded and no Pages publication. Awaiting explicit public-upload/publication approval; Step 16 remains IN PROGRESS.

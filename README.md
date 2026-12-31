@@ -69,4 +69,4 @@ Local backups and the Git checkpoint are recorded in the December 31 pre-deploym
 
 
 ## Step 16 — prepared, not published
-Target repository: `Monishankar365/iota-insights`. Target Pages URL: `https://monishankar365.github.io/iota-insights/` (not yet live/verified). See [DEPLOYMENT.md](DEPLOYMENT.md) for the concrete approval scope and launch checks. The local workflow validates pushes but deploys only on a manually requested `publish: true` run. Authentication and public-upload approval remain required. Custom domain and Step 17 are unchanged.
+Target repository: `Monishankar365/iota-insights`. Target Pages URL: `https://monishankar365.github.io/iota-insights/` (not yet live/verified). See [DEPLOYMENT.md](DEPLOYMENT.md) for the concrete approval scope and launch checks. The local workflow validates pushes but deploys only on a manually requested `publish: true` run. GitHub authentication is complete and the empty private repository is created; public-upload/publication approval remains required. Custom domain and Step 17 are unchanged.

@@ -14,7 +14,7 @@ Status: **IN PROGRESS; public upload and publication awaiting owner approval.**
 
 `scripts/verify_pages_artifact.py` rejects unexpected files, secrets matching common patterns, symlinks, test content, missing internal files/anchors and wrong hosting prefixes. Only the verified static output is uploaded as the Pages artifact. `.nojekyll` is included; `CNAME` is deliberately rejected for this phase.
 
-The local Git remote points to the intended repository. This does not prove that the remote repository has been created. Authentication and repository state must be checked before upload.
+GitHub authentication succeeded as `Monishankar365`. The empty private repository was created and verified at `https://github.com/Monishankar365/iota-insights`; the local Git remote points to it. No source has been uploaded and Pages is not enabled. Public visibility/upload/publication still require approval.
 
 ## Authentication and repository preparation
 
