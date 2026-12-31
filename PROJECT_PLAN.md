@@ -403,3 +403,9 @@ Verified 21 routes, 11 profiles, 18 unique publications, 26 unit tests, 210 resp
 Outstanding launch items: GitHub Pages/custom-domain/HTTPS configuration; no MX response, so configure and verify the three email inboxes; manually confirm automated-access-blocked ORCID/publisher/Scopus links; optimize large portrait files for mobile loading (largest-profile lab LCP about 41 seconds). Research project records and one incomplete publication remain unavailable and are not fabricated. Counter backend is already active and tested read-only; update its origin allowlist only if choosing a different launch hostname.
 
 A before-cleanup local backup is saved under `.local-backups/`; final source backup and local Git checkpoint/bundle accompany this audit. No upload, publication or external configuration change authorized/performed.
+
+
+## December 31, 2026 — Local audit follow-up
+Completed portrait delivery optimization for all eleven profiles and People cards. The slowest tested profile improved from about 40.8 seconds to 1.9 seconds on the same throttled mobile network; original photos and existing layout preserved. The 26 unit tests, current UI integration checks and 48 focused portrait/path/accessibility checks pass with zero axe violations. Updated content instructions describe separate profile/card assets.
+
+Local readiness fixes are complete. Step 16 scope/destination remains awaiting clarification: GitHub repository, email provider/inboxes, domain/HTTPS configuration and any changed counter origin. Restricted external links still require manual confirmation; unavailable research content remains omitted. No upload, publication or external service changes.

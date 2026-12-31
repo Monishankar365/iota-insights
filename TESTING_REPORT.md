@@ -42,7 +42,7 @@ Four research-category pages still have no supplied project records. The incompl
 
 ## Performance and remaining recommendations
 
-Throttled mobile local samples (150 ms latency, 200 KB/s, CPU slowdown in main audit): Home LCP about **1.67 s**, About about **2.99 s**, both CLS **0**. These are lab samples, not production field metrics. Some owner-supplied portraits remain large: Subrata's PNG is about 7.6 MB and Monishankar's about 2.5 MB. **Priority before launch:** provide web-optimized portrait variants. The largest-profile mobile test measured LCP **40.78 s** and about **8.10 MB** transferred on the same 200 KB/s connection (without CPU throttling). Original photos are preserved. Results are recorded in `test-results/profile-performance.json`.
+Throttled mobile local samples (150 ms latency, 200 KB/s, CPU slowdown in main audit): Home LCP about **1.67 s**, About about **2.99 s**, both CLS **0**. These are lab samples, not production field metrics. Before optimization, some owner-supplied portraits were large: Subrata's PNG is about 7.6 MB and Monishankar's about 2.5 MB. **Resolved in the follow-up:** all eleven portraits now use compact profile JPEGs and separate card thumbnails. Combined profile bytes fell from 12,757,128 to 2,091,490; card thumbnails total 1,005,530 bytes. Subrata’s portrait fell from 7,990,107 to 213,483 bytes (72,347-byte card thumbnail). The same throttled mobile test improved from LCP **40.78 s / 8.10 MB** to **1.87 s / 0.319 MB**, without CPU throttling. Original photos and existing crops are preserved. Results: `test-results/profile-performance-optimized.json` and `portrait-optimization.json`.
 
 ## Repository, privacy and backups
 
@@ -53,3 +53,7 @@ Expanded `.gitignore` excludes originals/design references, local archives/backu
 Before-cleanup backup: `.local-backups/predeployment-before-cleanup-2026-12-31.tar.gz`. A final source backup and Git bundle/checkpoint are created after verification. Backups exclude credentials, dependency folders and live database data. With no pre-existing Git author identity, the local checkpoint uses the explicit automation identity `Codex local checkpoint <codex@localhost>` for this commit only.
 
 No GitHub upload, website publication, DNS change or Step 16 work was performed.
+
+
+### Follow-up verification
+26 unit tests and current interactive browser checks pass after portrait optimization. All 48 focused portrait/page checks (People plus 11 profiles, desktop/mobile, root/project paths) pass with zero axe violations. Updated sources are captured in the follow-up local backup and Git checkpoint. A fresh real-browser attempt still received Cloudflare access challenges from representative ORCID, Scopus and Wiley destinations; no challenge bypass or fabricated verification was attempted. Domain/email setup still requires the deployment destination and provider details. Local corrections do not activate Step 16.

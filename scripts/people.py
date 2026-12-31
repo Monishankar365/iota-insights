@@ -37,7 +37,7 @@ def validate_people(data, root):
         for section in person.get('additional_sections', []):
             if not isinstance(section, dict) or any(not isinstance(section.get(k), str) or not section[k].strip() for k in ('title', 'text')):
                 raise ValueError('People: additional sections require title and text')
-        for key in ('photo', 'cv', 'google_scholar', 'orcid', 'scopus', 'web_of_science', 'linkedin', 'website'):
+        for key in ('photo', 'photo_card', 'cv', 'google_scholar', 'orcid', 'scopus', 'web_of_science', 'linkedin', 'website'):
             value = person.get(key)
             if not value:
                 continue
@@ -46,9 +46,9 @@ def validate_people(data, root):
             parsed = urlsplit(value)
             if parsed.scheme == 'https' and parsed.netloc and not parsed.username:
                 continue
-            folder = 'images' if key == 'photo' else 'cv'
+            folder = 'images' if key in ('photo', 'photo_card') else 'cv'
             prefix = f'/assets/{folder}/'
-            if key not in ('photo', 'cv') or not value.startswith(prefix) or parsed.query or parsed.fragment:
+            if key not in ('photo', 'photo_card', 'cv') or not value.startswith(prefix) or parsed.query or parsed.fragment:
                 raise ValueError(f'People: {key} needs HTTPS or an appropriate local asset')
             asset = (root / 'src' / value.lstrip('/')).resolve()
             allowed = (root / 'src/assets' / folder).resolve()

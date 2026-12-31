@@ -54,3 +54,7 @@ Fahmida Akter Oni portrait supplied by the owner December 31, 2026. Original pre
 
 ### December 31, 2026 — Pre-deployment asset hygiene
 Unused image versions moved to excluded `.local-archive/unused-images/`; original supplied artwork and design references remain local and excluded from Git. EXIF/IPTC/comment metadata removed from public web copies without decoding or re-encoding their pixels; ICC color profiles and APP11 provenance blocks retained. Current profile portraits and academic logos remain the owner-supplied assets.
+
+
+### December 31, 2026 — Portrait delivery optimization
+The eleven owner-supplied portraits now have compact profile and card JPEG copies. Changes are limited to encoding and delivery resolution; faces, framing and CSS crops are preserved. Original web sources remain in excluded `.local-archive/portrait-masters/`, with original uploads also retained locally.

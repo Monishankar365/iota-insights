@@ -264,3 +264,7 @@ Connected the shared footer LinkedIn logo to https://www.linkedin.com/company/io
 - Verified real PDF responses, live read-only visitor-counter integration, isolated session/rollover tests and native local persistence.
 - Updated current maintenance/testing documentation. Recorded DNS/mail gaps, restricted external-link checks and large portrait recommendations in TESTING_REPORT.md.
 - Created a pre-cleanup local backup; final source backup and local Git checkpoint/bundle capture the audited state. No GitHub upload, website deployment, DNS change or Step 16 execution.
+
+
+## December 31, 2026 — Complete local audit follow-up
+Optimized eleven supplied portraits into profile JPEGs and smaller People-card thumbnails, retaining originals in an excluded archive. Combined profile transfer size reduced by about 84%; previously slow profile mobile LCP improved from 40.8 s to 1.9 s. Added optional validated `photo_card` assets with fallback, preserved layouts/content, updated maintenance documentation and local verification evidence. Restricted external destinations still challenge automated access; deployment and mail setup need destination/provider details. No external settings changed.

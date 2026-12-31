@@ -55,7 +55,7 @@
 {% set destination = '/people/' ~ person.id ~ '/' %}
 {% if person.get('photo') %}
 {% if destination in available %}<a href="{{ destination | url }}" aria-label="View {{ person.name }} profile">{% endif %}
-<img src="{{ person.photo | url }}" alt="{{ person.name }}" loading="lazy" width="600" height="750">
+<img src="{{ (person.get('photo_card') or person.photo) | url }}" alt="{{ person.name }}" loading="lazy" width="600" height="750">
 {% if destination in available %}</a>{% endif %}
 {% endif %}
 <div class="person-card-body"><h3>{% if destination in available %}<a href="{{ destination | url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</h3>

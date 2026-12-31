@@ -5,7 +5,7 @@
     "group": "leadership",
     "name": "Monishankar Sarkar",
     "designation": "Director, Iota Insights",
-    "photo": "/assets/images/monishankar-sarkar.png",
+    "photo": "/assets/images/monishankar-sarkar-web.jpg",
     "photo_pending": false,
     "affiliation": null,
     "about": [
@@ -21,7 +21,8 @@
     "additional_sections": [],
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=58304929500",
     "web_of_science": "https://www.webofscience.com/wos/author/record/3237391",
-    "academic_links_as_capsules": true
+    "academic_links_as_capsules": true,
+    "photo_card": "/assets/images/monishankar-sarkar-card.jpg"
   },
   {
     "id": "subrata-paul",
@@ -29,7 +30,7 @@
     "group": "leadership",
     "name": "Subrata Paul",
     "designation": "Data Science Advisor, Iota Insights",
-    "photo": "/assets/images/subrata-paul.png",
+    "photo": "/assets/images/subrata-paul-web.jpg",
     "affiliation": null,
     "about": [
       "Dr. Subrata Paul is the Data Science Advisor at Iota Insights and a Bioinformatics Scientist at the National Institutes of Health (NIH), USA. He holds a PhD in Applied Mathematics with a concentration in statistical genetics from the University of Colorado Denver, a master's degree in Mathematics from Ball State University, Indiana, and a degree in Mathematics from the University of Dhaka. His research interests encompass data science, applied mathematics, statistical genetics, genomics, bioinformatics, and statistical modeling. He possesses extensive expertise in R, Python, data visualization, high-performance computing, and complex data analysis. His research focuses on the genetic architecture of complex traits, polygenic risk scores, and statistical modeling of genomic data. Drawing on his interdisciplinary expertise, he contributes to advancing data-driven research, developing robust analytical methodologies, and applying statistical and computational approaches to address complex scientific and socioeconomic challenges."
@@ -42,7 +43,8 @@
     "cv": null,
     "selected_publications": [],
     "additional_sections": [],
-    "academic_links_as_capsules": true
+    "academic_links_as_capsules": true,
+    "photo_card": "/assets/images/subrata-paul-card.jpg"
   },
   {
     "id": "joydeb-garai",
@@ -50,7 +52,7 @@
     "group": "leadership",
     "name": "Joydeb Garai",
     "designation": "Co-Director, Iota Insights",
-    "photo": "/assets/images/joydeb-garai.jpg",
+    "photo": "/assets/images/joydeb-garai-web.jpg",
     "photo_pending": false,
     "affiliation": null,
     "about": [
@@ -64,7 +66,8 @@
     "cv": null,
     "selected_publications": [],
     "additional_sections": [],
-    "academic_links_as_capsules": true
+    "academic_links_as_capsules": true,
+    "photo_card": "/assets/images/joydeb-garai-card.jpg"
   },
   {
     "id": "fahmida-akter-oni",
@@ -72,7 +75,7 @@
     "group": "leadership",
     "name": "Fahmida Akter Oni",
     "designation": "Co-Director, Iota Insights",
-    "photo": "/assets/images/fahmida-akter-oni.png",
+    "photo": "/assets/images/fahmida-akter-oni-web.jpg",
     "affiliation": null,
     "about": [
       "Fahmida Akter Oni is the Co-Director of Iota Insights and an Assistant Professor of Economics at Khulna University, Bangladesh. She holds master's and bachelor's degrees in Economics. Her research interests include health economics, environmental economics, disaster management, gender inequality, and socioeconomic development. Her publications examine maternal healthcare disparities, coastal vulnerability, environmental protection, sustainable consumption, and migration. She has served as Principal Investigator of a project on saline-free drinking water and multidimensional poverty and as Co-Principal Investigator of a project on climate-induced socioeconomic vulnerability in coastal Bangladesh. Her research seeks to advance evidence-based policymaking, reduce inequalities, strengthen community resilience, and promote sustainable development."
@@ -85,14 +88,15 @@
     "cv": null,
     "selected_publications": [],
     "additional_sections": [],
-    "academic_links_as_capsules": true
+    "academic_links_as_capsules": true,
+    "photo_card": "/assets/images/fahmida-akter-oni-card.jpg"
   },
   {
     "id": "sanjana-labiba",
     "published": true,
     "group": "team",
     "name": "Sanjana Labiba",
-    "photo": "/assets/images/sanjana-labiba.jpg",
+    "photo": "/assets/images/sanjana-labiba-web.jpg",
     "designation": "Graduate Research Fellow",
     "affiliation": null,
     "about": [
@@ -105,14 +109,15 @@
     "website": null,
     "cv": null,
     "selected_publications": [],
-    "additional_sections": []
+    "additional_sections": [],
+    "photo_card": "/assets/images/sanjana-labiba-card.jpg"
   },
   {
     "id": "israt-jahan-shammu",
     "published": true,
     "group": "team",
     "name": "Israt Jahan Shammu",
-    "photo": "/assets/images/israt-jahan-shammu.jpg",
+    "photo": "/assets/images/israt-jahan-shammu-web.jpg",
     "designation": "Graduate Research Fellow",
     "affiliation": null,
     "about": [
@@ -125,14 +130,15 @@
     "website": null,
     "cv": null,
     "selected_publications": [],
-    "additional_sections": []
+    "additional_sections": [],
+    "photo_card": "/assets/images/israt-jahan-shammu-card.jpg"
   },
   {
     "id": "zannatul-ferdous-zerin",
     "published": true,
     "group": "team",
     "name": "Zannatul Ferdous Zerin",
-    "photo": "/assets/images/zannatul-ferdous-zerin.jpg",
+    "photo": "/assets/images/zannatul-ferdous-zerin-web.jpg",
     "designation": "Graduate Research Fellow",
     "affiliation": null,
     "about": [
@@ -145,14 +151,15 @@
     "website": null,
     "cv": null,
     "selected_publications": [],
-    "additional_sections": []
+    "additional_sections": [],
+    "photo_card": "/assets/images/zannatul-ferdous-zerin-card.jpg"
   },
   {
     "id": "sohanur-rahman",
     "published": true,
     "group": "team",
     "name": "Sohanur Rahman",
-    "photo": "/assets/images/sohanur-rahman-v3.png",
+    "photo": "/assets/images/sohanur-rahman-web.jpg",
     "designation": "Graduate Research Fellow",
     "affiliation": null,
     "about": [
@@ -165,14 +172,15 @@
     "website": null,
     "cv": null,
     "selected_publications": [],
-    "additional_sections": []
+    "additional_sections": [],
+    "photo_card": "/assets/images/sohanur-rahman-card.jpg"
   },
   {
     "id": "fariha-tashnim-oishy",
     "published": true,
     "group": "team",
     "name": "Fariha Tashnim Oishy",
-    "photo": "/assets/images/fariha-tashnim-oishy.jpg",
+    "photo": "/assets/images/fariha-tashnim-oishy-web.jpg",
     "designation": "Junior Research Fellow",
     "affiliation": null,
     "about": [
@@ -185,14 +193,15 @@
     "website": null,
     "cv": null,
     "selected_publications": [],
-    "additional_sections": []
+    "additional_sections": [],
+    "photo_card": "/assets/images/fariha-tashnim-oishy-card.jpg"
   },
   {
     "id": "afsana-rahman",
     "published": true,
     "group": "team",
     "name": "Afsana Rahman",
-    "photo": "/assets/images/afsana-rahman-v2.jpg",
+    "photo": "/assets/images/afsana-rahman-web.jpg",
     "designation": "Graduate Research Fellow",
     "affiliation": null,
     "about": [
@@ -205,14 +214,15 @@
     "website": null,
     "cv": null,
     "selected_publications": [],
-    "additional_sections": []
+    "additional_sections": [],
+    "photo_card": "/assets/images/afsana-rahman-card.jpg"
   },
   {
     "id": "rodmila-zaman",
     "published": true,
     "group": "team",
     "name": "Rodmila Zaman",
-    "photo": "/assets/images/rodmila-zaman.jpg",
+    "photo": "/assets/images/rodmila-zaman-web.jpg",
     "designation": "Junior Research Fellow",
     "affiliation": null,
     "about": [
@@ -225,6 +235,7 @@
     "website": null,
     "cv": null,
     "selected_publications": [],
-    "additional_sections": []
+    "additional_sections": [],
+    "photo_card": "/assets/images/rodmila-zaman-card.jpg"
   }
 ]

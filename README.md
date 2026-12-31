@@ -36,7 +36,7 @@ Deploy only the generated `_site/` artifact after approval, never the repository
 - `src/templates/` and `src/assets/css/site.css`: reusable layouts and responsive styles.
 - `data/`: frozen, documented source snapshots. `.venv/bin/python scripts/prepare_charts.py` reproduces the charts offline. Historical basic-needs estimates and modern $3/day (2021 PPP) estimates remain separate. Archived inequality/temperature plots are not shipped in the website output.
 
-See [CONTENT_GUIDE.md](CONTENT_GUIDE.md), [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md), and [ASSET_CREDITS.md](ASSET_CREDITS.md). Current owner instructions and this audit supersede older placeholder instructions in historical documentation.
+See [CONTENT_GUIDE.md](CONTENT_GUIDE.md), [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md), and [ASSET_CREDITS.md](ASSET_CREDITS.md). Current owner instructions and this audit supersede older placeholder instructions in historical documentation. Profile photos use compact web JPEGs; `photo_card` optionally supplies a smaller card thumbnail. Original portraits are preserved only in the excluded local archive. On macOS, `scripts/optimize_portraits.py` prepares delivery copies after a supplied photo update; ordinary builds need only Python/Jinja2.
 
 ## Current verification commands
 

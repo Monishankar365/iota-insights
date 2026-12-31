@@ -114,3 +114,7 @@ A confirmed leadership record can use `photo_pending: true` and `photo: null` wh
 ### Academic profile capsules
 
 Set `academic_links_as_capsules: true` to group ORCID, `google_scholar`, `scopus` and `web_of_science` under the biography. Only supplied links appear. In this mode Google Scholar is omitted from the sidebar to avoid duplication. Otherwise existing profile link placement remains unchanged.
+
+
+## Portrait delivery copies — December 31, 2026
+`photo` points to a web-sized profile image; optional `photo_card` points to the lighter thumbnail used in the People grid. Both use the same authorized photograph. If `photo_card` is absent, cards fall back to `photo`. On macOS, run `.venv/bin/python scripts/optimize_portraits.py` after supplying a new portrait path; it archives a master locally, produces JPEGs with maximum long edges of 1200/640 pixels, removes nonvisual metadata, and updates the two paths. It does not crop, retouch or synthesize faces. Regular static builds use the committed delivery files and do not require macOS tooling. When changing a portrait manually, update or clear its old `photo_card` as well.
