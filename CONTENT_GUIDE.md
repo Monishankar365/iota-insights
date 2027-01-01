@@ -118,3 +118,8 @@ Set `academic_links_as_capsules: true` to group ORCID, `google_scholar`, `scopus
 
 ## Portrait delivery copies — December 31, 2026
 `photo` points to a web-sized profile image; optional `photo_card` points to the lighter thumbnail used in the People grid. Both use the same authorized photograph. If `photo_card` is absent, cards fall back to `photo`. On macOS, run `.venv/bin/python scripts/optimize_portraits.py` after supplying a new portrait path; it archives a master locally, produces JPEGs with maximum long edges of 1200/640 pixels, removes nonvisual metadata, and updates the two paths. It does not crop, retouch or synthesize faces. Regular static builds use the committed delivery files and do not require macOS tooling. When changing a portrait manually, update or clear its old `photo_card` as well.
+
+
+## Search metadata
+
+Page titles/descriptions feed search metadata. Set optional `seo_title` in pages.json to change a search title without changing the visible heading. Profile metadata comes from published people records. `scripts/seo.py` generates structured data, sitemap.xml and robots.txt; do not hand-edit generated output or invent last-modified dates. Canonicals use https://iotainsights.org/. Follow SEO.md for Search Console verification and sitemap submission.
