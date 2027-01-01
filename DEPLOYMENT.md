@@ -1,6 +1,6 @@
 # Step 16 — GitHub Pages launch plan
 
-Status: **IN PROGRESS; public upload and publication awaiting owner approval.**
+Status: **IN PROGRESS; owner approved public upload, publication and the counter origin update. GitHub workflow-scope authorization and live Pages verification remain pending.**
 
 - Owner/account: `Monishankar365`.
 - Repository: `https://github.com/Monishankar365/iota-insights`.
@@ -14,7 +14,7 @@ Status: **IN PROGRESS; public upload and publication awaiting owner approval.**
 
 `scripts/verify_pages_artifact.py` rejects unexpected files, secrets matching common patterns, symlinks, test content, missing internal files/anchors and wrong hosting prefixes. Only the verified static output is uploaded as the Pages artifact. `.nojekyll` is included; `CNAME` is deliberately rejected for this phase.
 
-GitHub authentication succeeded as `Monishankar365`. The empty private repository was created and verified at `https://github.com/Monishankar365/iota-insights`; the local Git remote points to it. No source has been uploaded and Pages is not enabled. Public visibility/upload/publication still require approval.
+GitHub authentication succeeded as `Monishankar365`. The repository was created privately and then made public after explicit owner approval at `https://github.com/Monishankar365/iota-insights`; the local Git remote points to it. Actions is enabled with read-only token defaults and the Pages environment is restricted to main. No source has been uploaded yet; workflow-scope authorization is pending.
 
 ## Authentication and repository preparation
 
@@ -37,7 +37,7 @@ Source intended for upload includes approved site content/assets, templates, bui
 
 Use the local CLI with `GH_CONFIG_DIR="$PWD/.local-tools/gh-config"` in this workspace. Check account and repository state first. Do not overwrite an existing repository or force-push. Configure the Pages source as `workflow`; do not set a custom domain. Push `main`, then manually dispatch the `Build and publish Iota Insights` workflow with `publish=true` after all required settings and counter origin are ready.
 
-The staged origin addition is in `backend/visitor-counter/wrangler.jsonc`. It is not active until the existing Worker is deployed. Deployment of the website must not run any database migration, reset or synthetic visit seeding.
+The owner-approved origin addition in `backend/visitor-counter/wrangler.jsonc` is now active in Worker version `728be308-f93f-431a-97ed-4a853e483c80`. Deployment of the website must not run any database migration, reset or synthetic visit seeding.
 
 ## Verification required before marking COMPLETE
 

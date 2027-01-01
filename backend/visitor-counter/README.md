@@ -79,4 +79,4 @@ Official references: [D1 transactions](https://developers.cloudflare.com/d1/work
 
 ## Step 16 origin preparation — December 31, 2026
 
-The local `wrangler.jsonc` now includes `https://monishankar365.github.io` as a staged production origin for the planned `iota-insights` Pages site. This file change has **not** been deployed. The existing live Worker allowlist remains unchanged until the owner approves publication and the accompanying origin update. Do not reset or migrate the D1 database for this change. Custom-domain configuration is outside Step 16.
+Following explicit owner approval, `https://monishankar365.github.io` was added to the live production allowlist for the `iota-insights` Pages site. Worker version `728be308-f93f-431a-97ed-4a853e483c80` is deployed. Do not reset or migrate the D1 database for this change. Custom-domain configuration is outside Step 16.

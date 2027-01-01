@@ -421,3 +421,7 @@ Target: `Monishankar365/iota-insights`; intended URL `https://monishankar365.git
 All 42 final desktop/mobile route checks passed at the exact `/iota-insights/` prefix; the root local preview was restored.
 
 GitHub authentication completed as `Monishankar365`; `Monishankar365/iota-insights` was created and verified as an empty private repository. Local origin is connected. No source uploaded and no Pages publication. Awaiting explicit public-upload/publication approval; Step 16 remains IN PROGRESS.
+
+Owner explicitly approved public upload/publication and the counter-origin update. The existing Worker was updated to allow `https://monishankar365.github.io` (version `728be308-f93f-431a-97ed-4a853e483c80`) without database or DNS changes. GitHub workflow permission is being authorized before source upload.
+
+Following owner approval, the repository was made public and GitHub Actions configured with read-only token defaults, GitHub-owned actions and main-only Pages environment deployment. The counter origin update passed live GET/CORS and OPTIONS checks without adding visits. Source push and Pages launch are waiting on GitHub workflow-scope authorization; no custom-domain change.
