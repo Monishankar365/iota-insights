@@ -3,7 +3,7 @@
 ## Scope and current stage
 - Build an independent academic and research website branded **iota insights**, intended for **iotainsights.org**.
 - Steps 8.1 and 8.2 are documentation only. Do not begin website coding, generate images, install dependencies, make commits, connect to GitHub, or publish until further instructions authorize that work.
-- Steps 10–14 are authorized and complete: foundation, homepage, Research/category pages, Publications, People/profile system, About, and footer contact integration are implemented. Use Python/Jinja2, JSON content, and plain HTML/CSS as documented in TECHNICAL_DECISIONS.md. Step 15 integration testing is complete. Step 16 was explicitly approved and completed; GitHub Pages is live. Step 17 was approved and completed: https://iotainsights.org/ uses enforced HTTPS and www redirects. Step 18 requires separate approval.
+- Steps 10–14 are authorized and complete: foundation, homepage, Research/category pages, Publications, People/profile system, About, and footer contact integration are implemented. Use Python/Jinja2, JSON content, and plain HTML/CSS as documented in TECHNICAL_DECISIONS.md. Step 15 integration testing is complete. Step 16 was explicitly approved and completed; GitHub Pages is live. Step 17 was approved and completed: https://iotainsights.org/ uses enforced HTTPS and www redirects. Step 18 is approved and complete: SEO, Search Console confirmation, final verification and backup. Step 19 requires separate approval. Email configuration remains excluded.
 - Read DESIGN_SYSTEM.md and CONTENT_GUIDE.md before extending the foundation. Build with `.venv/bin/python scripts/build.py`; use `--preview` only for the local component preview. Run the applicable checks documented in README.md.
 - Preserve existing assets. The supplied logo is `IOTA Insights Torch Logo.png` in the project root.
 - Consult `PROJECT_PLAN.md` for requirements and acceptance criteria and `DESIGN_REFERENCES.md` for design and sourcing guidance.
@@ -84,3 +84,18 @@ Verification passed: 12 HTTP/HTTPS apex/www destination and path-preserving redi
 The successful root-domain deployment is run 53083217295, website commit 8d71098. No site-content changes were required for certificate recovery. DNS edits were performed by the owner; this agent changed no DNS/email records. Keep the ownership TXT record and GitHub Pages DNS records. GitHub manages certificate renewal. Email delivery and external academic links that block automated access remain separate follow-up items from the earlier audit.
 
 Documentation and local Git backup updated. Step 18 has not started and requires owner approval.
+
+
+## Step 18: COMPLETE — January 1, 2027
+
+Live site: https://iotainsights.org/. Owner confirmed successful Google Search Console domain ownership verification, sitemap submission and discovery of all 21 pages. This account-side result is owner-confirmed; the agent independently verified the public sitemap, robots and metadata. Discovery is not a guarantee that every page is indexed or ranked.
+
+Final verification: 30 unit tests; artifact validation; 42 live page checks across 375px/1440px; 42 axe scans with zero violations; publication search/reset, mobile keyboard navigation, image loading and About-only counter display. All 77 deployed public files exactly match the tested build over HTTPS. Canonicals, social metadata and safely serialized JSON-LD are valid on all 21 pages. Visible HTML bodies were preserved by the SEO change.
+
+Security checks: GitHub ownership remains verified, HTTPS enforced, and HTTP/www redirects preserve page paths. Scanned 150 tracked files for excluded private paths and common credential patterns with no findings; no insecure HTTP references were found in rendered markup. The isolated Worker/SQLite suite passed parallel deduplication, inactivity, two annual rollovers, history retention, bot/origin/input/rate controls. Production test visits were blocked. These checks are scoped verification, not a penetration test or guarantee against every vulnerability.
+
+Final uncached mobile Chrome lab samples (375px, 150ms latency, 200KB/s download, no CPU slowdown): Home LCP 1.556s / CLS 0; Publications LCP 2.572s / CLS 0.065; Subrata Paul profile LCP 1.800s / CLS 0. Results are lab samples rather than field Core Web Vitals; the Publications sample is slightly above the 2.5-second LCP target. No redesign or content alteration was made.
+
+The prior complete external-link check returned 26 HTTP 200 responses, including supplied social links. Thirteen destinations (11 ORCID, Scopus, one Wiley chapter) restrict automated access; they remain unmodified and cannot be certified by this audit. This is a documented third-party verification limitation, with no confirmed missing internal file or broken internal link.
+
+Final source archive, Git bundle and SHA-256 checksums are saved locally under .local-backups/step18-final-2027-01-01*. Backups and test reports remain excluded from public Git. Email configuration is excluded. Step 19 has not started and requires owner approval.
