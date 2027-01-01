@@ -1,6 +1,6 @@
 # Iota Insights
 
-Static academic website for `iotainsights.org`: **21 pages**, including five main pages, four research-category subpages, a privacy page and 11 researcher profiles. The publication library contains 18 unique publications organized into five sections. The website is not published. **Step 16 preparation is authorized; public upload/publication still requires the owner's approval.**
+Static academic website for `iotainsights.org`: **21 pages**, including five main pages, four research-category subpages, a privacy page and 11 researcher profiles. The publication library contains 18 unique publications organized into five sections. **Step 16: COMPLETE.** Live website: https://monishankar365.github.io/iota-insights/
 
 ## Local preview and build
 
@@ -18,12 +18,12 @@ Preview: **http://127.0.0.1:8000/**. Edit source files, not `_site/`. Each build
 For GitHub Pages project-path compatibility:
 
 ```sh
-.venv/bin/python scripts/build.py --base-path /iota-insights-website
+.venv/bin/python scripts/build.py --base-path /iota-insights
 # Restore the custom-domain/root preview afterward:
 .venv/bin/python scripts/build.py
 ```
 
-Deploy only the generated `_site/` artifact after approval, never the repository root. `.nojekyll` is generated. Domain DNS, GitHub repository/Pages settings, HTTPS and any deployment workflow remain Step 16 tasks; none is activated by these build commands. A GitHub project hostname must also be added to the counter's production origin allowlist if used for launch.
+Deploy only the generated `_site/` artifact after approval, never the repository root. `.nojekyll` is generated. GitHub Pages and HTTPS are active through the manually gated Actions workflow. These build commands do not publish. The GitHub Pages origin is already allowed by the counter. Custom-domain setup remains outside the completed Step 16.
 
 ## Content maintenance
 
@@ -55,7 +55,7 @@ The temporary axe checker is available from `https://cdnjs.cloudflare.com/ajax/l
 
 ## Visitor counter
 
-The previously authorized backend is active; the website remains unpublished. About alone displays the compact two-year counter beneath the social icons. Counts use at least four digits. Local previews are read-only and do not create production visits. Live production tracking is restricted to `https://iotainsights.org` and `https://www.iotainsights.org`.
+The authorized backend and website are live. About alone displays the compact two-year counter beneath the social icons. Counts use at least four digits. Local previews are read-only and do not create production visits. Live production tracking is restricted to `https://monishankar365.github.io`, `https://iotainsights.org` and `https://www.iotainsights.org`.
 
 See [backend/visitor-counter/README.md](backend/visitor-counter/README.md) for setup, session behavior, America/Chicago annual rollover, privacy and backup procedures. Tests cover isolated SQLite/Worker logic, native local persistence, browser behavior and live read-only integration. Never send synthetic visits to the production endpoint. The privacy policy discloses aggregate session tracking.
 
@@ -65,8 +65,18 @@ See [backend/visitor-counter/README.md](backend/visitor-counter/README.md) for s
 
 `design-references/`, `.local-archive/` and `.local-backups/` remain local only. Unused image versions and unpublished editorial records were archived, rather than destroyed. Original logo artwork remains local; web copies are tracked. Web image copies have nonvisual EXIF/IPTC metadata removed without changing encoded image pixels. Do not place confidential documents or credentials under `src/assets/`, because that directory is copied into public output.
 
-Local backups and the Git checkpoint are recorded in the December 31 pre-deployment audit. No GitHub remote upload, DNS change or website deployment has been performed.
+Local backups and the Git checkpoint are recorded in the December 31 pre-deployment audit. The approved source and website are published; DNS remains unchanged.
 
 
-## Step 16 — prepared, not published
-Target repository: `Monishankar365/iota-insights`. Target Pages URL: `https://monishankar365.github.io/iota-insights/` (not yet live/verified). See [DEPLOYMENT.md](DEPLOYMENT.md) for the concrete approval scope and launch checks. The local workflow validates pushes but deploys only on a manually requested `publish: true` run. GitHub authentication and public-upload/publication approval are recorded. The empty repository is public and Actions is configured; workflow-scope authorization, source upload and live deployment verification remain pending. Custom domain and Step 17 are unchanged.
+## Step 16: COMPLETE — December 31, 2026
+
+Published with explicit owner approval at https://monishankar365.github.io/iota-insights/.
+Repository: https://github.com/Monishankar365/iota-insights.
+Successful deployment: https://github.com/Monishankar365/iota-insights/actions/runs/53080988165
+(deployed website commit `86f9c40c565c4969aa23d3022e5a7d4cc84e0744`).
+
+Verified 21 live routes at mobile and desktop widths (42 checks), image decoding, navigation, publication search, no horizontal overflow or JavaScript errors, and 42 axe scans with zero reported violations. All 27 unit tests and the project-path artifact validation passed. Live counter GET/CORS and POST preflight passed; About-only display was verified using live totals with the browser visit request intercepted, so testing added no production visits. Session writes, deduplication and annual rollover were tested separately with isolated data.
+
+GitHub Pages uses HTTPS and the manually gated Actions workflow; only `_site/` is deployed. The reviewed source excludes credentials, confidential local archives, backups and tool/database state. The Cloudflare origin update is active without resetting historical records. No custom domain or DNS changes were made; Step 17 has not started.
+
+Remaining independent items: configure/verify contact email delivery (no MX found during the audit), manually confirm external ORCID/Scopus/publisher links that block automated access, and supply missing research-project content when available. These do not block the verified GitHub Pages launch. Browser coverage is Chrome; automated accessibility results do not replace manual assistive-technology review.

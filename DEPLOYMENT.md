@@ -1,6 +1,6 @@
 # Step 16 — GitHub Pages launch plan
 
-Status: **IN PROGRESS; owner approved public upload, publication and the counter origin update. GitHub workflow-scope authorization and live Pages verification remain pending.**
+Status: **COMPLETE — approved public upload, deployment and live verification succeeded.**
 
 - Owner/account: `Monishankar365`.
 - Repository: `https://github.com/Monishankar365/iota-insights`.
@@ -14,7 +14,7 @@ Status: **IN PROGRESS; owner approved public upload, publication and the counter
 
 `scripts/verify_pages_artifact.py` rejects unexpected files, secrets matching common patterns, symlinks, test content, missing internal files/anchors and wrong hosting prefixes. Only the verified static output is uploaded as the Pages artifact. `.nojekyll` is included; `CNAME` is deliberately rejected for this phase.
 
-GitHub authentication succeeded as `Monishankar365`. The repository was created privately and then made public after explicit owner approval at `https://github.com/Monishankar365/iota-insights`; the local Git remote points to it. Actions is enabled with read-only token defaults and the Pages environment is restricted to main. No source has been uploaded yet; workflow-scope authorization is pending.
+GitHub authentication succeeded as `Monishankar365`. The repository was created privately and then made public after explicit owner approval at `https://github.com/Monishankar365/iota-insights`; the local Git remote points to it. Actions is enabled with read-only token defaults and the Pages environment is restricted to main. Source is uploaded, workflow authorization is complete, and the approved Pages deployment succeeded.
 
 ## Authentication and repository preparation
 
@@ -24,7 +24,7 @@ After successful login, verify the active account is `Monishankar365`. Check whe
 
 ## Reviewable approval scope
 
-Before execution, request approval to:
+The owner explicitly approved the following launch scope (now executed):
 
 1. Make `Monishankar365/iota-insights` public and push the audited source/checkpoint.
 2. Enable GitHub Pages using the Actions source and restrict the `github-pages` environment to the `main` branch.
@@ -33,7 +33,7 @@ Before execution, request approval to:
 
 Source intended for upload includes approved site content/assets, templates, build/test scripts, frozen public datasets, project documentation, and backend source/configuration. It excludes authentication state, credentials, API tokens, local originals/archives/backups, virtual environments, dependencies, database exports, browser reports and generated previews. Public account/database IDs and the Worker endpoint are configuration identifiers, not secrets. Existing local commit history has also been reviewed for excluded paths and credential patterns.
 
-## Commands after approval only
+## Future deployment procedure
 
 Use the local CLI with `GH_CONFIG_DIR="$PWD/.local-tools/gh-config"` in this workspace. Check account and repository state first. Do not overwrite an existing repository or force-push. Configure the Pages source as `workflow`; do not set a custom domain. Push `main`, then manually dispatch the `Build and publish Iota Insights` workflow with `publish=true` after all required settings and counter origin are ready.
 
@@ -50,3 +50,17 @@ The owner-approved origin addition in `backend/visitor-counter/wrangler.jsonc` i
 - Record actual results in README.md, PROJECT_PLAN.md, CHANGELOG.md and TESTING_REPORT.md. Only then mark Step 16 COMPLETE.
 
 Official reference: [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+
+## Step 16: COMPLETE — December 31, 2026
+
+Published with explicit owner approval at https://monishankar365.github.io/iota-insights/.
+Repository: https://github.com/Monishankar365/iota-insights.
+Successful deployment: https://github.com/Monishankar365/iota-insights/actions/runs/53080988165
+(deployed website commit `86f9c40c565c4969aa23d3022e5a7d4cc84e0744`).
+
+Verified 21 live routes at mobile and desktop widths (42 checks), image decoding, navigation, publication search, no horizontal overflow or JavaScript errors, and 42 axe scans with zero reported violations. All 27 unit tests and the project-path artifact validation passed. Live counter GET/CORS and POST preflight passed; About-only display was verified using live totals with the browser visit request intercepted, so testing added no production visits. Session writes, deduplication and annual rollover were tested separately with isolated data.
+
+GitHub Pages uses HTTPS and the manually gated Actions workflow; only `_site/` is deployed. The reviewed source excludes credentials, confidential local archives, backups and tool/database state. The Cloudflare origin update is active without resetting historical records. No custom domain or DNS changes were made; Step 17 has not started.
+
+Remaining independent items: configure/verify contact email delivery (no MX found during the audit), manually confirm external ORCID/Scopus/publisher links that block automated access, and supply missing research-project content when available. These do not block the verified GitHub Pages launch. Browser coverage is Chrome; automated accessibility results do not replace manual assistive-technology review.

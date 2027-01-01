@@ -1,6 +1,20 @@
+## Step 16: COMPLETE — December 31, 2026
+
+Published with explicit owner approval at https://monishankar365.github.io/iota-insights/.
+Repository: https://github.com/Monishankar365/iota-insights.
+Successful deployment: https://github.com/Monishankar365/iota-insights/actions/runs/53080988165
+(deployed website commit `86f9c40c565c4969aa23d3022e5a7d4cc84e0744`).
+
+Verified 21 live routes at mobile and desktop widths (42 checks), image decoding, navigation, publication search, no horizontal overflow or JavaScript errors, and 42 axe scans with zero reported violations. All 27 unit tests and the project-path artifact validation passed. Live counter GET/CORS and POST preflight passed; About-only display was verified using live totals with the browser visit request intercepted, so testing added no production visits. Session writes, deduplication and annual rollover were tested separately with isolated data.
+
+GitHub Pages uses HTTPS and the manually gated Actions workflow; only `_site/` is deployed. The reviewed source excludes credentials, confidential local archives, backups and tool/database state. The Cloudflare origin update is active without resetting historical records. No custom domain or DNS changes were made; Step 17 has not started.
+
+Remaining independent items: configure/verify contact email delivery (no MX found during the audit), manually confirm external ORCID/Scopus/publisher links that block automated access, and supply missing research-project content when available. These do not block the verified GitHub Pages launch. Browser coverage is Chrome; automated accessibility results do not replace manual assistive-technology review.
+
+
 # Pre-deployment audit — December 31, 2026
 
-Website remains local. Step 16 is **NOT STARTED / awaiting approval**. This report supersedes earlier stage-specific results.
+The following pre-deployment findings are historical. The completed live verification below supersedes their launch-status statements.
 
 ## Verified coverage
 

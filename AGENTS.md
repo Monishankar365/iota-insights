@@ -3,7 +3,7 @@
 ## Scope and current stage
 - Build an independent academic and research website branded **iota insights**, intended for **iotainsights.org**.
 - Steps 8.1 and 8.2 are documentation only. Do not begin website coding, generate images, install dependencies, make commits, connect to GitHub, or publish until further instructions authorize that work.
-- Steps 10–14 are authorized and complete: foundation, homepage, Research/category pages, Publications, People/profile system, About, and footer contact integration are implemented. Use Python/Jinja2, JSON content, and plain HTML/CSS as documented in TECHNICAL_DECISIONS.md. Step 15 integration testing is complete. Obtain the user's approval before Step 16. No GitHub connection or publishing is authorized.
+- Steps 10–14 are authorized and complete: foundation, homepage, Research/category pages, Publications, People/profile system, About, and footer contact integration are implemented. Use Python/Jinja2, JSON content, and plain HTML/CSS as documented in TECHNICAL_DECISIONS.md. Step 15 integration testing is complete. Step 16 was explicitly approved and completed; GitHub Pages is live. Custom-domain connection and Step 17 require separate approval.
 - Read DESIGN_SYSTEM.md and CONTENT_GUIDE.md before extending the foundation. Build with `.venv/bin/python scripts/build.py`; use `--preview` only for the local component preview. Run the applicable checks documented in README.md.
 - Preserve existing assets. The supplied logo is `IOTA Insights Torch Logo.png` in the project root.
 - Consult `PROJECT_PLAN.md` for requirements and acceptance criteria and `DESIGN_REFERENCES.md` for design and sourcing guidance.
@@ -52,8 +52,22 @@
 
 
 ## December 31 pre-deployment audit superseding notes
-The current People collection contains 11 genuine profiles; blank drafts and incomplete editorial records were moved to an excluded local archive. Add new real records using the reusable template; do not restore empty cards. Footer social icons are rendered only when a URL is confirmed. Use the current acceptance commands in README.md; historical browser scripts may encode earlier UI requirements. Keep local archives, original uploads, credentials and tool/database state excluded from Git. Only `_site/` may be used as a future deployment artifact. Step 16 remains unapproved.
+The current People collection contains 11 genuine profiles; blank drafts and incomplete editorial records were moved to an excluded local archive. Add new real records using the reusable template; do not restore empty cards. Footer social icons are rendered only when a URL is confirmed. Use the current acceptance commands in README.md; historical browser scripts may encode earlier UI requirements. Keep local archives, original uploads, credentials and tool/database state excluded from Git. Only `_site/` may be used as a future deployment artifact. Step 16 is approved and complete.
 
 
 ## Step 16 authorization — December 31, 2026
-Owner authorized GitHub repository setup for `Monishankar365/iota-insights`, GitHub Actions and free GitHub Pages. Request explicit approval before public upload or publication. Create the repository privately and empty during preparation where access permits. Custom-domain connection and Step 17 remain unauthorized. Mark Step 16 COMPLETE only after deployment and live verification succeed.
+Owner authorized GitHub repository setup for `Monishankar365/iota-insights`, GitHub Actions and free GitHub Pages. The owner explicitly approved public upload/publication, which has completed. Custom-domain connection and Step 17 remain unauthorized. Mark Step 16 COMPLETE only after deployment and live verification succeed.
+
+
+## Step 16: COMPLETE — December 31, 2026
+
+Published with explicit owner approval at https://monishankar365.github.io/iota-insights/.
+Repository: https://github.com/Monishankar365/iota-insights.
+Successful deployment: https://github.com/Monishankar365/iota-insights/actions/runs/53080988165
+(deployed website commit `86f9c40c565c4969aa23d3022e5a7d4cc84e0744`).
+
+Verified 21 live routes at mobile and desktop widths (42 checks), image decoding, navigation, publication search, no horizontal overflow or JavaScript errors, and 42 axe scans with zero reported violations. All 27 unit tests and the project-path artifact validation passed. Live counter GET/CORS and POST preflight passed; About-only display was verified using live totals with the browser visit request intercepted, so testing added no production visits. Session writes, deduplication and annual rollover were tested separately with isolated data.
+
+GitHub Pages uses HTTPS and the manually gated Actions workflow; only `_site/` is deployed. The reviewed source excludes credentials, confidential local archives, backups and tool/database state. The Cloudflare origin update is active without resetting historical records. No custom domain or DNS changes were made; Step 17 has not started.
+
+Remaining independent items: configure/verify contact email delivery (no MX found during the audit), manually confirm external ORCID/Scopus/publisher links that block automated access, and supply missing research-project content when available. These do not block the verified GitHub Pages launch. Browser coverage is Chrome; automated accessibility results do not replace manual assistive-technology review.

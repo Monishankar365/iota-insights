@@ -19,7 +19,7 @@ Steps 8.1 and 8.2 requirements are documented. Steps 10–14 are implemented and
 
 **Step 15: COMPLETE** — integrated testing and corrections verified December 13, 2026. See TESTING_REPORT.md for evidence, missing content and testing limits.
 
-**Step 16: IN PROGRESS** — preparation authorized; public upload/publication requires explicit approval; live verification pending.
+**Step 16: COMPLETE** — approved public upload, GitHub Pages deployment and live verification succeeded; custom domain and Step 17 remain unchanged.
 
 - Project: `iota-insights-website`.
 - Intended domain: `iotainsights.org`.
@@ -425,3 +425,17 @@ GitHub authentication completed as `Monishankar365`; `Monishankar365/iota-insigh
 Owner explicitly approved public upload/publication and the counter-origin update. The existing Worker was updated to allow `https://monishankar365.github.io` (version `728be308-f93f-431a-97ed-4a853e483c80`) without database or DNS changes. GitHub workflow permission is being authorized before source upload.
 
 Following owner approval, the repository was made public and GitHub Actions configured with read-only token defaults, GitHub-owned actions and main-only Pages environment deployment. The counter origin update passed live GET/CORS and OPTIONS checks without adding visits. Source push and Pages launch are waiting on GitHub workflow-scope authorization; no custom-domain change.
+
+
+## Step 16: COMPLETE — December 31, 2026
+
+Published with explicit owner approval at https://monishankar365.github.io/iota-insights/.
+Repository: https://github.com/Monishankar365/iota-insights.
+Successful deployment: https://github.com/Monishankar365/iota-insights/actions/runs/53080988165
+(deployed website commit `86f9c40c565c4969aa23d3022e5a7d4cc84e0744`).
+
+Verified 21 live routes at mobile and desktop widths (42 checks), image decoding, navigation, publication search, no horizontal overflow or JavaScript errors, and 42 axe scans with zero reported violations. All 27 unit tests and the project-path artifact validation passed. Live counter GET/CORS and POST preflight passed; About-only display was verified using live totals with the browser visit request intercepted, so testing added no production visits. Session writes, deduplication and annual rollover were tested separately with isolated data.
+
+GitHub Pages uses HTTPS and the manually gated Actions workflow; only `_site/` is deployed. The reviewed source excludes credentials, confidential local archives, backups and tool/database state. The Cloudflare origin update is active without resetting historical records. No custom domain or DNS changes were made; Step 17 has not started.
+
+Remaining independent items: configure/verify contact email delivery (no MX found during the audit), manually confirm external ORCID/Scopus/publisher links that block automated access, and supply missing research-project content when available. These do not block the verified GitHub Pages launch. Browser coverage is Chrome; automated accessibility results do not replace manual assistive-technology review.

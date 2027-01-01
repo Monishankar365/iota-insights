@@ -19,7 +19,8 @@ def run(base_url):
     data = load_data()
     routes = [p['url'] for p in data['pages'] if p['published']] + [p['url'] for p in profile_pages(data)]
     counter = data['visitor_counter']['endpoint'].rstrip('/')
-    report = {'url': base_url + '/', 'checks': [], 'counter': {}}
+    report = {'url': base_url + '/', 'checks': [], 'counter': {}, 'axe_scans': 0}
+    axe_path = Path('/tmp/iota-axe-4.10.3.min.js')
     artifacts = ROOT / 'test-results'; artifacts.mkdir(exist_ok=True)
     with sync_playwright() as p:
         browser = p.chromium.launch(channel='chrome', headless=True)
@@ -43,6 +44,11 @@ def run(base_url):
                     img.scroll_into_view_if_needed(); img.evaluate('image => image.decode()')
                 assert page.locator('[data-visitor-counter]').count() == (1 if route == '/about/' else 0)
                 assert not errors, (route, errors)
+                if axe_path.is_file():
+                    page.add_script_tag(path=str(axe_path))
+                    violations = page.evaluate("async()=> (await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','best-practice']}})).violations")
+                    assert not violations, (route, width, [v['id'] for v in violations])
+                    report['axe_scans'] += 1
                 page.remove_listener('pageerror', error_handler)
                 report['checks'].append({'route': route, 'width': width})
             page.goto(base_url + '/publications/')
