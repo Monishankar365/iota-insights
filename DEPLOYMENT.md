@@ -4,9 +4,9 @@ Status: **COMPLETE — approved public upload, deployment and live verification 
 
 - Owner/account: `Monishankar365`.
 - Repository: `https://github.com/Monishankar365/iota-insights`.
-- Intended live URL: `https://monishankar365.github.io/iota-insights/` (**not yet deployed or verified**).
+- Intended live URL: `https://monishankar365.github.io/iota-insights/` (**deployed and verified**).
 - Custom domain: unchanged; do not connect `iotainsights.org` during Step 16.
-- Step 17: not authorized.
+- Step 17: preparation authorized; external changes require approval. See DOMAIN_SETUP.md.
 
 ## Prepared locally
 
@@ -64,3 +64,7 @@ Verified 21 live routes at mobile and desktop widths (42 checks), image decoding
 GitHub Pages uses HTTPS and the manually gated Actions workflow; only `_site/` is deployed. The reviewed source excludes credentials, confidential local archives, backups and tool/database state. The Cloudflare origin update is active without resetting historical records. No custom domain or DNS changes were made; Step 17 has not started.
 
 Remaining independent items: configure/verify contact email delivery (no MX found during the audit), manually confirm external ORCID/Scopus/publisher links that block automated access, and supply missing research-project content when available. These do not block the verified GitHub Pages launch. Browser coverage is Chrome; automated accessibility results do not replace manual assistive-technology review.
+
+
+### Approved Step 17 execution
+Owner approved domain, DNS and deployment changes. GitHub Pages now has custom domain `iotainsights.org`. The root-path build passed 27 tests and artifact verification (21 pages, 75 files). HTTPS certificate is not yet issued; DNS still needs owner changes at Porkbun. Account-level ownership verification requires the TXT challenge from https://github.com/settings/pages (Add a domain). Keep that TXT record permanently. No unrelated DNS records were edited; no provider access is connected. Step 17 remains IN PROGRESS pending DNS, ownership verification, certificate and live checks; Step 18 is not started.
