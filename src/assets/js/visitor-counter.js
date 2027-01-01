@@ -5,12 +5,13 @@
   let base;
   try { base = new URL(endpoint); } catch { return; }
   if (base.protocol !== 'https:' && !['localhost', '127.0.0.1'].includes(base.hostname)) return;
-  if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+  const optedOut = () => navigator.globalPrivacyControl || navigator.doNotTrack === '1';
   const target = document.querySelector('[data-visitor-counter]');
   const previewReadOnly = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname) && script.dataset.counterPreviewReadonly !== 'false';
   const key = 'iota-visit-session-v1';
   const idle = 30 * 60 * 1000;
   let busy = false;
+  let reading = false;
   let rolloverTimer;
   const hide = () => { if (target) target.hidden = true; };
   function display(data) {
@@ -27,7 +28,7 @@
     clearTimeout(rolloverTimer);
     const remaining = data.nextYearAt - data.serverTime;
     if (Number.isFinite(remaining) && remaining > 0 && remaining < 2147483647) {
-      rolloverTimer = setTimeout(() => request('/counts').catch(hide), remaining + 50);
+      rolloverTimer = setTimeout(readTotals, remaining + 50);
     }
   }
   async function request(path, options = {}) {
@@ -50,23 +51,27 @@
     localStorage.setItem(key, JSON.stringify(saved));
     return saved.token;
   }
+  async function readTotals() {
+    if (!target || document.hidden || reading) return;
+    reading = true;
+    try { await request('/counts'); } catch { hide(); } finally { reading = false; }
+  }
   async function visit() {
-    if (previewReadOnly) {
-      if (target && !document.hidden) request('/counts').catch(hide);
-      return;
-    }
+    // Privacy preferences prohibit session storage and recording, not public totals.
+    if (previewReadOnly || optedOut()) return;
     if (busy || document.hidden) return;
     busy = true;
     try {
       // Shared lock prevents simultaneous tabs creating two initial tokens.
       const token = navigator.locks ? await navigator.locks.request(key, session) : await session();
       await request('/visit', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({token})});
-    } catch { hide(); } finally { busy = false; }
+    } catch { /* Recording failures do not suppress independent aggregate reads. */ } finally { busy = false; }
   }
-  visit();
-  window.addEventListener('pageshow', visit);
-  window.addEventListener('online', visit);
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) visit(); });
+  function refresh() { readTotals(); visit(); }
+  refresh();
+  window.addEventListener('pageshow', refresh);
+  window.addEventListener('online', refresh);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
   // Human interaction extends a session; an idle open page does not create visits.
   let lastActivity = Date.now();
   for (const event of ['pointerdown', 'keydown', 'scroll']) {
@@ -75,5 +80,5 @@
     }, {passive: true});
   }
   // About-only read polling updates counts and the year boundary without recording visits.
-  if (target) setInterval(() => { if (!document.hidden) request('/counts').catch(hide); }, 30000);
+  if (target) setInterval(readTotals, 30000);
 })();

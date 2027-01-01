@@ -88,3 +88,10 @@ The Step 16 website is now live at https://monishankar365.github.io/iota-insight
 ## Custom-domain verification — January 1, 2027
 
 Step 17 is complete at https://iotainsights.org/. Existing domain origin allowlists required no change. Live CORS/preflight, About-only display and 2026/2027 year selection passed with no synthetic production visits. Historical records remain unchanged.
+
+
+## January 1, 2027 — Independent aggregate counter display
+
+With explicit owner approval, About retrieves live aggregate totals independently of visit recording. DNT/GPC prevent session storage and POST /visit, but allow public GET /counts on About. Blocked storage or recording failures do not suppress that read-only display. Format, social-icon position, 30-second refresh, year rollover and session deduplication are preserved. Other opted-out pages make no counter requests. Backend unavailable: hide rather than invent totals. Privacy disclosure clarified; no backend/database changes.
+
+Local isolated SQLite/browser regression tests, 30 unit tests, artifact validation and focused DNT/GPC/storage/recording-failure tests passed. Live verification follows deployment; synthetic production writes are blocked in all tests.

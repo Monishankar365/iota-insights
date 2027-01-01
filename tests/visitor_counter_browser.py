@@ -110,13 +110,15 @@ def main():
         # A genuinely expired browser session creates one new count.
         page.evaluate("const s=JSON.parse(localStorage.getItem('iota-visit-session-v1'));s.last=Date.now()-1800001;localStorage.setItem('iota-visit-session-v1',JSON.stringify(s))")
         page.reload();page.locator('[data-visitor-counter]').wait_for(state='visible')
-        assert page.locator('[data-counter-code]').inner_text().endswith('0002G')
-        # Privacy preference suppresses both network requests and display.
+        page.wait_for_function("document.querySelector('[data-counter-code]').textContent.endsWith('0002G')")
+        # Privacy preference suppresses recording; existing aggregate totals remain visible.
         previous_calls=len(calls)
         page.add_init_script("Object.defineProperty(navigator,'globalPrivacyControl',{get:()=>true})")
         page.reload();page.wait_for_timeout(200)
-        assert len(calls)==previous_calls
-        assert page.locator('[data-visitor-counter]').is_hidden()
+        page.locator('[data-visitor-counter]').wait_for(state='visible')
+        assert len(calls)>previous_calls
+        assert all(url.endswith('/counts') for url in calls[previous_calls:])
+        assert db.execute('SELECT SUM(visits) FROM annual_counts').fetchone()[0]==2
         page.close()
         page=context.new_page()
         # Backend unavailable: hide code instead of fake zeros.

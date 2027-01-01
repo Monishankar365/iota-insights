@@ -24,7 +24,7 @@
   {% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | url }}?v=20261231-predeployment">
   <script src="{{ '/assets/js/site.js' | url }}" defer></script>
-  {% if visitor_counter.enabled and visitor_counter.endpoint %}<script src="{{ '/assets/js/visitor-counter.js' | url }}?v=20261229-four-zero-counts-r2" data-counter-endpoint="{{ visitor_counter.endpoint }}" data-counter-preview-readonly="{{ visitor_counter.get('preview_readonly', true) | lower }}" defer></script>{% endif %}
+  {% if visitor_counter.enabled and visitor_counter.endpoint %}<script src="{{ '/assets/js/visitor-counter.js' | url }}?v=20270101-independent-totals" data-counter-endpoint="{{ visitor_counter.endpoint }}" data-counter-preview-readonly="{{ visitor_counter.get('preview_readonly', true) | lower }}" defer></script>{% endif %}
   {% if page.url == '/publications/' %}<script src="{{ '/assets/js/publications.js' | url }}" defer></script>{% endif %}
 </head>
 <body>
