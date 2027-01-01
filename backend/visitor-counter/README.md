@@ -83,3 +83,8 @@ Following explicit owner approval, `https://monishankar365.github.io` was added 
 
 
 The Step 16 website is now live at https://monishankar365.github.io/iota-insights/ Live GET/CORS, POST preflight and About-only display verification passed. Automated live verification created no production visits; write/deduplication/rollover tests use isolated data. No further external configuration is required for tracking on this GitHub Pages origin.
+
+
+## Custom-domain verification — January 1, 2027
+
+Step 17 is complete at https://iotainsights.org/. Existing domain origin allowlists required no change. Live CORS/preflight, About-only display and 2026/2027 year selection passed with no synthetic production visits. Historical records remain unchanged.

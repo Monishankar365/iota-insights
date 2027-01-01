@@ -3,7 +3,7 @@
 ## Scope and current stage
 - Build an independent academic and research website branded **iota insights**, intended for **iotainsights.org**.
 - Steps 8.1 and 8.2 are documentation only. Do not begin website coding, generate images, install dependencies, make commits, connect to GitHub, or publish until further instructions authorize that work.
-- Steps 10–14 are authorized and complete: foundation, homepage, Research/category pages, Publications, People/profile system, About, and footer contact integration are implemented. Use Python/Jinja2, JSON content, and plain HTML/CSS as documented in TECHNICAL_DECISIONS.md. Step 15 integration testing is complete. Step 16 was explicitly approved and completed; GitHub Pages is live. Custom-domain connection and Step 17 require separate approval.
+- Steps 10–14 are authorized and complete: foundation, homepage, Research/category pages, Publications, People/profile system, About, and footer contact integration are implemented. Use Python/Jinja2, JSON content, and plain HTML/CSS as documented in TECHNICAL_DECISIONS.md. Step 15 integration testing is complete. Step 16 was explicitly approved and completed; GitHub Pages is live. Step 17 was approved and completed: https://iotainsights.org/ uses enforced HTTPS and www redirects. Step 18 requires separate approval.
 - Read DESIGN_SYSTEM.md and CONTENT_GUIDE.md before extending the foundation. Build with `.venv/bin/python scripts/build.py`; use `--preview` only for the local component preview. Run the applicable checks documented in README.md.
 - Preserve existing assets. The supplied logo is `IOTA Insights Torch Logo.png` in the project root.
 - Consult `PROJECT_PLAN.md` for requirements and acceptance criteria and `DESIGN_REFERENCES.md` for design and sourcing guidance.
@@ -71,3 +71,16 @@ Verified 21 live routes at mobile and desktop widths (42 checks), image decoding
 GitHub Pages uses HTTPS and the manually gated Actions workflow; only `_site/` is deployed. The reviewed source excludes credentials, confidential local archives, backups and tool/database state. The Cloudflare origin update is active without resetting historical records. No custom domain or DNS changes were made; Step 17 has not started.
 
 Remaining independent items: configure/verify contact email delivery (no MX found during the audit), manually confirm external ORCID/Scopus/publisher links that block automated access, and supply missing research-project content when available. These do not block the verified GitHub Pages launch. Browser coverage is Chrome; automated accessibility results do not replace manual assistive-technology review.
+
+
+## Step 17: COMPLETE — January 1, 2027
+
+Canonical live website: https://iotainsights.org/.
+
+Domain ownership is verified by GitHub and the retained DNS TXT challenge. Apex A records and www CNAME propagated to public resolvers. GitHub's documented remove/re-add procedure restarted stalled certificate provisioning; the resulting certificate is approved for both iotainsights.org and www.iotainsights.org (reported expiry April 1, 2027). Normal TLS validation passed on both names before HTTPS enforcement was enabled. GitHub now reports https_enforced=true.
+
+Verification passed: 12 HTTP/HTTPS apex/www destination and path-preserving redirect checks; all 75 deployed files match the validated build over HTTPS; 21 routes at 375px and 1440px (42 checks); 42 axe scans with zero violations; images, publication search/reset and mobile keyboard navigation; no JavaScript errors or page overflow; 27 unit tests and artifact validation. Counter CORS/preflight and About-only display passed using live read-only totals, with production visit writes intercepted. The displayed year pair is 2026/2027; no historical counts were fabricated. Chrome coverage and automated accessibility limits still apply.
+
+The successful root-domain deployment is run 53083217295, website commit 8d71098. No site-content changes were required for certificate recovery. DNS edits were performed by the owner; this agent changed no DNS/email records. Keep the ownership TXT record and GitHub Pages DNS records. GitHub manages certificate renewal. Email delivery and external academic links that block automated access remain separate follow-up items from the earlier audit.
+
+Documentation and local Git backup updated. Step 18 has not started and requires owner approval.

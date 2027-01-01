@@ -1,6 +1,6 @@
 # Iota Insights
 
-Static academic website for `iotainsights.org`: **21 pages**, including five main pages, four research-category subpages, a privacy page and 11 researcher profiles. The publication library contains 18 unique publications organized into five sections. **Step 16: COMPLETE.** Live website: https://monishankar365.github.io/iota-insights/
+Static academic website for `iotainsights.org`: **21 pages**, including five main pages, four research-category subpages, a privacy page and 11 researcher profiles. The publication library contains 18 unique publications organized into five sections. **Steps 16 and 17: COMPLETE.** Live website: https://iotainsights.org/
 
 ## Local preview and build
 
@@ -82,14 +82,14 @@ GitHub Pages uses HTTPS and the manually gated Actions workflow; only `_site/` i
 Remaining independent items: configure/verify contact email delivery (no MX found during the audit), manually confirm external ORCID/Scopus/publisher links that block automated access, and supply missing research-project content when available. These do not block the verified GitHub Pages launch. Browser coverage is Chrome; automated accessibility results do not replace manual assistive-technology review.
 
 
-## Step 17 — custom domain preparation
+## Step 17: COMPLETE — January 1, 2027
 
-In progress; external changes await owner approval. See [DOMAIN_SETUP.md](DOMAIN_SETUP.md) for exact DNS changes, preservation rules and verification requirements. The live URL above remains the verified deployment until cutover. Step 18 is not started.
+Canonical live website: https://iotainsights.org/.
 
+Domain ownership is verified by GitHub and the retained DNS TXT challenge. Apex A records and www CNAME propagated to public resolvers. GitHub's documented remove/re-add procedure restarted stalled certificate provisioning; the resulting certificate is approved for both iotainsights.org and www.iotainsights.org (reported expiry April 1, 2027). Normal TLS validation passed on both names before HTTPS enforcement was enabled. GitHub now reports https_enforced=true.
 
-### Approved Step 17 execution
-Owner approved domain, DNS and deployment changes. GitHub Pages now has custom domain `iotainsights.org`. The root-path build passed 27 tests and artifact verification (21 pages, 75 files). HTTPS certificate is not yet issued; DNS still needs owner changes at Porkbun. Account-level ownership verification requires the TXT challenge from https://github.com/settings/pages (Add a domain). Keep that TXT record permanently. No unrelated DNS records were edited; no provider access is connected. Step 17 remains IN PROGRESS pending DNS, ownership verification, certificate and live checks; Step 18 is not started.
+Verification passed: 12 HTTP/HTTPS apex/www destination and path-preserving redirect checks; all 75 deployed files match the validated build over HTTPS; 21 routes at 375px and 1440px (42 checks); 42 axe scans with zero violations; images, publication search/reset and mobile keyboard navigation; no JavaScript errors or page overflow; 27 unit tests and artifact validation. Counter CORS/preflight and About-only display passed using live read-only totals, with production visit writes intercepted. The displayed year pair is 2026/2027; no historical counts were fabricated. Chrome coverage and automated accessibility limits still apply.
 
+The successful root-domain deployment is run 53083217295, website commit 8d71098. No site-content changes were required for certificate recovery. DNS edits were performed by the owner; this agent changed no DNS/email records. Keep the ownership TXT record and GitHub Pages DNS records. GitHub manages certificate renewal. Email delivery and external academic links that block automated access remain separate follow-up items from the earlier audit.
 
-### Current domain status
-DNS and ownership verification pass; root deployment succeeded. Step 17 remains IN PROGRESS because GitHub has not yet issued a valid custom-domain certificate. HTTPS enforcement and final browser verification are pending. See DOMAIN_SETUP.md.
+Documentation and local Git backup updated. Step 18 has not started and requires owner approval.
