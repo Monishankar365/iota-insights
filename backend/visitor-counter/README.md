@@ -95,3 +95,6 @@ Step 17 is complete at https://iotainsights.org/. Existing domain origin allowli
 With explicit owner approval, About retrieves live aggregate totals independently of visit recording. DNT/GPC prevent session storage and POST /visit, but allow public GET /counts on About. Blocked storage or recording failures do not suppress that read-only display. Format, social-icon position, 30-second refresh, year rollover and session deduplication are preserved. Other opted-out pages make no counter requests. Backend unavailable: hide rather than invent totals. Privacy disclosure clarified; no backend/database changes.
 
 Local isolated SQLite/browser regression tests, 30 unit tests, artifact validation and focused DNT/GPC/storage/recording-failure tests passed. Live verification follows deployment; synthetic production writes are blocked in all tests.
+
+
+Published-counter verification COMPLETE: deployment run 53160003448 succeeded (website commit 1fedcf0). Fresh live Chrome sessions passed DNT/GPC (zero storage access and zero visit requests), unavailable storage, failed recording, encoded display and About-only placement. All production POST requests were intercepted; no synthetic visits were added. Existing totals are fetched directly from the live aggregate endpoint.
