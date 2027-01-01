@@ -1,5 +1,20 @@
 # Custom-domain setup
 
+## Step 17 verification — December 31, 2026: certificate pending
+
+Owner reports DNS changes and ownership verification complete. Independently confirmed:
+- Cloudflare (1.1.1.1) and Google (8.8.8.8) DNS return all four GitHub A records and www CNAME monishankar365.github.io.
+- GitHub reports protected_domain_state=verified; the ownership TXT record resolves publicly.
+- Custom-domain deployment 53083217295 succeeded at commit 8d71098.
+- GitHub DNS health reports both domains valid and HTTPS-eligible, without a CAA error.
+- HTTP apex returns 200; HTTP www returns 301 to the apex.
+- All 75 deployed files, including all 21 HTML pages, exactly match the validated root-path build over HTTP. No test traffic was sent to the visitor-counting API.
+
+NOT COMPLETE: GitHub has not yet exposed an issued custom-domain certificate. TLS validation fails for apex and www with a hostname mismatch; https_enforced remains false. Automatic approval review correctly prevented a premature enforcement attempt. No enforcement change occurred. Chrome's HTTP navigation was blocked by the client; no successful custom-domain browser/interaction/accessibility run is claimed. The HTTPS test runner now accepts the approved custom domain and must be rerun when TLS is valid. Existing Step 16 browser results remain historical, not a substitute for final custom-domain verification.
+
+Next: recheck certificate provisioning (GitHub allows up to 24 hours after DNS changes). Once valid on both hosts, enable https_enforced, test HTTP/HTTPS www redirects and all live pages/interactions/counter with tests.deployed_browser, then mark Step 17 COMPLETE. No further DNS edits are currently indicated. No unrelated/email records or Step 18 settings were changed.
+
+
 ## Step 17: IN PROGRESS — approved; DNS configuration pending
 
 Prepared the Actions build and artifact check for the custom-domain root path. Nothing uploaded or changed externally for Step 17. Existing live GitHub Pages deployment remains intact. Root-path artifact verification is required before publication.

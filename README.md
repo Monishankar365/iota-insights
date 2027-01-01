@@ -89,3 +89,7 @@ In progress; external changes await owner approval. See [DOMAIN_SETUP.md](DOMAIN
 
 ### Approved Step 17 execution
 Owner approved domain, DNS and deployment changes. GitHub Pages now has custom domain `iotainsights.org`. The root-path build passed 27 tests and artifact verification (21 pages, 75 files). HTTPS certificate is not yet issued; DNS still needs owner changes at Porkbun. Account-level ownership verification requires the TXT challenge from https://github.com/settings/pages (Add a domain). Keep that TXT record permanently. No unrelated DNS records were edited; no provider access is connected. Step 17 remains IN PROGRESS pending DNS, ownership verification, certificate and live checks; Step 18 is not started.
+
+
+### Current domain status
+DNS and ownership verification pass; root deployment succeeded. Step 17 remains IN PROGRESS because GitHub has not yet issued a valid custom-domain certificate. HTTPS enforcement and final browser verification are pending. See DOMAIN_SETUP.md.

@@ -81,3 +81,19 @@ All 42 final desktop/mobile route checks passed at the exact `/iota-insights/` p
 GitHub authentication completed as `Monishankar365`; `Monishankar365/iota-insights` was created and verified as an empty private repository. Local origin is connected. No source uploaded and no Pages publication. Awaiting explicit public-upload/publication approval; Step 16 remains IN PROGRESS.
 
 Following owner approval, the repository was made public and GitHub Actions configured with read-only token defaults, GitHub-owned actions and main-only Pages environment deployment. The counter origin update passed live GET/CORS and OPTIONS checks without adding visits. Source push and Pages launch are waiting on GitHub workflow-scope authorization; no custom-domain change.
+
+
+## Step 17 verification — December 31, 2026: certificate pending
+
+Owner reports DNS changes and ownership verification complete. Independently confirmed:
+- Cloudflare (1.1.1.1) and Google (8.8.8.8) DNS return all four GitHub A records and www CNAME monishankar365.github.io.
+- GitHub reports protected_domain_state=verified; the ownership TXT record resolves publicly.
+- Custom-domain deployment 53083217295 succeeded at commit 8d71098.
+- GitHub DNS health reports both domains valid and HTTPS-eligible, without a CAA error.
+- HTTP apex returns 200; HTTP www returns 301 to the apex.
+- All 75 deployed files, including all 21 HTML pages, exactly match the validated root-path build over HTTP. No test traffic was sent to the visitor-counting API.
+
+NOT COMPLETE: GitHub has not yet exposed an issued custom-domain certificate. TLS validation fails for apex and www with a hostname mismatch; https_enforced remains false. Automatic approval review correctly prevented a premature enforcement attempt. No enforcement change occurred. Chrome's HTTP navigation was blocked by the client; no successful custom-domain browser/interaction/accessibility run is claimed. The HTTPS test runner now accepts the approved custom domain and must be rerun when TLS is valid. Existing Step 16 browser results remain historical, not a substitute for final custom-domain verification.
+
+Next: recheck certificate provisioning (GitHub allows up to 24 hours after DNS changes). Once valid on both hosts, enable https_enforced, test HTTP/HTTPS www redirects and all live pages/interactions/counter with tests.deployed_browser, then mark Step 17 COMPLETE. No further DNS edits are currently indicated. No unrelated/email records or Step 18 settings were changed.
+

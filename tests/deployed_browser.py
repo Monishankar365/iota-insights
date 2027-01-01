@@ -13,8 +13,9 @@ from scripts.people import profile_pages
 def run(base_url):
     base_url = base_url.rstrip('/')
     parsed = urlsplit(base_url)
-    if parsed.scheme != 'https' or parsed.hostname != 'monishankar365.github.io' or parsed.path != '/iota-insights':
-        raise ValueError('Expected the approved GitHub Pages URL')
+    approved = {'https://monishankar365.github.io/iota-insights', 'https://iotainsights.org'}
+    if base_url not in approved:
+        raise ValueError('Expected an approved deployment URL')
     origin = parsed.scheme + '://' + parsed.netloc
     data = load_data()
     routes = [p['url'] for p in data['pages'] if p['published']] + [p['url'] for p in profile_pages(data)]
