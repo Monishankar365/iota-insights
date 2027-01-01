@@ -10,9 +10,11 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoes
 try:
     from .catalog import citation, doi_url, prepare_catalog, validate_catalog
     from .people import profile_pages, validate_people
+    from .seo import metadata, discovery_files
 except ImportError:  # Direct invocation: python scripts/build.py
     from catalog import citation, doi_url, prepare_catalog, validate_catalog
     from people import profile_pages, validate_people
+    from seo import metadata, discovery_files
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -80,6 +82,7 @@ def environment(base="", available=()):
     env.filters['doi_url'] = doi_url
     env.tests['contains'] = lambda collection, item: item in collection
     env.globals["available"] = set(available)
+    env.globals["seo_metadata"] = metadata
     return env
 
 
@@ -116,10 +119,11 @@ def build(preview=False, base=""):
     for page in pages:
         destination = target / page["url"].strip("/") / "index.html"
         destination.parent.mkdir(parents=True, exist_ok=True)
-        destination.write_text(env.get_template(page["template"]).render(**data, page=page))
+        destination.write_text(env.get_template(page["template"]).render(**data, page=page, seo=metadata(page, data), is_preview=preview))
     if preview:
         page = {"title": "Foundation preview", "url": "/", "description": "Local design-system review only."}
-        (target / "index.html").write_text(env.get_template("preview.html").render(**data, page=page))
+        (target / "index.html").write_text(env.get_template("preview.html").render(**data, page=page, seo=metadata(page, data), is_preview=preview))
+    discovery_files(target, pages, preview)
     if not preview:
         for name in ('inequality.csv', 'inequality.svg', 'temperature.csv', 'temperature.svg'):
             (target / 'assets/data' / name).unlink(missing_ok=True)

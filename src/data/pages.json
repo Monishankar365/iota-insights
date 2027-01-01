@@ -4,7 +4,8 @@
     "template": "home.html",
     "title": "Home",
     "description": "Independent academic research on poverty, food security, inequality, climate and sustainability.",
-    "published": true
+    "published": true,
+    "seo_title": "Iota Insights | Poverty, Inequality & Sustainability Research"
   },
   {
     "url": "/privacy/",

@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-ALLOWED = {'.html', '.css', '.js', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.ico', '.csv', '.txt', '.woff', '.woff2', '.pdf'}
+ALLOWED = {'.html', '.xml', '.css', '.js', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.ico', '.csv', '.txt', '.woff', '.woff2', '.pdf'}
 SECRET_PATTERNS = [rb'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----',
                    rb'AKIA[0-9A-Z]{16}', rb'gh[pousr]_[A-Za-z0-9]{30,}',
                    rb'sk-[A-Za-z0-9_-]{30,}']

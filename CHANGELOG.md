@@ -342,3 +342,8 @@ NOT COMPLETE: GitHub has not yet exposed an issued custom-domain certificate. TL
 
 Next: recheck certificate provisioning (GitHub allows up to 24 hours after DNS changes). Once valid on both hosts, enable https_enforced, test HTTP/HTTPS www redirects and all live pages/interactions/counter with tests.deployed_browser, then mark Step 17 COMPLETE. No further DNS edits are currently indicated. No unrelated/email records or Step 18 settings were changed.
 
+
+
+## Step 18: IN PROGRESS — January 1, 2027
+
+Added generated canonical URLs, sitemap/robots, social-sharing metadata and truthful JSON-LD from existing content. All 30 unit tests pass; public artifact validation passes. Design/body content preserved. Google Search Console verification and sitemap submission await the owner account; see SEO.md. Email configuration and Step 19 are excluded.

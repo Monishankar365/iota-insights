@@ -93,3 +93,8 @@ Verification passed: 12 HTTP/HTTPS apex/www destination and path-preserving redi
 The successful root-domain deployment is run 53083217295, website commit 8d71098. No site-content changes were required for certificate recovery. DNS edits were performed by the owner; this agent changed no DNS/email records. Keep the ownership TXT record and GitHub Pages DNS records. GitHub manages certificate renewal. Email delivery and external academic links that block automated access remain separate follow-up items from the earlier audit.
 
 Documentation and local Git backup updated. Step 18 has not started and requires owner approval.
+
+
+## Step 18: IN PROGRESS — January 1, 2027
+
+Added generated canonical URLs, sitemap/robots, social-sharing metadata and truthful JSON-LD from existing content. All 30 unit tests pass; public artifact validation passes. Design/body content preserved. Google Search Console verification and sitemap submission await the owner account; see SEO.md. Email configuration and Step 19 are excluded.

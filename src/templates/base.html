@@ -1,12 +1,27 @@
+{% if seo is not defined %}{% set seo = seo_metadata(page, {'site': site}) %}{% endif %}
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }} | {{ site.name }}</title>
-  <meta name="description" content="{{ page.description | default(site.description) }}">
+  <title>{{ seo.title }}</title>
+  <meta name="description" content="{{ seo.description }}">
   <link rel="icon" href="{{ site.logo | url }}">
-  {% if page.title == 'Foundation preview' %}<meta name="robots" content="noindex, nofollow">{% endif %}
+  {% if is_preview | default(false) %}<meta name="robots" content="noindex, nofollow">{% else %}
+  <link rel="canonical" href="{{ seo.canonical }}">
+  <meta property="og:type" content="{{ 'profile' if page.get('person') else 'website' }}">
+  <meta property="og:site_name" content="Iota Insights">
+  <meta property="og:title" content="{{ seo.title }}">
+  <meta property="og:description" content="{{ seo.description }}">
+  <meta property="og:url" content="{{ seo.canonical }}">
+  <meta property="og:image" content="{{ seo.image }}">
+  <meta property="og:image:alt" content="{{ page.person.name if page.get('person') else 'Iota Insights logo' }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ seo.title }}">
+  <meta name="twitter:description" content="{{ seo.description }}">
+  <meta name="twitter:image" content="{{ seo.image }}">
+  <script type="application/ld+json">{{ seo.structured_data | tojson }}</script>
+  {% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | url }}?v=20261231-predeployment">
   <script src="{{ '/assets/js/site.js' | url }}" defer></script>
   {% if visitor_counter.enabled and visitor_counter.endpoint %}<script src="{{ '/assets/js/visitor-counter.js' | url }}?v=20261229-four-zero-counts-r2" data-counter-endpoint="{{ visitor_counter.endpoint }}" data-counter-preview-readonly="{{ visitor_counter.get('preview_readonly', true) | lower }}" defer></script>{% endif %}
